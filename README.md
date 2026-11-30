@@ -6,6 +6,8 @@ Show your solved.ac problem-solving activity on GitHub with a single Markdown im
 
 ## Add a card to your README
 
+Open the [Codegrass card builder](https://codegrass.vercel.app/) to preview your card and copy Markdown or a GitHub light/dark `<picture>` embed.
+
 Replace `your_handle` with your solved.ac handle.
 
 ```md
