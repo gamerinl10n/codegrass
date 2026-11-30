@@ -50,6 +50,15 @@ export default {
     if (query.getAll('color').length > 1 || !colors.includes(color)) {
       return error('Color must be one of: ' + colors.join(', ') + '.', 400);
     }
+    const size = query.get('size') ?? 'full';
+    const period = query.get('period') ?? (size === 'half' ? '6m' : '1y');
+    const periods = { '3m': 13, '6m': 26, '1y': 53 };
+    if (query.getAll('size').length > 1 || !['full', 'half'].includes(size)) {
+      return error('Size must be full or half.', 400);
+    }
+    if (query.getAll('period').length > 1 || !Object.hasOwn(periods, period)) {
+      return error('Period must be 3m, 6m, or 1y.', 400);
+    }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
     }
@@ -57,7 +66,7 @@ export default {
     try {
       const end = calendarDate.format(new Date());
       const days = await activityFor(handle, end);
-      const svg = render({ handle, days, end, weeks, theme, color });
+      const svg = render({ handle, days, end, weeks: periods[period], theme, color, size });
       return new Response(svg, {
         headers: {
           'Content-Type': 'image/svg+xml; charset=utf-8',
