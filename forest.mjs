@@ -96,7 +96,7 @@ function tile(plot, colors) {
   return `<g transform="translate(${x} ${y})">${ground}${decoration}</g>`;
 }
 
-export function forestScene({ width, theme, palette, weeks, summary, title, description }) {
+export function forestScene({ width, theme, palette, weeks, total, activeDays, dayCount, title, description }) {
   const colors = terrain[theme];
   const points = plotCoordinates(weeks.length + 3);
   const plots = points.map(([col, row], index) => {
@@ -122,9 +122,15 @@ export function forestScene({ width, theme, palette, weeks, summary, title, desc
   const shadowX = (left + right) / 2;
   const shadowRadius = (right - left) * .42;
 
+  const trackX = width - 211;
+  const trackWidth = 110;
+  const filled = trackWidth * activeDays / dayCount;
+  const progress = filled > 0
+    ? `<rect x="${trackX}" y="147" width="${filled.toFixed(3)}" height="8" rx="4" fill="${palette.levels[4]}"/>`
+    : "";
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
-  <desc id="card-description">${description}</desc>
+  <desc id="card-description">${description} ${activeDays} of ${dayCount} days filled.</desc>
   <defs>
     <radialGradient id="forest-sky" cx=".49" cy=".43" r=".72">
       <stop stop-color="${palette.tint}"/><stop offset="1" stop-color="${palette.background}"/>
@@ -141,8 +147,11 @@ export function forestScene({ width, theme, palette, weeks, summary, title, desc
   </g>
   <path d="M22 137H${width - 22}" stroke="${palette.border}" opacity=".85"/>
   <g font-family="system-ui, -apple-system, sans-serif" fill="${palette.muted}">
-    <text x="22" y="154" font-size="12" font-weight="650">${summary}</text>
+    <text x="22" y="154" font-size="12" font-weight="650">${total.toLocaleString("en-US")} solved</text>
+    <text x="${width - 22}" y="154" font-size="12" font-weight="650" text-anchor="end">${activeDays} / ${dayCount} days</text>
   </g>
+  <rect x="${trackX}" y="147" width="${trackWidth}" height="8" rx="4" fill="${palette.levels[0]}" stroke="${palette.border}" stroke-width=".6"/>
+  ${progress}
 </svg>
 `;
 }

@@ -45,7 +45,7 @@ Select **Block Garden** in the card builder or add `&style=block-garden` to your
 
 ### Forest
 
-Forest turns your activity into an isometric island. Each active week adds a tile, weekly solves grow trees and flowers, and consecutive active weeks raise the terrain.
+Forest turns your activity into an isometric island. Each active week adds a tile, weekly solves grow trees and flowers, and consecutive active weeks raise the terrain. The progress bar shows days with at least one solve. The one-year Forest tracks exactly the latest 365 days.
 
 <p align="center">
   <img width="47%" alt="Forest with one active week" src="examples/forest-first-tree.svg">

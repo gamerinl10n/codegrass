@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="169" viewBox="0 0 380 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">demo_solver · problem-solving activity</title>
-  <desc id="card-description">1 solved · 1 active days from 2026-05-31 through 2026-11-28. 1 active weeks.</desc>
+  <desc id="card-description">1 solved · 1 active days from 2025-11-29 through 2026-11-28. 1 active week. 1 of 365 days filled.</desc>
   <defs>
     <radialGradient id="forest-sky" cx=".49" cy=".43" r=".72">
       <stop stop-color="#DCF4ED"/><stop offset="1" stop-color="#F4FBF8"/>
@@ -54,6 +54,9 @@
   </g>
   <path d="M22 137H358" stroke="#98DDCA" opacity=".85"/>
   <g font-family="system-ui, -apple-system, sans-serif" fill="#42685F">
-    <text x="22" y="154" font-size="12" font-weight="650">1 solved · 1 active day</text>
+    <text x="22" y="154" font-size="12" font-weight="650">1 solved</text>
+    <text x="358" y="154" font-size="12" font-weight="650" text-anchor="end">1 / 365 days</text>
   </g>
+  <rect x="169" y="147" width="110" height="8" rx="4" fill="#E8F2EE" stroke="#98DDCA" stroke-width=".6"/>
+  <rect x="169" y="147" width="0.301" height="8" rx="4" fill="#0F665D"/>
 </svg>
