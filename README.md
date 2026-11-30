@@ -1,28 +1,42 @@
-# Codegrass
+<h1 align="center">Codegrass</h1>
 
-Show your solved.ac problem-solving activity on GitHub with a single Markdown image.
+<p align="center">Your solved.ac activity, sized for your GitHub profile.</p>
 
-![Codegrass sample heatmap with fictional activity](examples/codegrass.svg)
+<p align="center">
+  <a href="https://codegrass.vercel.app/"><strong>Build your card →</strong></a>
+</p>
 
-## Add a card to your README
+## Pick a layout
 
-Open the [Codegrass card builder](https://codegrass.vercel.app/) to preview your card and copy Markdown or a GitHub light/dark `<picture>` embed.
+### Half width · beside GitHub Stats
 
-Replace `your_handle` with your solved.ac handle.
-
-```md
-![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle)
-```
-
-Choose a palette with `&color=blue`. Available colors are `mint`, `blue`, `violet`, `rose`, `amber`, `slate`. The default is `mint`.
-
-Add `&theme=dark` to use a dark background with any palette.
+<p align="center">
+  <img width="47%" alt="GitHub Stats for gamerinl10n" src="https://github-readme-stats.vercel.app/api?username=gamerinl10n&amp;show_icons=true&amp;hide_rank=true&amp;card_width=380&amp;title_color=0F766E&amp;text_color=234842&amp;icon_color=0F766E&amp;bg_color=F0FAF7&amp;border_color=98DDCA&amp;border_radius=12">
+  <a href="https://codegrass.vercel.app/"><img width="47%" alt="Codegrass half-width card showing six months in mint" src="https://codegrass.vercel.app/api/grass?handle=gamerinl10n&amp;size=half"></a>
+</p>
 
 ```md
-![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet&theme=dark)
+![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&size=half)
 ```
 
-Use `&size=half` for a 380px card next to a GitHub Stats card. Full width is 760px. Half width defaults to six months (26 calendar columns), and full width defaults to one year (53 columns). Set `&period=3m`, `&period=6m`, or `&period=1y` to choose a period for either width.
+### Full width · on its own row
+
+<p align="center">
+  <a href="https://codegrass.vercel.app/"><img width="94.5%" alt="Codegrass full-width card showing one year in violet" src="https://codegrass.vercel.app/api/grass?handle=shiftpsh&amp;color=violet"></a>
+</p>
+
+```md
+![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet)
+```
+
+Replace `your_handle` with your solved.ac handle. The [card builder](https://codegrass.vercel.app/) previews your choices and can copy a GitHub `<picture>` embed for automatic light and dark switching.
+
+| Setting | Options |
+| --- | --- |
+| Width | `size=full` (760px) or `size=half` (380px) |
+| Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
+| Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
+| Theme | `theme=light` (default) or `theme=dark` |
 
 ### Host Codegrass on Vercel
 
@@ -68,7 +82,7 @@ Create a JSON file with your handle and the number of problems solved on each da
 | `--weeks` | 1–53 calendar columns. Defaults to 53 |
 | `--end` | Last date on the card. Defaults to the JSON file's optional `end`, then today's date in Asia/Seoul |
 
-Regenerate the SVG when your data changes. The sample uses fictional activity.
+Regenerate the SVG when your data changes. The local sample uses fictional activity.
 
 ## Fetch solved.ac activity
 
@@ -90,4 +104,4 @@ Copy `codegrass.mjs`, `render.mjs`, and `solved.mjs` into the root of the reposi
 
 ## 한국어
 
-위 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
+원하는 배치의 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
