@@ -165,12 +165,12 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
-  const legendX = width - 138;
+  const legendX = width - 143;
   const legend = palette.levels.map((color, i) =>
-    drawTile ? drawTile(legendX + 27 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
+    drawTile ? drawTile(legendX + 29 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
-    `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
+    `<text x="22" y="${gridY + row * 13 + 9}">${label}</text>`,
   ).join("");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="169" viewBox="0 0 ${width} 169" role="img" aria-labelledby="card-title card-description">
@@ -185,11 +185,11 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   <rect x=".5" y=".5" width="${width - 1}" height="168" rx="12" fill="url(#surface)" stroke="${palette.border}"/>
   <rect x="12.5" y="12.5" width="${width - 25}" height="118" rx="10" fill="${palette.panel}" stroke="${palette.border}"/>
   <g font-family="system-ui, -apple-system, sans-serif">
-    <g font-size="10" fill="${palette.muted}">
+    <g font-size="11" font-weight="500" fill="${palette.muted}">
       ${months.join("")}${weekLabels}
-      <text x="22" y="153" font-size="11" font-weight="600">${summary}</text>
+      <text x="22" y="153" font-size="12" font-weight="650">${summary}</text>
       <text x="${legendX}" y="153">Less</text>
-      <text x="${legendX + 95}" y="153">More</text>
+      <text x="${legendX + 97}" y="153">More</text>
     </g>
     ${cells.join("\n    ")}
     ${legend}
