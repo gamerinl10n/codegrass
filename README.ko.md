@@ -4,9 +4,21 @@
 
 <p align="center">GitHub 프로필에 맞춰 solved.ac 풀이 기록을 카드로 보여줘요.</p>
 
-<p align="center">
-  <a href="https://codegrass.vercel.app/"><strong>카드 만들기 →</strong></a>
-</p>
+<p align="center"><img width="90%" src="examples/forest-half.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
+
+## How to use · 사용법
+
+1. [자동 갱신 워크플로](examples/refresh-codegrass.yml)를 복사해 프로필 저장소의 `.github/workflows/refresh-codegrass.yml`에 넣으세요.
+2. **Settings → Secrets and variables → Actions**에서 `SOLVED_HANDLE`을 저장소 변수로, `SOLVED_CLIENT_ID`와 `SOLVED_CLIENT_SECRET`을 저장소 시크릿으로 추가하세요. 앱 키는 [solved.ac Backstage](https://backstage.solved.ac/developer/apps)에서 발급받을 수 있어요.
+3. **Actions → Refresh Codegrass → Run workflow**를 실행하세요. `codegrass.svg`가 생성되면 README에 아래 한 줄을 붙이세요.
+
+```md
+![내 풀이 숲](./codegrass.svg)
+```
+
+워크플로가 매일 SVG를 갱신해요. 방문자에게는 저장소에 있는 SVG가 표시돼요. 워크플로의 실행 명령에서 `--style`, `--size`, `--theme`, `--color`, `--weeks`를 바꿀 수 있어요.
+
+[웹 미리보기에서 카드 꾸미기 →](https://codegrass.vercel.app/)
 
 ## 카드 배치 고르기
 
@@ -126,11 +138,3 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ```
 
 [solved.ac v4 활동 API](https://backstage.solved.ac/developer/docs)는 공개 기록을 조회할 때도 앱 자격 증명이 필요해요. 시크릿은 소스나 README에 넣지 마세요. 공개할 권한이 있는 기록만 사용하세요. 로컬 JSON에는 자격 증명이 필요 없어요.
-
-### GitHub Actions로 매일 갱신하기
-
-`codegrass.mjs`, `render.mjs`, `forest.mjs`, `solved.mjs`를 README가 있는 저장소의 루트에 복사하세요. [워크플로 예시](examples/refresh-codegrass.yml)는 `.github/workflows/refresh-codegrass.yml`에 넣으세요.
-
-1. `SOLVED_HANDLE`을 Actions 저장소 변수로, `SOLVED_CLIENT_ID`와 `SOLVED_CLIENT_SECRET`을 Actions 저장소 시크릿으로 추가하세요.
-2. 기본 브랜치의 Actions 탭에서 **Refresh Codegrass**를 한 번 실행하세요. SVG가 바뀌면 커밋해요. 대상 브랜치는 워크플로 토큰의 푸시를 허용해야 해요.
-3. README에서 `./codegrass.svg`를 참조하세요. 이후 예약 실행으로 카드가 매일 갱신돼요.
