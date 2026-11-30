@@ -1,4 +1,4 @@
-const themes = {
+const mint = {
   light: {
     background: "#F4FBF8", tint: "#DCF4ED", panel: "#FFFFFF", border: "#98DDCA",
     muted: "#42685F",
@@ -10,6 +10,62 @@ const themes = {
     levels: ["#223B37", "#20564D", "#2E8474", "#50BAA5", "#8CE2CC"],
   },
 };
+
+const palettes = {
+  mint,
+  blue: {
+    light: {
+    background: "#F3F8FF", tint: "#DEECFF", panel: "#FFFFFF", border: "#A8C7ED",
+    muted: "#335B80", levels: ["#E7EFFB","#BCD9FD","#79B4F1","#4189D2","#1D5C99"],
+    },
+    dark: {
+    background: "#112032", tint: "#192F49", panel: "#13273B", border: "#34516D",
+    muted: "#A9C9E8", levels: ["#223A53","#23486C","#32689D","#529DDB","#9AD0FF"],
+    },
+  },
+  violet: {
+    light: {
+    background: "#FAF7FF", tint: "#EDE2FC", panel: "#FFFFFF", border: "#D2BBEE",
+    muted: "#624882", levels: ["#F0EAF8","#DBCBF4","#B79BE5","#8B65C4","#633A9C"],
+    },
+    dark: {
+    background: "#20182C", tint: "#302040", panel: "#291C38", border: "#574369",
+    muted: "#CCB9E3", levels: ["#352845","#4F346A","#745498","#AA83D6","#D6B8FF"],
+    },
+  },
+  rose: {
+    light: {
+    background: "#FFF6F8", tint: "#FBE1E9", panel: "#FFFFFF", border: "#EBB6C8",
+    muted: "#784459", levels: ["#F8E9EE","#F3C5D6","#E892B1","#CC557E","#A62D5B"],
+    },
+    dark: {
+    background: "#2A1922", tint: "#402331", panel: "#33202B", border: "#694050",
+    muted: "#E1B0C2", levels: ["#422B37","#66354B","#984E6D","#D87097","#FFA5C8"],
+    },
+  },
+  amber: {
+    light: {
+    background: "#FFFAEF", tint: "#FBECCB", panel: "#FFFFFF", border: "#E9CB8D",
+    muted: "#6A522F", levels: ["#F6EEDF","#F0D9A3","#E9B860","#C8842A","#945717"],
+    },
+    dark: {
+    background: "#281E13", tint: "#3B2B16", panel: "#322416", border: "#645033",
+    muted: "#DDC198", levels: ["#3D3021","#65451F","#96682B","#D39945","#FFD487"],
+    },
+  },
+  slate: {
+    light: {
+    background: "#F5F7FA", tint: "#E5EAF1", panel: "#FFFFFF", border: "#B8C5D4",
+    muted: "#495B70", levels: ["#EBEFF4","#D0DAE6","#9EB1C8","#6C86A4","#465F7D"],
+    },
+    dark: {
+    background: "#191F29", tint: "#252F3D", panel: "#202834", border: "#465569",
+    muted: "#B6C4D6", levels: ["#303B4B","#425269","#5E7492","#849DBD","#B5CCED"],
+    },
+  },
+};
+
+export const colors = Object.freeze(Object.keys(palettes));
 
 const dayMs = 86_400_000;
 const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -25,7 +81,9 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light"}) {
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint"}) {
+  if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
+  const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");
   if (!Number.isInteger(weeks) || weeks < 1 || weeks > 53) {
     throw new RangeError("Weeks must be an integer from 1 to 53.");
