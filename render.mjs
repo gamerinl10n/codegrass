@@ -1,11 +1,13 @@
 const themes = {
   light: {
-    background: "#ffffff", border: "#d0d7de", text: "#1f2328", muted: "#57606a",
-    levels: ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"],
+    background: "#F4FBF8", tint: "#DCF4ED", panel: "#FFFFFF", border: "#98DDCA",
+    text: "#163B34", muted: "#42685F", accent: "#0F766E",
+    levels: ["#E8F2EE", "#B5E7D9", "#70CCB4", "#309D8B", "#0F665D"],
   },
   dark: {
-    background: "#0d1117", border: "#30363d", text: "#f0f6fc", muted: "#9198a1",
-    levels: ["#21262d", "#0e4429", "#006d32", "#26a641", "#39d353"],
+    background: "#101D1D", tint: "#183530", panel: "#132524", border: "#31554D",
+    text: "#E5F8F1", muted: "#A1C6BB", accent: "#8CE2CC",
+    levels: ["#223B37", "#20564D", "#2E8474", "#50BAA5", "#8CE2CC"],
   },
 };
 
@@ -35,9 +37,9 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
 
   const palette = themes[theme];
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
-  const width = Math.max(360, 62 + weeks * 13);
-  const gridX = 42;
-  const gridY = 82;
+  const width = Math.max(392, 71 + weeks * 13);
+  const gridX = 52;
+  const gridY = 97;
   const cells = [];
   const months = [];
   let lastMonth = -1;
@@ -57,36 +59,51 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
 
     const month = day.getUTCMonth();
     if (month !== lastMonth) {
-      if (x - lastMonthLabelX >= 29 && x + 25 <= width - 12) {
-        months.push(`<text x="${x}" y="73">${monthNames[month]}</text>`);
+      if (x - lastMonthLabelX >= 29 && x + 25 <= width - 15) {
+        months.push(`<text x="${x}" y="88">${monthNames[month]}</text>`);
         lastMonthLabelX = x;
       }
       lastMonth = month;
     }
 
-    cells.push(`<rect x="${x}" y="${y}" width="10" height="10" rx="2" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
+    cells.push(`<rect x="${x}" y="${y}" width="10" height="10" rx="3" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
   }
 
-  const summary = `${total} solved · ${activeDays} active days`;
+  const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
   const legendX = width - 138;
   const legend = palette.levels.map((color, i) =>
-    `<rect x="${legendX + 27 + i * 13}" y="185" width="10" height="10" rx="2" fill="${color}"/>`,
+    `<rect x="${legendX + 27 + i * 13}" y="200" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
-    `<text x="12" y="${gridY + row * 13 + 9}">${label}</text>`,
+    `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
   ).join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="212" viewBox="0 0 ${width} 212" role="img" aria-labelledby="card-title card-description">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="224" viewBox="0 0 ${width} 224" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
   <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. Color intensities: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
-  <rect x=".5" y=".5" width="${width - 1}" height="211" rx="10" fill="${palette.background}" stroke="${palette.border}"/>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="${palette.tint}"/>
+      <stop offset=".65" stop-color="${palette.background}"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="${width - 1}" height="223" rx="12" fill="url(#surface)" stroke="${palette.border}"/>
+  <rect x="12.5" y="69.5" width="${width - 25}" height="118" rx="10" fill="${palette.panel}" stroke="${palette.border}"/>
   <g font-family="system-ui, -apple-system, sans-serif">
-    <text x="16" y="29" font-size="16" font-weight="700" fill="${palette.text}">${title}</text>
-    <text x="16" y="48" font-size="12" fill="${palette.muted}">${summary}</text>
-    <g font-size="10" fill="${palette.muted}">${months.join("")}${weekLabels}
-      <text x="${legendX}" y="194">Less</text>
-      <text x="${legendX + 95}" y="194">More</text>
+    <g fill="${palette.accent}">
+      <rect x="22" y="21" width="5" height="5" rx="1.4" opacity=".48"/>
+      <rect x="29" y="21" width="5" height="5" rx="1.4"/>
+      <rect x="22" y="28" width="5" height="5" rx="1.4" opacity=".78"/>
+      <rect x="29" y="28" width="5" height="5" rx="1.4" opacity=".6"/>
+      <text x="42" y="31" font-size="10" font-weight="700" letter-spacing="1.6">CODEGRASS</text>
+    </g>
+    <text x="22" y="59" font-size="20" font-weight="700" fill="${palette.text}">${escapeXml(handle)}</text>
+    <g font-size="10" fill="${palette.muted}">
+      ${months.join("")}${weekLabels}
+      <text x="22" y="208" font-size="11" font-weight="600">${summary}</text>
+      <text x="${legendX}" y="208">Less</text>
+      <text x="${legendX + 95}" y="208">More</text>
     </g>
     ${cells.join("\n    ")}
     ${legend}

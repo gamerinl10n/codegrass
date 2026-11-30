@@ -1,18 +1,18 @@
 # Codegrass
 
-Turn daily problem-solving counts into a GitHub README heatmap.
+Show your solved.ac problem-solving activity on GitHub with a single Markdown image.
 
 ![Codegrass sample heatmap with fictional activity](examples/codegrass.svg)
 
 ## Add a card to your README
 
-Use a deployed Codegrass instance and replace `YOUR_CODEGRASS_HOST` and `your_handle`:
+Replace `your_handle` with your solved.ac handle.
 
 ```md
-![solved.ac activity](https://YOUR_CODEGRASS_HOST/api/grass?handle=your_handle)
+![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle)
 ```
 
-Add `&theme=dark` for the dark palette. The endpoint generates a rolling activity card from public solved.ac daily counts. A shared Codegrass instance is pending.
+Add `&theme=dark` for the dark palette. The endpoint generates a rolling activity card from public solved.ac daily counts.
 
 ### Host Codegrass on Vercel
 
@@ -80,4 +80,4 @@ Copy `codegrass.mjs`, `render.mjs`, and `solved.mjs` into the root of the reposi
 
 ## 한국어
 
-배포된 Codegrass 주소가 있으면 README에 이미지 링크 한 줄을 넣고 본인 solved.ac 아이디만 지정하면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
+위 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
