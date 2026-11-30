@@ -1,12 +1,12 @@
 const themes = {
   light: {
     background: "#F4FBF8", tint: "#DCF4ED", panel: "#FFFFFF", border: "#98DDCA",
-    text: "#163B34", muted: "#42685F", accent: "#0F766E",
+    muted: "#42685F",
     levels: ["#E8F2EE", "#B5E7D9", "#70CCB4", "#309D8B", "#0F665D"],
   },
   dark: {
     background: "#101D1D", tint: "#183530", panel: "#132524", border: "#31554D",
-    text: "#E5F8F1", muted: "#A1C6BB", accent: "#8CE2CC",
+    muted: "#A1C6BB",
     levels: ["#223B37", "#20564D", "#2E8474", "#50BAA5", "#8CE2CC"],
   },
 };
@@ -39,7 +39,7 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
   const width = Math.max(392, 71 + weeks * 13);
   const gridX = 52;
-  const gridY = 97;
+  const gridY = 40;
   const cells = [];
   const months = [];
   let lastMonth = -1;
@@ -60,7 +60,7 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
     const month = day.getUTCMonth();
     if (month !== lastMonth) {
       if (x - lastMonthLabelX >= 29 && x + 25 <= width - 15) {
-        months.push(`<text x="${x}" y="88">${monthNames[month]}</text>`);
+        months.push(`<text x="${x}" y="31">${monthNames[month]}</text>`);
         lastMonthLabelX = x;
       }
       lastMonth = month;
@@ -73,13 +73,13 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
   const title = `${escapeXml(handle)} · problem-solving activity`;
   const legendX = width - 138;
   const legend = palette.levels.map((color, i) =>
-    `<rect x="${legendX + 27 + i * 13}" y="200" width="10" height="10" rx="3" fill="${color}"/>`,
+    `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
     `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
   ).join("");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="224" viewBox="0 0 ${width} 224" role="img" aria-labelledby="card-title card-description">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="169" viewBox="0 0 ${width} 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
   <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. Color intensities: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
   <defs>
@@ -88,22 +88,14 @@ export function render({handle, days, end, weeks = 53, theme = "light"}) {
       <stop offset=".65" stop-color="${palette.background}"/>
     </linearGradient>
   </defs>
-  <rect x=".5" y=".5" width="${width - 1}" height="223" rx="12" fill="url(#surface)" stroke="${palette.border}"/>
-  <rect x="12.5" y="69.5" width="${width - 25}" height="118" rx="10" fill="${palette.panel}" stroke="${palette.border}"/>
+  <rect x=".5" y=".5" width="${width - 1}" height="168" rx="12" fill="url(#surface)" stroke="${palette.border}"/>
+  <rect x="12.5" y="12.5" width="${width - 25}" height="118" rx="10" fill="${palette.panel}" stroke="${palette.border}"/>
   <g font-family="system-ui, -apple-system, sans-serif">
-    <g fill="${palette.accent}">
-      <rect x="22" y="21" width="5" height="5" rx="1.4" opacity=".48"/>
-      <rect x="29" y="21" width="5" height="5" rx="1.4"/>
-      <rect x="22" y="28" width="5" height="5" rx="1.4" opacity=".78"/>
-      <rect x="29" y="28" width="5" height="5" rx="1.4" opacity=".6"/>
-      <text x="42" y="31" font-size="10" font-weight="700" letter-spacing="1.6">CODEGRASS</text>
-    </g>
-    <text x="22" y="59" font-size="20" font-weight="700" fill="${palette.text}">${escapeXml(handle)}</text>
     <g font-size="10" fill="${palette.muted}">
       ${months.join("")}${weekLabels}
-      <text x="22" y="208" font-size="11" font-weight="600">${summary}</text>
-      <text x="${legendX}" y="208">Less</text>
-      <text x="${legendX + 95}" y="208">More</text>
+      <text x="22" y="153" font-size="11" font-weight="600">${summary}</text>
+      <text x="${legendX}" y="153">Less</text>
+      <text x="${legendX + 95}" y="153">More</text>
     </g>
     ${cells.join("\n    ")}
     ${legend}
