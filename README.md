@@ -36,7 +36,38 @@ Replace `your_handle` with your solved.ac handle. The [card builder](https://cod
 | Width | `size=full` (760px) or `size=half` (380px) |
 | Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
 | Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
+| Style | `classic`, `garden`, `block-garden`, or `forest` |
 | Theme | `theme=light` (default) or `theme=dark` |
+
+### Garden style
+
+Garden starts with one leaf on the first solved problem. Two to four solves grow a pair of leaves, five to nine grow a three-leaf sprout, and ten or more grow a flower.
+
+<p align="center">
+  <img width="47%" alt="Classic grid" src="examples/classic-half.svg">
+  <img width="47%" alt="Garden grid with leaves, sprouts and flowers" src="examples/garden-half.svg">
+</p>
+
+Both examples show the same fictional activity. Select **Garden** in the card builder or add `&style=garden` to your card URL.
+
+### Block Garden
+
+Each day is a pixel tile. Empty soil turns into a grass block after the first solve, then grows a sprout, taller grass, and a flower.
+
+![Block Garden half-width example](examples/block-garden-half.svg)
+
+Select **Block Garden** in the card builder or add `&style=block-garden` to your card URL.
+
+### Forest
+
+Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. Each day with a solve plants a pine, with larger trees for higher daily counts. The one-year view contains exactly 365 daily tiles.
+
+<p align="center">
+  <img width="47%" alt="Forest with one planted day" src="examples/forest-first-tree.svg">
+  <img width="47%" alt="Forest with many planted days" src="examples/forest-half.svg">
+</p>
+
+Choose **Forest** in the card builder or add `&style=forest` to your card URL.
 
 ### Host Codegrass on Vercel
 
@@ -44,7 +75,7 @@ Replace `your_handle` with your solved.ac handle. The [card builder](https://cod
 2. Register a [solved.ac app](https://backstage.solved.ac/developer/apps) and set `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as server-side project environment variables.
 3. Deploy and open `/api/grass?handle=your_handle` on the deployment URL. Copy that URL into the Markdown snippet above.
 
-The server caches successful activity lookups for up to an hour. A hosted instance uses the operator's solved.ac app quota. README authors only need their handle and the instance URL.
+The hosted API fetches only the card’s selected period. It reuses solved.ac date ranges across requests in the same Vercel region through Runtime Cache. Ranges near today are cached for one hour, and older ranges for seven days. Cards roll forward in Asia/Seoul time as caches refresh and requests arrive. A hosted instance uses the operator's solved.ac app quota. README authors only need their handle and the instance URL.
 
 ## Generate a local SVG
 
@@ -82,7 +113,7 @@ Create a JSON file with your handle and the number of problems solved on each da
 | `--weeks` | 1–53 calendar columns. Defaults to 53 |
 | `--end` | Last date on the card. Defaults to the JSON file's optional `end`, then today's date in Asia/Seoul |
 
-Regenerate the SVG when your data changes. The local sample uses fictional activity.
+Regenerate the SVG when your data changes. The sample uses fictional activity.
 
 ## Fetch solved.ac activity
 
@@ -96,7 +127,7 @@ Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](ht
 
 ### Refresh the README card daily
 
-Copy `codegrass.mjs`, `render.mjs`, and `solved.mjs` into the root of the repository that contains your README. Copy [the example workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in that repository.
+Copy `codegrass.mjs`, `render.mjs`, `forest.mjs`, and `solved.mjs` into the root of the repository that contains your README. Copy [the example workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in that repository.
 
 1. Add `SOLVED_HANDLE` as an Actions repository variable and `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as Actions repository secrets.
 2. From the default branch, run **Refresh Codegrass** once in the Actions tab. The workflow commits `codegrass.svg` only when the generated file changes. The target branch must allow pushes by the workflow token.
@@ -104,4 +135,4 @@ Copy `codegrass.mjs`, `render.mjs`, and `solved.mjs` into the root of the reposi
 
 ## 한국어
 
-원하는 배치의 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
+위 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.

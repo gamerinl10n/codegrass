@@ -1,11 +1,30 @@
-import { colors, render } from '../render.mjs';
+import { getCache } from '@vercel/functions';
+import { colors, render, styles } from '../render.mjs';
 import { fetchDailyActivity, SolvedActivityError } from '../solved.mjs';
 
 const hourMs = 60 * 60 * 1000;
 const calendarDate = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' });
 const cache = new Map();
 const inFlight = new Map();
-const weeks = 53;
+const periods = { '3m': 13, '6m': 26, '1y': 53 };
+const cacheOptions = { namespace: 'codegrass-activity-v1' };
+const rangeCache = {
+  async get(key) {
+    try {
+      const value = await getCache(cacheOptions).get(key);
+      return Array.isArray(value) ? value : null;
+    } catch {
+      return null;
+    }
+  },
+  async set(key, entries, ttl) {
+    try {
+      await getCache(cacheOptions).set(key, entries, { ttl });
+    } catch {
+      // Cache availability should not determine whether the card can render.
+    }
+  },
+};
 
 function error(message, status, headers = {}) {
   return new Response(message + '\n', {
@@ -14,14 +33,14 @@ function error(message, status, headers = {}) {
   });
 }
 
-async function activityFor(handle, end) {
-  const key = JSON.stringify([handle, end]);
+async function activityFor(handle, end, weeks) {
+  const key = JSON.stringify([handle, end, weeks]);
   const cached = cache.get(key);
   if (cached && cached.expires > Date.now()) return cached.days;
   if (inFlight.has(key)) return inFlight.get(key);
   if (inFlight.size >= 8) throw new SolvedActivityError('Too many active lookups.', 429);
 
-  const pending = fetchDailyActivity(handle, end, weeks, { signal: AbortSignal.timeout(20_000) })
+  const pending = fetchDailyActivity(handle, end, weeks, { signal: AbortSignal.timeout(20_000), rangeCache })
     .then(days => {
       cache.delete(key);
       cache.set(key, { days, expires: Date.now() + hourMs });
@@ -52,12 +71,15 @@ export default {
     }
     const size = query.get('size') ?? 'full';
     const period = query.get('period') ?? (size === 'half' ? '6m' : '1y');
-    const periods = { '3m': 13, '6m': 26, '1y': 53 };
     if (query.getAll('size').length > 1 || !['full', 'half'].includes(size)) {
       return error('Size must be full or half.', 400);
     }
     if (query.getAll('period').length > 1 || !Object.hasOwn(periods, period)) {
       return error('Period must be 3m, 6m, or 1y.', 400);
+    }
+    const style = query.get('style') ?? 'classic';
+    if (query.getAll('style').length > 1 || !styles.includes(style)) {
+      return error('Style must be one of: ' + styles.join(', ') + '.', 400);
     }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
@@ -65,8 +87,9 @@ export default {
 
     try {
       const end = calendarDate.format(new Date());
-      const days = await activityFor(handle, end);
-      const svg = render({ handle, days, end, weeks: periods[period], theme, color, size });
+      const weeks = periods[period];
+      const days = await activityFor(handle, end, weeks);
+      const svg = render({ handle, days, end, weeks, theme, color, size, style });
       return new Response(svg, {
         headers: {
           'Content-Type': 'image/svg+xml; charset=utf-8',

@@ -13,6 +13,7 @@ export async function fetchDailyActivity(handle, end, weeks, {
   clientSecret = process.env.SOLVED_CLIENT_SECRET,
   request = fetch,
   signal,
+  rangeCache,
 } = {}) {
   if (!clientId || !clientSecret) {
     throw new Error('Set SOLVED_CLIENT_ID and SOLVED_CLIENT_SECRET for --handle mode.');
@@ -20,9 +21,20 @@ export async function fetchDailyActivity(handle, end, weeks, {
   const last = new Date(end + 'T00:00:00Z');
   const start = +last - (last.getUTCDay() + (weeks - 1) * 7) * dayMs;
   const days = new Map();
-  for (let cursor = start; cursor <= +last; cursor += 31 * dayMs) {
+  const window = 31 * dayMs;
+  for (let cursor = start; cursor <= +last;) {
     const from = dateKey(cursor);
-    const to = dateKey(Math.min(+last, cursor + 30 * dayMs));
+    // Align cached ranges so overlapping cards can reuse complete blocks across days.
+    const boundary = rangeCache ? (Math.floor(cursor / window) + 1) * window : cursor + window;
+    const rangeEnd = Math.min(+last, boundary - dayMs);
+    const to = dateKey(rangeEnd);
+    const key = JSON.stringify([handle, from, to]);
+    cursor = rangeEnd + dayMs;
+    const cached = await rangeCache?.get(key);
+    if (cached) {
+      for (const [day, count] of cached) days.set(day, count);
+      continue;
+    }
     const url = new URL('/api/v4/users/' + encodeURIComponent(handle) + '/activity/days', 'https://solved.ac');
     url.search = new URLSearchParams({ from, to }).toString();
     let response;
@@ -47,6 +59,7 @@ export async function fetchDailyActivity(handle, end, weeks, {
     if (payload?.from !== from || payload.to !== to || !Array.isArray(payload.days)) {
       throw new Error('Unexpected activity response from solved.ac.');
     }
+    const entries = [];
     for (const entry of payload.days) {
       const { day, solvedCount } = entry ?? {};
       if (typeof day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(day)
@@ -56,7 +69,9 @@ export async function fetchDailyActivity(handle, end, weeks, {
         throw new Error('Invalid daily activity in solved.ac response.');
       }
       days.set(day, solvedCount);
+      entries.push([day, solvedCount]);
     }
+    await rangeCache?.set(key, entries, rangeEnd < +last - 2 * dayMs ? 7 * 86400 : 3600);
   }
   return days;
 }

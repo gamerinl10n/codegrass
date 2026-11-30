@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="169" viewBox="0 0 380 169" role="img" aria-labelledby="card-title card-description">
+  <title id="card-title">demo_solver · problem-solving activity</title>
+  <desc id="card-description">402 solved · 88 active days from 2026-05-31 through 2026-11-28. Growth stages: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
+  <defs>
+    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DCF4ED"/>
+      <stop offset=".65" stop-color="#F4FBF8"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="379" height="168" rx="12" fill="url(#surface)" stroke="#98DDCA"/>
+  <rect x="12.5" y="12.5" width="355" height="118" rx="10" fill="#FFFFFF" stroke="#98DDCA"/>
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <g font-size="10" fill="#42685F">
+      <text x="52" y="31">May</text><text x="96" y="31">Jul</text><text x="140" y="31">Aug</text><text x="195" y="31">Sep</text><text x="239" y="31">Oct</text><text x="294" y="31">Nov</text><text x="24" y="62">Mon</text><text x="24" y="88">Wed</text><text x="24" y="114">Fri</text>
+      <text x="22" y="153" font-size="11" font-weight="600">402 solved · 88 active days</text>
+      <text x="242" y="153">Less</text>
+      <text x="337" y="153">More</text>
+    </g>
+    <g transform="translate(52 40) scale(1 1)" fill="#E8F2EE"><title>2026-05-31: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(52 53) scale(1 1)" fill="#0F665D"><title>2026-06-01: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(52 66) scale(1 1)" fill="#E8F2EE"><title>2026-06-02: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(52 79) scale(1 1)" fill="#E8F2EE"><title>2026-06-03: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(52 92) scale(1 1)" fill="#E8F2EE"><title>2026-06-04: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(52 105) scale(1 1)" fill="#0F665D"><title>2026-06-05: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(52 118) scale(1 1)" fill="#0F665D"><title>2026-06-06: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(63 40) scale(1 1)" fill="#0F665D"><title>2026-06-07: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(63 53) scale(1 1)" fill="#0F665D"><title>2026-06-08: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(63 66) scale(1 1)" fill="#E8F2EE"><title>2026-06-09: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(63 79) scale(1 1)" fill="#E8F2EE"><title>2026-06-10: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(63 92) scale(1 1)" fill="#0F665D"><title>2026-06-11: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(63 105) scale(1 1)" fill="#E8F2EE"><title>2026-06-12: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(63 118) scale(1 1)" fill="#0F665D"><title>2026-06-13: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(74 40) scale(1 1)" fill="#E8F2EE"><title>2026-06-14: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(74 53) scale(1 1)" fill="#0F665D"><title>2026-06-15: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(74 66) scale(1 1)" fill="#E8F2EE"><title>2026-06-16: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(74 79) scale(1 1)" fill="#E8F2EE"><title>2026-06-17: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(74 92) scale(1 1)" fill="#E8F2EE"><title>2026-06-18: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(74 105) scale(1 1)" fill="#0F665D"><title>2026-06-19: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(74 118) scale(1 1)" fill="#0F665D"><title>2026-06-20: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(85 40) scale(1 1)" fill="#0F665D"><title>2026-06-21: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(85 53) scale(1 1)" fill="#0F665D"><title>2026-06-22: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(85 66) scale(1 1)" fill="#E8F2EE"><title>2026-06-23: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(85 79) scale(1 1)" fill="#E8F2EE"><title>2026-06-24: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(85 92) scale(1 1)" fill="#E8F2EE"><title>2026-06-25: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(85 105) scale(1 1)" fill="#0F665D"><title>2026-06-26: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(85 118) scale(1 1)" fill="#0F665D"><title>2026-06-27: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(96 40) scale(1 1)" fill="#0F665D"><title>2026-06-28: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(96 53) scale(1 1)" fill="#E8F2EE"><title>2026-06-29: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(96 66) scale(1 1)" fill="#E8F2EE"><title>2026-06-30: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(96 79) scale(1 1)" fill="#0F665D"><title>2026-07-01: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(96 92) scale(1 1)" fill="#E8F2EE"><title>2026-07-02: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(96 105) scale(1 1)" fill="#E8F2EE"><title>2026-07-03: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(96 118) scale(1 1)" fill="#0F665D"><title>2026-07-04: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(107 40) scale(1 1)" fill="#E8F2EE"><title>2026-07-05: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(107 53) scale(1 1)" fill="#E8F2EE"><title>2026-07-06: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(107 66) scale(1 1)" fill="#E8F2EE"><title>2026-07-07: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(107 79) scale(1 1)" fill="#E8F2EE"><title>2026-07-08: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(107 92) scale(1 1)" fill="#E8F2EE"><title>2026-07-09: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(107 105) scale(1 1)" fill="#0F665D"><title>2026-07-10: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(107 118) scale(1 1)" fill="#0F665D"><title>2026-07-11: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(118 40) scale(1 1)" fill="#E8F2EE"><title>2026-07-12: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(118 53) scale(1 1)" fill="#0F665D"><title>2026-07-13: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(118 66) scale(1 1)" fill="#E8F2EE"><title>2026-07-14: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(118 79) scale(1 1)" fill="#0F665D"><title>2026-07-15: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(118 92) scale(1 1)" fill="#E8F2EE"><title>2026-07-16: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(118 105) scale(1 1)" fill="#0F665D"><title>2026-07-17: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(118 118) scale(1 1)" fill="#0F665D"><title>2026-07-18: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(129 40) scale(1 1)" fill="#E8F2EE"><title>2026-07-19: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(129 53) scale(1 1)" fill="#E8F2EE"><title>2026-07-20: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(129 66) scale(1 1)" fill="#E8F2EE"><title>2026-07-21: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(129 79) scale(1 1)" fill="#E8F2EE"><title>2026-07-22: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(129 92) scale(1 1)" fill="#E8F2EE"><title>2026-07-23: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(129 105) scale(1 1)" fill="#0F665D"><title>2026-07-24: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(129 118) scale(1 1)" fill="#0F665D"><title>2026-07-25: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(140 40) scale(1 1)" fill="#0F665D"><title>2026-07-26: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(140 53) scale(1 1)" fill="#E8F2EE"><title>2026-07-27: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(140 66) scale(1 1)" fill="#E8F2EE"><title>2026-07-28: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(140 79) scale(1 1)" fill="#E8F2EE"><title>2026-07-29: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(140 92) scale(1 1)" fill="#0F665D"><title>2026-07-30: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(140 105) scale(1 1)" fill="#0F665D"><title>2026-07-31: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(140 118) scale(1 1)" fill="#E8F2EE"><title>2026-08-01: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(151 40) scale(1 1)" fill="#0F665D"><title>2026-08-02: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(151 53) scale(1 1)" fill="#0F665D"><title>2026-08-03: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(151 66) scale(1 1)" fill="#E8F2EE"><title>2026-08-04: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(151 79) scale(1 1)" fill="#0F665D"><title>2026-08-05: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(151 92) scale(1 1)" fill="#0F665D"><title>2026-08-06: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(151 105) scale(1 1)" fill="#0F665D"><title>2026-08-07: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(151 118) scale(1 1)" fill="#0F665D"><title>2026-08-08: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(162 40) scale(1 1)" fill="#0F665D"><title>2026-08-09: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(162 53) scale(1 1)" fill="#E8F2EE"><title>2026-08-10: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(162 66) scale(1 1)" fill="#E8F2EE"><title>2026-08-11: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(162 79) scale(1 1)" fill="#0F665D"><title>2026-08-12: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(162 92) scale(1 1)" fill="#E8F2EE"><title>2026-08-13: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(162 105) scale(1 1)" fill="#0F665D"><title>2026-08-14: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(162 118) scale(1 1)" fill="#0F665D"><title>2026-08-15: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(173 40) scale(1 1)" fill="#0F665D"><title>2026-08-16: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(173 53) scale(1 1)" fill="#E8F2EE"><title>2026-08-17: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(173 66) scale(1 1)" fill="#E8F2EE"><title>2026-08-18: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(173 79) scale(1 1)" fill="#0F665D"><title>2026-08-19: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(173 92) scale(1 1)" fill="#E8F2EE"><title>2026-08-20: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(173 105) scale(1 1)" fill="#E8F2EE"><title>2026-08-21: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(173 118) scale(1 1)" fill="#0F665D"><title>2026-08-22: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(184 40) scale(1 1)" fill="#E8F2EE"><title>2026-08-23: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(184 53) scale(1 1)" fill="#0F665D"><title>2026-08-24: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(184 66) scale(1 1)" fill="#E8F2EE"><title>2026-08-25: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(184 79) scale(1 1)" fill="#E8F2EE"><title>2026-08-26: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(184 92) scale(1 1)" fill="#0F665D"><title>2026-08-27: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(184 105) scale(1 1)" fill="#0F665D"><title>2026-08-28: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(184 118) scale(1 1)" fill="#E8F2EE"><title>2026-08-29: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 40) scale(1 1)" fill="#E8F2EE"><title>2026-08-30: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 53) scale(1 1)" fill="#E8F2EE"><title>2026-08-31: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 66) scale(1 1)" fill="#E8F2EE"><title>2026-09-01: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 79) scale(1 1)" fill="#E8F2EE"><title>2026-09-02: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 92) scale(1 1)" fill="#E8F2EE"><title>2026-09-03: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(195 105) scale(1 1)" fill="#0F665D"><title>2026-09-04: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(195 118) scale(1 1)" fill="#E8F2EE"><title>2026-09-05: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(206 40) scale(1 1)" fill="#E8F2EE"><title>2026-09-06: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(206 53) scale(1 1)" fill="#E8F2EE"><title>2026-09-07: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(206 66) scale(1 1)" fill="#E8F2EE"><title>2026-09-08: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(206 79) scale(1 1)" fill="#E8F2EE"><title>2026-09-09: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(206 92) scale(1 1)" fill="#0F665D"><title>2026-09-10: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(206 105) scale(1 1)" fill="#0F665D"><title>2026-09-11: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(206 118) scale(1 1)" fill="#0F665D"><title>2026-09-12: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(217 40) scale(1 1)" fill="#0F665D"><title>2026-09-13: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(217 53) scale(1 1)" fill="#E8F2EE"><title>2026-09-14: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(217 66) scale(1 1)" fill="#E8F2EE"><title>2026-09-15: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(217 79) scale(1 1)" fill="#E8F2EE"><title>2026-09-16: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(217 92) scale(1 1)" fill="#0F665D"><title>2026-09-17: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(217 105) scale(1 1)" fill="#0F665D"><title>2026-09-18: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(217 118) scale(1 1)" fill="#E8F2EE"><title>2026-09-19: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(228 40) scale(1 1)" fill="#0F665D"><title>2026-09-20: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(228 53) scale(1 1)" fill="#0F665D"><title>2026-09-21: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(228 66) scale(1 1)" fill="#E8F2EE"><title>2026-09-22: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(228 79) scale(1 1)" fill="#0F665D"><title>2026-09-23: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(228 92) scale(1 1)" fill="#E8F2EE"><title>2026-09-24: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(228 105) scale(1 1)" fill="#0F665D"><title>2026-09-25: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(228 118) scale(1 1)" fill="#0F665D"><title>2026-09-26: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(239 40) scale(1 1)" fill="#E8F2EE"><title>2026-09-27: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(239 53) scale(1 1)" fill="#E8F2EE"><title>2026-09-28: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(239 66) scale(1 1)" fill="#0F665D"><title>2026-09-29: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(239 79) scale(1 1)" fill="#0F665D"><title>2026-09-30: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(239 92) scale(1 1)" fill="#0F665D"><title>2026-10-01: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(239 105) scale(1 1)" fill="#0F665D"><title>2026-10-02: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(239 118) scale(1 1)" fill="#0F665D"><title>2026-10-03: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(250 40) scale(1 1)" fill="#0F665D"><title>2026-10-04: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(250 53) scale(1 1)" fill="#E8F2EE"><title>2026-10-05: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(250 66) scale(1 1)" fill="#E8F2EE"><title>2026-10-06: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(250 79) scale(1 1)" fill="#0F665D"><title>2026-10-07: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(250 92) scale(1 1)" fill="#0F665D"><title>2026-10-08: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(250 105) scale(1 1)" fill="#E8F2EE"><title>2026-10-09: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(250 118) scale(1 1)" fill="#0F665D"><title>2026-10-10: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(261 40) scale(1 1)" fill="#E8F2EE"><title>2026-10-11: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(261 53) scale(1 1)" fill="#E8F2EE"><title>2026-10-12: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(261 66) scale(1 1)" fill="#E8F2EE"><title>2026-10-13: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(261 79) scale(1 1)" fill="#E8F2EE"><title>2026-10-14: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(261 92) scale(1 1)" fill="#E8F2EE"><title>2026-10-15: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(261 105) scale(1 1)" fill="#0F665D"><title>2026-10-16: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(261 118) scale(1 1)" fill="#0F665D"><title>2026-10-17: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(272 40) scale(1 1)" fill="#E8F2EE"><title>2026-10-18: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(272 53) scale(1 1)" fill="#0F665D"><title>2026-10-19: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(272 66) scale(1 1)" fill="#0F665D"><title>2026-10-20: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(272 79) scale(1 1)" fill="#E8F2EE"><title>2026-10-21: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(272 92) scale(1 1)" fill="#E8F2EE"><title>2026-10-22: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(272 105) scale(1 1)" fill="#0F665D"><title>2026-10-23: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(272 118) scale(1 1)" fill="#E8F2EE"><title>2026-10-24: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(283 40) scale(1 1)" fill="#0F665D"><title>2026-10-25: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(283 53) scale(1 1)" fill="#E8F2EE"><title>2026-10-26: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(283 66) scale(1 1)" fill="#0F665D"><title>2026-10-27: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(283 79) scale(1 1)" fill="#0F665D"><title>2026-10-28: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(283 92) scale(1 1)" fill="#E8F2EE"><title>2026-10-29: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(283 105) scale(1 1)" fill="#E8F2EE"><title>2026-10-30: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(283 118) scale(1 1)" fill="#0F665D"><title>2026-10-31: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(294 40) scale(1 1)" fill="#0F665D"><title>2026-11-01: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(294 53) scale(1 1)" fill="#E8F2EE"><title>2026-11-02: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(294 66) scale(1 1)" fill="#E8F2EE"><title>2026-11-03: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(294 79) scale(1 1)" fill="#E8F2EE"><title>2026-11-04: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(294 92) scale(1 1)" fill="#0F665D"><title>2026-11-05: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(294 105) scale(1 1)" fill="#0F665D"><title>2026-11-06: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(294 118) scale(1 1)" fill="#E8F2EE"><title>2026-11-07: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(305 40) scale(1 1)" fill="#E8F2EE"><title>2026-11-08: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(305 53) scale(1 1)" fill="#0F665D"><title>2026-11-09: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(305 66) scale(1 1)" fill="#E8F2EE"><title>2026-11-10: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(305 79) scale(1 1)" fill="#0F665D"><title>2026-11-11: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(305 92) scale(1 1)" fill="#0F665D"><title>2026-11-12: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(305 105) scale(1 1)" fill="#0F665D"><title>2026-11-13: 6 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(305 118) scale(1 1)" fill="#E8F2EE"><title>2026-11-14: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(316 40) scale(1 1)" fill="#0F665D"><title>2026-11-15: 2 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(316 53) scale(1 1)" fill="#E8F2EE"><title>2026-11-16: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(316 66) scale(1 1)" fill="#0F665D"><title>2026-11-17: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(316 79) scale(1 1)" fill="#E8F2EE"><title>2026-11-18: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(316 92) scale(1 1)" fill="#E8F2EE"><title>2026-11-19: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(316 105) scale(1 1)" fill="#E8F2EE"><title>2026-11-20: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(316 118) scale(1 1)" fill="#0F665D"><title>2026-11-21: 9 solved</title><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g>
+    <g transform="translate(327 40) scale(1 1)" fill="#0F665D"><title>2026-11-22: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(327 53) scale(1 1)" fill="#E8F2EE"><title>2026-11-23: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(327 66) scale(1 1)" fill="#0F665D"><title>2026-11-24: 1 solved</title><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g>
+    <g transform="translate(327 79) scale(1 1)" fill="#E8F2EE"><title>2026-11-25: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(327 92) scale(1 1)" fill="#0F665D"><title>2026-11-26: 4 solved</title><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g>
+    <g transform="translate(327 105) scale(1 1)" fill="#E8F2EE"><title>2026-11-27: 0 solved</title><rect x="1" y="1" width="8" height="8" rx="2.5"/></g>
+    <g transform="translate(327 118) scale(1 1)" fill="#0F665D"><title>2026-11-28: 12 solved</title><path opacity=".68" d="M5 9.5C2.7 9.5 1.2 8.5 .7 6.8C2.8 6.8 4.1 7.8 5 9.5ZM5 9.5C5.9 7.8 7.2 6.8 9.3 6.8C8.8 8.5 7.3 9.5 5 9.5Z"/><path fill-rule="evenodd" d="M5 1.4C6.2-.1 8.1.9 7.9 2.6C9.7 2.8 9.9 4.8 8.2 5.5C8.8 7.1 7 8.2 5.7 7L5.5 9.5H4.5L4.3 7C3 8.2 1.2 7.1 1.8 5.5C.1 4.8.3 2.8 2.1 2.6C1.9.9 3.8-.1 5 1.4ZM6 4.1a1 1 0 1 0-2 0a1 1 0 1 0 2 0Z"/></g>
+    <g transform="translate(269 145) scale(1 1)" fill="#E8F2EE"><rect x="1" y="1" width="8" height="8" rx="2.5"/></g><g transform="translate(282 145) scale(1 1)" fill="#0F665D"><path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/></g><g transform="translate(295 145) scale(1 1)" fill="#0F665D"><path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/></g><g transform="translate(308 145) scale(1 1)" fill="#0F665D"><path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/></g><g transform="translate(321 145) scale(1 1)" fill="#0F665D"><path opacity=".68" d="M5 9.5C2.7 9.5 1.2 8.5 .7 6.8C2.8 6.8 4.1 7.8 5 9.5ZM5 9.5C5.9 7.8 7.2 6.8 9.3 6.8C8.8 8.5 7.3 9.5 5 9.5Z"/><path fill-rule="evenodd" d="M5 1.4C6.2-.1 8.1.9 7.9 2.6C9.7 2.8 9.9 4.8 8.2 5.5C8.8 7.1 7 8.2 5.7 7L5.5 9.5H4.5L4.3 7C3 8.2 1.2 7.1 1.8 5.5C.1 4.8.3 2.8 2.1 2.6C1.9.9 3.8-.1 5 1.4ZM6 4.1a1 1 0 1 0-2 0a1 1 0 1 0 2 0Z"/></g>
+  </g>
+</svg>

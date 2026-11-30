@@ -1,3 +1,5 @@
+import { forestScene } from "./forest.mjs";
+
 const mint = {
   light: {
     background: "#F4FBF8", tint: "#DCF4ED", panel: "#FFFFFF", border: "#98DDCA",
@@ -81,7 +83,37 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size}) {
+export const styles = Object.freeze(["classic", "garden", "block-garden", "forest"]);
+
+const plants = [
+  '<rect x="1" y="1" width="8" height="8" rx="2.5"/>',
+  '<path d="M1.5 8.8C1.7 4.2 4.7 2 9 1.5C8.9 5.9 6.2 8.7 1.5 8.8Z"/>',
+  '<path opacity=".72" d="M5 8C1.8 8 .5 5.9 .5 3C3.2 3.1 5.1 4.8 5 8Z"/><path d="M4.5 9C4.2 4.8 6 2 9.5 1C9.7 5 7.9 7.6 5.4 8.6V9.5H4.5Z"/>',
+  '<path opacity=".68" d="M5 8.8C2 8.8 .3 7.1 .3 4.3C3 4.4 4.6 6 5 8.8ZM5 8.8C5.4 6 7 4.4 9.7 4.3C9.7 7.1 8 8.8 5 8.8Z"/><path d="M4.5 9.5V6C2.8 4.1 3.3 2.3 5 .5C6.7 2.3 7.2 4.1 5.5 6V9.5Z"/>',
+  '<path opacity=".68" d="M5 9.5C2.7 9.5 1.2 8.5 .7 6.8C2.8 6.8 4.1 7.8 5 9.5ZM5 9.5C5.9 7.8 7.2 6.8 9.3 6.8C8.8 8.5 7.3 9.5 5 9.5Z"/><path fill-rule="evenodd" d="M5 1.4C6.2-.1 8.1.9 7.9 2.6C9.7 2.8 9.9 4.8 8.2 5.5C8.8 7.1 7 8.2 5.7 7L5.5 9.5H4.5L4.3 7C3 8.2 1.2 7.1 1.8 5.5C.1 4.8.3 2.8 2.1 2.6C1.9.9 3.8-.1 5 1.4ZM6 4.1a1 1 0 1 0-2 0a1 1 0 1 0 2 0Z"/>',
+];
+
+function plant(x, y, width, palette, intensity, label = "") {
+  const fill = intensity === 0 ? palette.levels[0] : palette.levels[4];
+  return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${fill}">${label}${plants[intensity]}</g>`;
+}
+
+const blockGrowth = [
+  "",
+  "",
+  '<path d="M4 6V3H3V2H5V3H7V4H5V6Z"/>',
+  '<path d="M2 6V4H1V3H3V6ZM5 6V2H6V3H7V6ZM8 6V3H9V6Z"/>',
+  '<path d="M1 6V4H2V3H3V6ZM5 6V2H6V6ZM8 6V4H9V6Z"/><path fill="#FFD477" d="M5 0H6V1H7V2H6V3H5V2H4V1H5Z"/>',
+];
+
+function block(x, y, width, palette, intensity, label = "") {
+  const tile = intensity === 0
+    ? `<path fill="${palette.levels[0]}" d="M0 3H10V10H0Z"/><path fill="#A78059" opacity=".24" d="M0 7H10V10H0ZM2 5H4V6H2ZM7 4H8V5H7Z"/>`
+    : `<path fill="#A78059" d="M0 6H10V10H0Z"/><path fill="#745538" d="M0 9H10V10H0ZM2 7H4V8H2ZM7 8H9V9H7Z"/><path fill="${palette.levels[4]}" d="M0 4H10V7H7V8H6V7H3V8H2V7H0Z"/><path fill="${palette.levels[3]}" d="M0 4H10V5H0Z"/>${blockGrowth[intensity]}`;
+  return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${palette.levels[4]}" shape-rendering="crispEdges">${label}${tile}</g>`;
+}
+
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = "classic"}) {
   if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
   const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");
@@ -93,8 +125,13 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     throw new RangeError("End must be a calendar date in YYYY-MM-DD form.");
   }
 
+  if (!styles.includes(style)) throw new RangeError("Unknown card style.");
+  const forest = style === "forest";
+  const forestDays = forest ? [] : null;
+  const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
-  const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
+  const calendarStart = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
+  const start = forest && weeks === 53 ? +lastDay - 364 * dayMs : calendarStart;
   const width = size === "half" ? 380 : size === "full" ? 760 : Math.max(392, 71 + weeks * 13);
   const step = Math.min(13, Math.floor((width - 71) / weeks));
   const cellWidth = step - 3;
@@ -116,6 +153,10 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     const y = gridY + day.getUTCDay() * 13;
     total += BigInt(count);
     if (count > 0) activeDays++;
+    if (forestDays) {
+      forestDays.push({ date, count });
+      continue;
+    }
 
     const month = day.getUTCMonth();
     if (month !== lastMonth) {
@@ -126,22 +167,30 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
       lastMonth = month;
     }
 
-    cells.push(`<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
+    const label = `<title>${date}: ${count} solved</title>`;
+    const intensity = level(count);
+    cells.push(drawTile ? drawTile(x, y, Math.min(10, step - 1), palette, intensity, label) : `<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[intensity]}">${label}</rect>`);
   }
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
-  const legendX = width - 138;
+  if (forestDays) {
+    return forestScene({
+      width, theme, palette, days: forestDays, total, activeDays, title,
+      description: `${summary} from ${dateKey(new Date(start))} through ${end}.`,
+    });
+  }
+  const legendX = width - 143;
   const legend = palette.levels.map((color, i) =>
-    `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
+    drawTile ? drawTile(legendX + 29 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
-    `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
+    `<text x="22" y="${gridY + row * 13 + 9}">${label}</text>`,
   ).join("");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="169" viewBox="0 0 ${width} 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
-  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. Color intensities: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
+  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. ${drawTile ? "Growth stages" : "Color intensities"}: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="${palette.tint}"/>
@@ -151,11 +200,11 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   <rect x=".5" y=".5" width="${width - 1}" height="168" rx="12" fill="url(#surface)" stroke="${palette.border}"/>
   <rect x="12.5" y="12.5" width="${width - 25}" height="118" rx="10" fill="${palette.panel}" stroke="${palette.border}"/>
   <g font-family="system-ui, -apple-system, sans-serif">
-    <g font-size="10" fill="${palette.muted}">
+    <g font-size="11" font-weight="500" fill="${palette.muted}">
       ${months.join("")}${weekLabels}
-      <text x="22" y="153" font-size="11" font-weight="600">${summary}</text>
+      <text x="22" y="153" font-size="12" font-weight="650">${summary}</text>
       <text x="${legendX}" y="153">Less</text>
-      <text x="${legendX + 95}" y="153">More</text>
+      <text x="${legendX + 97}" y="153">More</text>
     </g>
     ${cells.join("\n    ")}
     ${legend}
