@@ -26,11 +26,11 @@ Use `&size=half` for a 380px card next to a GitHub Stats card. Full width is 760
 
 ### Garden style
 
-Garden uses a seed for one solve, one leaf for two to four, two leaves for five to nine, and a flower for ten or more.
+Garden starts with one leaf on the first solved problem. Two to four solves grow a pair of leaves, five to nine grow a three-leaf sprout, and ten or more grow a flower.
 
 <p align="center">
   <img width="47%" alt="Classic grid" src="examples/classic-half.svg">
-  <img width="47%" alt="Garden grid with seeds, leaves and flowers" src="examples/garden-half.svg">
+  <img width="47%" alt="Garden grid with leaves, sprouts and flowers" src="examples/garden-half.svg">
 </p>
 
 Both examples show the same fictional activity. Select **Garden** in the card builder or add `&style=garden` to your card URL.
