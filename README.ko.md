@@ -6,19 +6,15 @@
 
 <p align="center"><img width="90%" src="examples/forest-half.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
 
-## How to use · 사용법
+<p align="center"><a href="https://codegrass.vercel.app/"><strong>카드 꾸미고 코드 복사 →</strong></a></p>
 
-1. [자동 갱신 워크플로](examples/refresh-codegrass.yml)를 복사해 프로필 저장소의 `.github/workflows/refresh-codegrass.yml`에 넣으세요.
-2. **Settings → Secrets and variables → Actions**에서 `SOLVED_HANDLE`을 저장소 변수로, `SOLVED_CLIENT_ID`와 `SOLVED_CLIENT_SECRET`을 저장소 시크릿으로 추가하세요. 앱 키는 [solved.ac Backstage](https://backstage.solved.ac/developer/apps)에서 발급받을 수 있어요.
-3. **Actions → Refresh Codegrass → Run workflow**를 실행하세요. `codegrass.svg`가 생성되면 README에 아래 한 줄을 붙이세요.
+## 사용법
+
+`your_handle`을 solved.ac 아이디로 바꿔 GitHub README에 붙여 넣으세요.
 
 ```md
-![내 풀이 숲](./codegrass.svg)
+![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
 ```
-
-워크플로가 매일 SVG를 갱신해요. 방문자에게는 저장소에 있는 SVG가 표시돼요. 워크플로의 실행 명령에서 `--style`, `--size`, `--theme`, `--color`, `--weeks`를 바꿀 수 있어요.
-
-[웹 미리보기에서 카드 꾸미기 →](https://codegrass.vercel.app/)
 
 ## 카드 배치 고르기
 
@@ -83,6 +79,23 @@
 
 카드 생성 페이지에서 **숲**을 고르거나 URL에 `&style=forest`를 추가하세요.
 
+## GitHub Actions로 직접 갱신하기
+
+내 저장소에서 하루 한 번 SVG를 만들어 표시하려면 아래 워크플로를 사용하세요.
+
+1. [자동 갱신 워크플로](examples/refresh-codegrass.yml)를 복사해 프로필 저장소의 `.github/workflows/refresh-codegrass.yml`에 넣으세요.
+2. **Settings → Secrets and variables → Actions**에서 `SOLVED_HANDLE`을 저장소 변수로, `SOLVED_CLIENT_ID`와 `SOLVED_CLIENT_SECRET`을 저장소 시크릿으로 추가하세요. 앱 키는 [solved.ac Backstage](https://backstage.solved.ac/developer/apps)에서 발급받을 수 있어요.
+3. **Actions → Refresh Codegrass → Run workflow**를 실행하세요. `codegrass.svg`가 생성되면 README에 아래 한 줄을 붙이세요.
+
+```md
+![내 풀이 숲](./codegrass.svg)
+```
+
+워크플로가 매일 SVG를 갱신해요. 방문자에게는 저장소에 있는 SVG가 표시돼요. 워크플로의 실행 명령에서 `--style`, `--size`, `--theme`, `--color`, `--weeks`를 바꿀 수 있어요.
+
+<details>
+<summary>직접 배포 및 CLI</summary>
+
 ## Vercel에 직접 배포하기
 
 1. 이 저장소를 Vercel로 가져오세요. 프로젝트 루트를 저장소 루트로 두고 프레임워크는 **Other**를 선택하세요.
@@ -138,3 +151,5 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ```
 
 [solved.ac v4 활동 API](https://backstage.solved.ac/developer/docs)는 공개 기록을 조회할 때도 앱 자격 증명이 필요해요. 시크릿은 소스나 README에 넣지 마세요. 공개할 권한이 있는 기록만 사용하세요. 로컬 JSON에는 자격 증명이 필요 없어요.
+
+</details>
