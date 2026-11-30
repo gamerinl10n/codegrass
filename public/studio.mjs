@@ -1,9 +1,9 @@
 import { translate, statusText, updateLanguage } from './studio-language.mjs';
+import { createDropdown } from './studio-dropdown.mjs';
 import { viewport, terrainTools, resetExplorer } from './forest-explorer.mjs';
 
 const form = document.querySelector('#controls');
 const image = document.querySelector('#card');
-const openCard = document.querySelector('#open-card');
 const previewStatus = document.querySelector('#preview-status');
 const embed = document.querySelector('#embed');
 const copy = document.querySelector('#copy');
@@ -46,7 +46,6 @@ function showPreview(settings) {
   viewport.hidden = true;
   terrainTools.hidden = true;
   statusText(previewStatus, 'Loading card…');
-  openCard.removeAttribute('href');
   copy.disabled = true;
   embed.value = '';
   statusText(copyStatus, '');
@@ -60,7 +59,6 @@ function showPreview(settings) {
     terrainTools.hidden = settings.style !== 'forest';
     resetExplorer(settings.size);
     statusText(previewStatus, '');
-    openCard.href = url;
     embed.value = embedCode(settings);
     copy.disabled = false;
   };
@@ -133,5 +131,10 @@ for (const field of form.elements) {
     field.value = value;
   }
 }
+const dropdowns = [...form.querySelectorAll('select')].map(createDropdown);
 updateLanguage();
+for (const sync of dropdowns) sync();
+document.querySelector('#language').addEventListener('languagechange', () => {
+  for (const sync of dropdowns) sync();
+});
 update();

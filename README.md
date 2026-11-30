@@ -157,3 +157,5 @@ Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](ht
 ## License
 
 Codegrass is released under the [MIT License](LICENSE).
+
+The card builder uses the CookieRun Typeface by Devsisters under the [CookieRun font license](public/fonts/COOKIE-RUN-LICENSE.txt).
