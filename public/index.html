@@ -40,12 +40,18 @@
               </select>
             </div>
           </div>
+          <div class="options">
+            <div><label class="field" for="size">Card width</label>
+              <select id="size" name="size"><option value="full">Full</option><option value="half">Half</option></select></div>
+            <div><label class="field" for="period">Activity period</label>
+              <select id="period" name="period"><option value="">Default</option><option value="3m">3 months</option><option value="6m">6 months</option><option value="1y">1 year</option></select></div>
+          </div>
           <button class="primary" type="submit">Update preview</button>
         </form>
         <section class="preview" aria-labelledby="preview-title">
           <div class="preview-head"><h2 id="preview-title">Card preview</h2><a id="open-card" target="_blank" rel="noopener">Open SVG ↗</a></div>
           <div class="card-frame">
-            <img id="card" alt="" width="760" height="169" hidden>
+            <img id="card" alt="" height="169" hidden>
             <p class="status" id="preview-status" role="status">Loading example card…</p>
           </div>
           <div class="output">
