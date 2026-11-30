@@ -53,7 +53,7 @@
           <button class="primary" type="submit" data-text>Update preview</button>
         </form>
         <section class="preview" aria-labelledby="preview-title">
-          <div class="preview-head"><h2 id="preview-title" data-text>Card preview</h2><a id="open-card" target="_blank" rel="noopener" data-text>Open SVG ↗</a></div>
+          <h2 id="preview-title" data-text>Card preview</h2>
           <div class="card-frame">
             <div id="terrain-view" tabindex="0" role="region" aria-label="Forest explorer" data-label hidden>
               <img id="card" alt="" height="169" draggable="false" hidden>
@@ -69,8 +69,10 @@
           <div class="output">
             <label class="field" for="embed" data-text>README code</label>
             <textarea id="embed" readonly rows="4" spellcheck="false"></textarea>
-            <button id="copy" type="button" disabled data-text>Copy README code</button>
-            <button id="share" type="button" data-text>Copy share link</button>
+            <div class="output-actions">
+              <button id="copy" class="primary" type="button" disabled data-text>Copy README code</button>
+              <button id="share" type="button" data-text>Copy share link</button>
+            </div>
             <input id="share-link" type="url" readonly hidden aria-label="Share link" data-label>
             <span id="copy-status" role="status"></span>
             <span id="share-status" role="status"></span>
@@ -78,7 +80,7 @@
         </section>
       </div>
     </main>
-    <footer><a href="https://solved.ac/" data-text>Powered by public solved.ac activity</a></footer>
+    <footer><a href="/fonts/COOKIE-RUN-LICENSE.txt" data-text>CookieRun Typeface by Devsisters</a></footer>
   </div>
 </body>
 </html>

@@ -157,3 +157,5 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ## 라이선스
 
 Codegrass는 [MIT 라이선스](LICENSE)로 배포해요.
+
+카드 생성 페이지는 [쿠키런 글꼴 라이선스](public/fonts/COOKIE-RUN-LICENSE.txt)에 따라 데브시스터즈의 쿠키런 글꼴을 사용해요.
