@@ -1,5 +1,7 @@
 <h1 align="center">Codegrass</h1>
 
+<p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
+
 <p align="center">Your solved.ac activity, sized for your GitHub profile.</p>
 
 <p align="center">
@@ -132,7 +134,3 @@ Copy `codegrass.mjs`, `render.mjs`, `forest.mjs`, and `solved.mjs` into the root
 1. Add `SOLVED_HANDLE` as an Actions repository variable and `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as Actions repository secrets.
 2. From the default branch, run **Refresh Codegrass** once in the Actions tab. The workflow commits `codegrass.svg` only when the generated file changes. The target branch must allow pushes by the workflow token.
 3. Reference `./codegrass.svg` in your README. Scheduled runs refresh the card daily.
-
-## 한국어
-
-위 마크다운에서 `your_handle`을 본인 solved.ac 아이디로 바꾸고 GitHub README에 붙이면 돼요. 직접 SVG 파일을 만들려면 solved.ac 앱의 ID와 시크릿을 환경 변수로 설정한 뒤 `--handle 내아이디`로 GitHub README용 SVG 잔디 카드를 만들 수 있어요. 자동 갱신은 위의 GitHub Actions 예시를 사용하세요. 앱 등록 없이 사용하려면 날짜별 풀이 건수를 JSON으로 준비하고 `--input`으로 불러오면 됩니다.
