@@ -185,3 +185,6 @@ footer {
 
 .card-frame { grid-template-columns: minmax(0, 1fr); }
 #terrain-view { min-width: 0; }
+
+.site-head nav { align-items: center; }
+#language { min-height: 34px; padding: .3rem .65rem; }
