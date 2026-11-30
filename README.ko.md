@@ -153,3 +153,7 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 [solved.ac v4 활동 API](https://backstage.solved.ac/developer/docs)는 공개 기록을 조회할 때도 앱 자격 증명이 필요해요. 시크릿은 소스나 README에 넣지 마세요. 공개할 권한이 있는 기록만 사용하세요. 로컬 JSON에는 자격 증명이 필요 없어요.
 
 </details>
+
+## 라이선스
+
+Codegrass는 [MIT 라이선스](LICENSE)로 배포해요.

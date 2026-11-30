@@ -34,9 +34,19 @@ function error(message, status, headers = {}) {
 }
 
 async function activityFor(handle, end, weeks) {
+  // A longer calendar window ending on the same day covers a shorter one.
+  for (const span of Object.values(periods)) {
+    if (span < weeks) continue;
+    const key = JSON.stringify([handle, end, span]);
+    const cached = cache.get(key);
+    if (cached && cached.expires > Date.now()) {
+      cache.delete(key);
+      cache.set(key, cached);
+      return cached.days;
+    }
+    if (cached) cache.delete(key);
+  }
   const key = JSON.stringify([handle, end, weeks]);
-  const cached = cache.get(key);
-  if (cached && cached.expires > Date.now()) return cached.days;
   if (inFlight.has(key)) return inFlight.get(key);
   if (inFlight.size >= 8) throw new SolvedActivityError('Too many active lookups.', 429);
 
@@ -58,28 +68,22 @@ export default {
 
     const query = new URL(request.url).searchParams;
     const handle = query.get('handle');
-    const theme = query.get('theme') ?? 'light';
     if (query.getAll('handle').length !== 1 || !/^[a-zA-Z0-9_]{1,32}$/.test(handle)) {
       return error('Provide a solved.ac handle using ?handle=your_handle.', 400);
     }
-    if (query.getAll('theme').length > 1 || !['light', 'dark'].includes(theme)) {
-      return error('Theme must be light or dark.', 400);
-    }
-    const color = query.get('color') ?? 'mint';
-    if (query.getAll('color').length > 1 || !colors.includes(color)) {
-      return error('Color must be one of: ' + colors.join(', ') + '.', 400);
-    }
-    const size = query.get('size') ?? 'full';
-    const period = query.get('period') ?? (size === 'half' ? '6m' : '1y');
-    if (query.getAll('size').length > 1 || !['full', 'half'].includes(size)) {
-      return error('Size must be full or half.', 400);
-    }
-    if (query.getAll('period').length > 1 || !Object.hasOwn(periods, period)) {
-      return error('Period must be 3m, 6m, or 1y.', 400);
-    }
-    const style = query.get('style') ?? 'classic';
-    if (query.getAll('style').length > 1 || !styles.includes(style)) {
-      return error('Style must be one of: ' + styles.join(', ') + '.', 400);
+    const options = {
+      theme: query.get('theme') ?? 'light',
+      color: query.get('color') ?? 'mint',
+      size: query.get('size') ?? 'full',
+      style: query.get('style') ?? 'classic',
+    };
+    const period = query.get('period') ?? (options.size === 'half' ? '6m' : '1y');
+    const allowed = { theme: ['light', 'dark'], color: colors, size: ['full', 'half'], period: Object.keys(periods), style: styles };
+    for (const [name, choices] of Object.entries(allowed)) {
+      const value = name === 'period' ? period : options[name];
+      if (query.getAll(name).length > 1 || !choices.includes(value)) {
+        return error(`Invalid ${name}. Choose from: ${choices.join(', ')}.`, 400);
+      }
     }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
@@ -89,7 +93,7 @@ export default {
       const end = calendarDate.format(new Date());
       const weeks = periods[period];
       const days = await activityFor(handle, end, weeks);
-      const svg = render({ handle, days, end, weeks, theme, color, size, style });
+      const svg = render({ handle, days, end, weeks, ...options });
       return new Response(svg, {
         headers: {
           'Content-Type': 'image/svg+xml; charset=utf-8',

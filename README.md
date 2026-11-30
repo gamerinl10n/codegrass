@@ -153,3 +153,7 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](https://backstage.solved.ac/developer/docs). Public activity requires app credentials. Keep the secret out of source files and README links. Only publish activity you have permission to share. Local JSON is available without credentials.
 
 </details>
+
+## License
+
+Codegrass is released under the [MIT License](LICENSE).
