@@ -1,0 +1,53 @@
+const dayMs = 86_400_000;
+const dateKey = time => new Date(time).toISOString().slice(0, 10);
+
+export async function fetchDailyActivity(handle, end, weeks, {
+  clientId = process.env.SOLVED_CLIENT_ID,
+  clientSecret = process.env.SOLVED_CLIENT_SECRET,
+  request = fetch,
+} = {}) {
+  if (!clientId || !clientSecret) {
+    throw new Error('Set SOLVED_CLIENT_ID and SOLVED_CLIENT_SECRET for --handle mode.');
+  }
+  const last = new Date(end + 'T00:00:00Z');
+  const start = +last - (last.getUTCDay() + (weeks - 1) * 7) * dayMs;
+  const days = new Map();
+  for (let cursor = start; cursor <= +last; cursor += 31 * dayMs) {
+    const from = dateKey(cursor);
+    const to = dateKey(Math.min(+last, cursor + 30 * dayMs));
+    const url = new URL('/api/v4/users/' + encodeURIComponent(handle) + '/activity/days', 'https://solved.ac');
+    url.search = new URLSearchParams({ from, to }).toString();
+    let response;
+    try {
+      response = await request(url, {
+        headers: { accept: 'application/json', 'x-client-id': clientId, 'x-client-secret': clientSecret },
+        redirect: 'error',
+        signal: AbortSignal.timeout(15_000),
+      });
+    } catch {
+      throw new Error('Could not reach the solved.ac API.');
+    }
+    if (response.status === 401 || response.status === 403) {
+      throw new Error('solved.ac rejected the app credentials or access to this activity.');
+    }
+    if (response.status === 404) throw new Error('solved.ac user was not found.');
+    if (response.status === 429) throw new Error('solved.ac API rate limit reached. Try again later.');
+    if (!response.ok) throw new Error('solved.ac API returned HTTP ' + response.status + '.');
+
+    const payload = await response.json().catch(() => null);
+    if (payload?.from !== from || payload.to !== to || !Array.isArray(payload.days)) {
+      throw new Error('Unexpected activity response from solved.ac.');
+    }
+    for (const entry of payload.days) {
+      const { day, solvedCount } = entry ?? {};
+      if (typeof day !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(day)
+        || !Number.isFinite(Date.parse(day)) || dateKey(Date.parse(day)) !== day
+        || day < from || day > to || days.has(day)
+        || !Number.isSafeInteger(solvedCount) || solvedCount < 0) {
+        throw new Error('Invalid daily activity in solved.ac response.');
+      }
+      days.set(day, solvedCount);
+    }
+  }
+  return days;
+}
