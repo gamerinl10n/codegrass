@@ -12,7 +12,13 @@ Replace `your_handle` with your solved.ac handle.
 ![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle)
 ```
 
-Add `&theme=dark` for the dark palette. The endpoint generates a rolling activity card from public solved.ac daily counts.
+Choose a palette with `&color=blue`. Available colors are `mint`, `blue`, `violet`, `rose`, `amber`, `slate`. The default is `mint`.
+
+Add `&theme=dark` to use a dark background with any palette.
+
+```md
+![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet&theme=dark)
+```
 
 ### Host Codegrass on Vercel
 
