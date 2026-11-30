@@ -81,7 +81,7 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export const styles = Object.freeze(["classic", "garden"]);
+export const styles = Object.freeze(["classic", "garden", "block-garden"]);
 
 const plants = [
   '<rect x="1" y="1" width="8" height="8" rx="2.5"/>',
@@ -94,6 +94,21 @@ const plants = [
 function plant(x, y, width, palette, intensity, label = "") {
   const fill = intensity === 0 ? palette.levels[0] : palette.levels[4];
   return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${fill}">${label}${plants[intensity]}</g>`;
+}
+
+const blockGrowth = [
+  "",
+  "",
+  '<path d="M4 6V3H3V2H5V3H7V4H5V6Z"/>',
+  '<path d="M2 6V4H1V3H3V6ZM5 6V2H6V3H7V6ZM8 6V3H9V6Z"/>',
+  '<path d="M1 6V4H2V3H3V6ZM5 6V2H6V6ZM8 6V4H9V6Z"/><path fill="#FFD477" d="M5 0H6V1H7V2H6V3H5V2H4V1H5Z"/>',
+];
+
+function block(x, y, width, palette, intensity, label = "") {
+  const tile = intensity === 0
+    ? `<path fill="${palette.levels[0]}" d="M0 3H10V10H0Z"/><path fill="#A78059" opacity=".24" d="M0 7H10V10H0ZM2 5H4V6H2ZM7 4H8V5H7Z"/>`
+    : `<path fill="#A78059" d="M0 6H10V10H0Z"/><path fill="#745538" d="M0 9H10V10H0ZM2 7H4V8H2ZM7 8H9V9H7Z"/><path fill="${palette.levels[4]}" d="M0 4H10V7H7V8H6V7H3V8H2V7H0Z"/><path fill="${palette.levels[3]}" d="M0 4H10V5H0Z"/>${blockGrowth[intensity]}`;
+  return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${palette.levels[4]}" shape-rendering="crispEdges">${label}${tile}</g>`;
 }
 
 export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = "classic"}) {
@@ -109,7 +124,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   }
 
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
-  const garden = style === "garden";
+  const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
   const width = size === "half" ? 380 : size === "full" ? 760 : Math.max(392, 71 + weeks * 13);
@@ -145,14 +160,14 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
     const label = `<title>${date}: ${count} solved</title>`;
     const intensity = level(count);
-    cells.push(garden ? plant(x, y, Math.min(10, step - 1), palette, intensity, label) : `<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[intensity]}">${label}</rect>`);
+    cells.push(drawTile ? drawTile(x, y, Math.min(10, step - 1), palette, intensity, label) : `<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[intensity]}">${label}</rect>`);
   }
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
   const legendX = width - 138;
   const legend = palette.levels.map((color, i) =>
-    garden ? plant(legendX + 27 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
+    drawTile ? drawTile(legendX + 27 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
     `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
@@ -160,7 +175,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="169" viewBox="0 0 ${width} 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
-  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. ${garden ? "Growth stages" : "Color intensities"}: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
+  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. ${drawTile ? "Growth stages" : "Color intensities"}: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="${palette.tint}"/>
