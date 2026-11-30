@@ -35,6 +35,14 @@ Garden starts with one leaf on the first solved problem. Two to four solves grow
 
 Both examples show the same fictional activity. Select **Garden** in the card builder or add `&style=garden` to your card URL.
 
+### Block Garden
+
+Each day is a pixel tile. Empty soil turns into a grass block after the first solve, then grows a sprout, taller grass, and a flower.
+
+![Block Garden half-width example](examples/block-garden-half.svg)
+
+Select **Block Garden** in the card builder or add `&style=block-garden` to your card URL.
+
 ### Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
