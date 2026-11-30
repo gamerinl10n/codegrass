@@ -1,0 +1,57 @@
+#!/usr/bin/env node
+import { readFile, writeFile } from 'node:fs/promises';
+import { parseArgs } from 'node:util';
+import { render } from './render.mjs';
+
+const usage = 'Usage: node codegrass.mjs --input activity.json [--output codegrass.svg] [--theme light|dark] [--weeks 1..53] [--end YYYY-MM-DD]';
+
+function validDate(value) {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(value);
+  return Number.isFinite(+date) && date.toISOString().slice(0, 10) === value;
+}
+
+try {
+  const { values } = parseArgs({
+    options: {
+      input: { type: 'string' },
+      output: { type: 'string', default: 'codegrass.svg' },
+      theme: { type: 'string', default: 'light' },
+      weeks: { type: 'string', default: '53' },
+      end: { type: 'string' },
+      help: { type: 'boolean', short: 'h' },
+    },
+  });
+  if (values.help) {
+    console.log(usage);
+  } else {
+    if (!values.input) throw new Error(usage);
+    const weeks = Number(values.weeks);
+    if (!/^\d+$/.test(values.weeks) || weeks < 1 || weeks > 53) {
+      throw new Error('--weeks must be a whole number from 1 to 53.');
+    }
+    if (!['light', 'dark'].includes(values.theme)) throw new Error('--theme must be light or dark.');
+
+    const activity = JSON.parse(await readFile(values.input, 'utf8'));
+    if (typeof activity?.handle !== 'string' || !/^[a-zA-Z0-9_]{1,32}$/.test(activity.handle)) {
+      throw new Error('handle must contain 1 to 32 letters, digits or underscores.');
+    }
+    if (!activity.days || typeof activity.days !== 'object' || Array.isArray(activity.days)) {
+      throw new Error('days must be an object mapping YYYY-MM-DD dates to counts.');
+    }
+    const days = new Map(Object.entries(activity.days));
+    for (const [date, count] of days) {
+      if (!validDate(date) || !Number.isSafeInteger(count) || count < 0) {
+        throw new Error(`Invalid activity entry for ${JSON.stringify(date)}.`);
+      }
+    }
+    const today = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Asia/Seoul' }).format(new Date());
+    const end = values.end ?? activity.end ?? today;
+    if (!validDate(end) || end < '0002-01-01') throw new Error('Invalid end date. Use YYYY-MM-DD.');
+    await writeFile(values.output, render({ handle: activity.handle, days, end, weeks, theme: values.theme }));
+    console.log(`Wrote ${values.output}`);
+  }
+} catch (error) {
+  console.error(`codegrass: ${error.message}`);
+  process.exitCode = 1;
+}
