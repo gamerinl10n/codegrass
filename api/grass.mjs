@@ -61,7 +61,7 @@ export default {
     }
     const style = query.get('style') ?? 'classic';
     if (query.getAll('style').length > 1 || !styles.includes(style)) {
-      return error('Style must be classic or garden.', 400);
+      return error('Style must be classic, garden, or block-garden.', 400);
     }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
