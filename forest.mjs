@@ -36,22 +36,50 @@ function oak(colors) {
   <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/>`;
 }
 
-function flowers(colors, seed) {
-  const bloom = colors.flower[seed % colors.flower.length];
-  return `<path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="${colors.turf}" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="${bloom}"/><circle cx="5" cy="-3" r="1.1" fill="${bloom}"/>`;
+function birch(colors) {
+  return `<path d="M-1.4 0 -1.1-23H1.1L1.4 0Z" fill="${colors.stone}"/>
+  <path d="M-1.2-4h2.5m-2.5-5h1.7m-.1-5h1" stroke="${colors.trunk}" stroke-width="1"/>
+  <path d="M0-32Q10-30 9-21Q12-11 1-12Q-9-12-8-21Q-10-28 0-32Z" fill="${colors.oak[0]}"/>
+  <path d="M0-31Q7-29 6-23Q8-17 1-17Q-6-17-6-23Q-7-28 0-31Z" fill="${colors.oak[2]}"/>`;
+}
+
+function cherry(colors) {
+  return `<path d="M-1.5 0v-11l-4-4 1-1 4 3 5-5 1 1-4 6V0Z" fill="${colors.trunk}"/>
+  <path d="M-10-13Q-15-18-9-22Q-10-28-4-27Q0-33 5-27Q11-28 12-22Q16-16 8-13Q3-9-1-12Q-5-9-10-13Z" fill="${colors.flower[2]}"/>
+  <path d="M-8-19Q-8-25-3-24Q0-28 4-24Q9-25 9-20Q5-17 1-20Q-3-16-8-19Z" fill="${colors.flower[1]}" opacity=".75"/>`;
+}
+
+const trees = [pine, oak, birch, cherry];
+
+function meadow(colors, seed, blooming) {
+  const grass = seed % 2
+    ? "M0 0q-1-3-3-3m3 3q0-4 2-5m-2 5q2-2 4-2"
+    : "M0 0q-2-3-4-2m4 2q0-3-1-4m1 4q1-3 4-3";
+  const blooms = [
+    '<path d="M2-5h4m-2-2v4" fill="none" stroke="currentColor" stroke-width="1.6"/>',
+    '<path d="M2-6 4-7 6-6 5-4H3Z" fill="currentColor"/>',
+    '<circle cx="4" cy="-5.5" r="1.6" fill="currentColor"/><circle cx="7" cy="-3" r="1" fill="currentColor"/>',
+  ];
+  const flower = seed % blooms.length;
+  return `<path d="${grass}" fill="none" stroke="${colors.turf}" stroke-width="1.2" stroke-linecap="round"/>${blooming
+    ? `<g color="${colors.flower[flower]}"><path d="M2 0 4-5" stroke="${colors.turf}" stroke-width=".9"/>${blooms[flower]}</g>`
+    : ""}`;
 }
 
 function tile({ x, y, index, day, leftEdge, rightEdge }, colors, empty) {
   const { date, count } = day;
   const grass = count > 0 ? colors.grass[index % colors.grass.length] : empty[index % empty.length];
-  const tree = index % 3 === 0 ? pine : oak;
+  const seed = Math.imul(index + 1, 2654435761) >>> 0;
+  const tree = trees[(seed >>> 12) % trees.length];
   const treeScale = Math.min(1.16, .84 + Math.log2(count + 1) * .062);
   const left = leftEdge ? `<path d="M-7 7 17 9V23L-7 21Z" fill="${colors.soilShade}"/>` : "";
   const right = rightEdge ? `<path d="M17 9 24 2V16L17 23Z" fill="${colors.soil}"/>` : "";
   const plant = count > 0 ? `<g transform="translate(8.5 6) scale(${treeScale})">${tree(colors)}</g>` : "";
-  const bloom = count >= 5 ? `<g transform="translate(15 7) scale(.72)">${flowers(colors, index)}</g>` : "";
-  return `<g transform="translate(${x} ${y})"><title>${date}: ${count} solved</title>${left}${right}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".58" stroke-width=".85"/>${plant}${bloom}</g>`;
+  const groundcover = count > 0 || seed % 7 < 3
+    ? `<g transform="translate(${count ? 15 : 6 + seed % 7} 6) scale(${count ? .85 : .63})" opacity="${count ? 1 : .64}">${meadow(colors, seed, count >= 4 || (!count && seed % 5 === 0))}</g>`
+    : "";
+  const extra = count >= 8 ? `<g transform="translate(0 5) scale(.7)">${meadow(colors, seed + 1, true)}</g>` : "";
+  return `<g transform="translate(${x} ${y})"><title>${date}: ${count} solved</title>${left}${right}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".58" stroke-width=".85"/>${groundcover}${extra}${plant}</g>`;
 }
 
 export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
