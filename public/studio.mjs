@@ -9,11 +9,12 @@ const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
 let selection;
 let requestId = 0;
 
-function cardUrl({ handle, color, size, period }, theme) {
+function cardUrl({ handle, color, size, period, style }, theme) {
   const url = new URL('/api/grass', window.location.origin);
   url.searchParams.set('handle', handle);
   if (color !== 'mint') url.searchParams.set('color', color);
   if (size === 'half') url.searchParams.set('size', size);
+  if (style === 'garden') url.searchParams.set('style', style);
   if (period) url.searchParams.set('period', period);
   if (theme === 'dark') url.searchParams.set('theme', 'dark');
   return url.href;
