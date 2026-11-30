@@ -55,8 +55,16 @@
         <section class="preview" aria-labelledby="preview-title">
           <div class="preview-head"><h2 id="preview-title">Card preview</h2><a id="open-card" target="_blank" rel="noopener">Open SVG ↗</a></div>
           <div class="card-frame">
-            <img id="card" alt="" height="169" hidden>
+            <div id="terrain-view" tabindex="0" role="region" aria-label="Forest explorer" hidden>
+              <img id="card" alt="" height="169" draggable="false" hidden>
+            </div>
             <p class="status" id="preview-status" role="status">Loading example card…</p>
+          </div>
+          <div id="terrain-tools" class="terrain-tools" hidden>
+            <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+            <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+            <button id="zoom-reset" type="button">Reset view</button>
+            <span>Scroll to zoom · Drag to pan</span>
           </div>
           <div class="output">
             <label class="field" for="embed">README code</label>
