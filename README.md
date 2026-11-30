@@ -24,6 +24,17 @@ Add `&theme=dark` to use a dark background with any palette.
 
 Use `&size=half` for a 380px card next to a GitHub Stats card. Full width is 760px. Half width defaults to six months (26 calendar columns), and full width defaults to one year (53 columns). Set `&period=3m`, `&period=6m`, or `&period=1y` to choose a period for either width.
 
+### Garden style
+
+Garden uses a seed for one solve, one leaf for two to four, two leaves for five to nine, and a flower for ten or more.
+
+<p align="center">
+  <img width="47%" alt="Classic grid" src="examples/classic-half.svg">
+  <img width="47%" alt="Garden grid with seeds, leaves and flowers" src="examples/garden-half.svg">
+</p>
+
+Both examples show the same fictional activity. Select **Garden** in the card builder or add `&style=garden` to your card URL.
+
 ### Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.

@@ -1,4 +1,4 @@
-import { colors, render } from '../render.mjs';
+import { colors, render, styles } from '../render.mjs';
 import { fetchDailyActivity, SolvedActivityError } from '../solved.mjs';
 
 const hourMs = 60 * 60 * 1000;
@@ -59,6 +59,10 @@ export default {
     if (query.getAll('period').length > 1 || !Object.hasOwn(periods, period)) {
       return error('Period must be 3m, 6m, or 1y.', 400);
     }
+    const style = query.get('style') ?? 'classic';
+    if (query.getAll('style').length > 1 || !styles.includes(style)) {
+      return error('Style must be classic or garden.', 400);
+    }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
     }
@@ -66,7 +70,7 @@ export default {
     try {
       const end = calendarDate.format(new Date());
       const days = await activityFor(handle, end);
-      const svg = render({ handle, days, end, weeks: periods[period], theme, color, size });
+      const svg = render({ handle, days, end, weeks: periods[period], theme, color, size, style });
       return new Response(svg, {
         headers: {
           'Content-Type': 'image/svg+xml; charset=utf-8',

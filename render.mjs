@@ -81,7 +81,22 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size}) {
+export const styles = Object.freeze(["classic", "garden"]);
+
+const plants = [
+  '<rect x="1" y="1" width="8" height="8" rx="2.5"/>',
+  '<circle cx="5" cy="6" r="1.8"/>',
+  '<path d="M2 8C1 4 5 1 9 2C9 6 6 9 2 8Z"/>',
+  '<path d="M5 9V6C2 7 0 5 0 2C3 2 5 3 5 5C5 2 7 1 10 1C10 5 8 7 6 6V9Z"/>',
+  '<path fill-rule="evenodd" d="M5 3C2-1 0 2 2 5C-1 7 1 10 4 8C5 11 8 10 8 7C11 6 10 2 7 3C7 0 4 0 5 3ZM6.2 5.6a1.2 1.2 0 1 0-2.4 0a1.2 1.2 0 1 0 2.4 0Z"/>',
+];
+
+function plant(x, y, width, palette, intensity, label = "") {
+  const fill = intensity === 0 ? palette.levels[0] : palette.levels[4];
+  return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${fill}">${label}${plants[intensity]}</g>`;
+}
+
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = "classic"}) {
   if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
   const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");
@@ -93,6 +108,8 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     throw new RangeError("End must be a calendar date in YYYY-MM-DD form.");
   }
 
+  if (!styles.includes(style)) throw new RangeError("Unknown card style.");
+  const garden = style === "garden";
   const palette = themes[theme];
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
   const width = size === "half" ? 380 : size === "full" ? 760 : Math.max(392, 71 + weeks * 13);
@@ -126,14 +143,16 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
       lastMonth = month;
     }
 
-    cells.push(`<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
+    const label = `<title>${date}: ${count} solved</title>`;
+    const intensity = level(count);
+    cells.push(garden ? plant(x, y, Math.min(10, step - 1), palette, intensity, label) : `<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[intensity]}">${label}</rect>`);
   }
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
   const legendX = width - 138;
   const legend = palette.levels.map((color, i) =>
-    `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
+    garden ? plant(legendX + 27 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,
   ).join("");
   const weekLabels = [["Mon", 1], ["Wed", 3], ["Fri", 5]].map(([label, row]) =>
     `<text x="24" y="${gridY + row * 13 + 9}">${label}</text>`,
@@ -141,7 +160,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="169" viewBox="0 0 ${width} 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
-  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. Color intensities: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
+  <desc id="card-description">${summary} from ${dateKey(new Date(start))} through ${end}. ${garden ? "Growth stages" : "Color intensities"}: 0, 1, 2 to 4, 5 to 9, and 10 or more problems.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="${palette.tint}"/>
