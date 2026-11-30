@@ -81,7 +81,7 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light", color = "mint"}) {
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size}) {
   if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
   const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");
@@ -95,7 +95,9 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   const palette = themes[theme];
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
-  const width = Math.max(392, 71 + weeks * 13);
+  const width = size === "half" ? 380 : size === "full" ? 760 : Math.max(392, 71 + weeks * 13);
+  const step = Math.min(13, Math.floor((width - 71) / weeks));
+  const cellWidth = step - 3;
   const gridX = 52;
   const gridY = 40;
   const cells = [];
@@ -110,7 +112,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     const date = dateKey(day);
     const count = days.get(date) ?? 0;
     if (!Number.isSafeInteger(count) || count < 0) throw new RangeError("Daily counts must be nonnegative safe integers.");
-    const x = gridX + Math.floor(offset / 7) * 13;
+    const x = gridX + Math.floor(offset / 7) * step;
     const y = gridY + day.getUTCDay() * 13;
     total += BigInt(count);
     if (count > 0) activeDays++;
@@ -124,7 +126,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
       lastMonth = month;
     }
 
-    cells.push(`<rect x="${x}" y="${y}" width="10" height="10" rx="3" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
+    cells.push(`<rect x="${x}" y="${y}" width="${cellWidth}" height="10" rx="${Math.min(3, cellWidth / 2)}" fill="${palette.levels[level(count)]}"><title>${date}: ${count} solved</title></rect>`);
   }
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
