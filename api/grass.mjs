@@ -1,4 +1,4 @@
-import { render } from '../render.mjs';
+import { colors, render } from '../render.mjs';
 import { fetchDailyActivity, SolvedActivityError } from '../solved.mjs';
 
 const hourMs = 60 * 60 * 1000;
@@ -46,6 +46,10 @@ export default {
     if (query.getAll('theme').length > 1 || !['light', 'dark'].includes(theme)) {
       return error('Theme must be light or dark.', 400);
     }
+    const color = query.get('color') ?? 'mint';
+    if (query.getAll('color').length > 1 || !colors.includes(color)) {
+      return error('Color must be one of: ' + colors.join(', ') + '.', 400);
+    }
     if (!process.env.SOLVED_CLIENT_ID || !process.env.SOLVED_CLIENT_SECRET) {
       return error('Codegrass is awaiting server configuration.', 503);
     }
@@ -53,7 +57,7 @@ export default {
     try {
       const end = calendarDate.format(new Date());
       const days = await activityFor(handle, end);
-      const svg = render({ handle, days, end, weeks, theme });
+      const svg = render({ handle, days, end, weeks, theme, color });
       return new Response(svg, {
         headers: {
           'Content-Type': 'image/svg+xml; charset=utf-8',
