@@ -9,10 +9,12 @@ const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
 let selection;
 let requestId = 0;
 
-function cardUrl({ handle, color }, theme) {
+function cardUrl({ handle, color, size, period }, theme) {
   const url = new URL('/api/grass', window.location.origin);
   url.searchParams.set('handle', handle);
   if (color !== 'mint') url.searchParams.set('color', color);
+  if (size === 'half') url.searchParams.set('size', size);
+  if (period) url.searchParams.set('period', period);
   if (theme === 'dark') url.searchParams.set('theme', 'dark');
   return url.href;
 }
@@ -46,6 +48,7 @@ function showPreview(settings) {
   pending.onload = () => {
     if (current !== requestId) return;
     image.src = url;
+    image.style.maxWidth = settings.size === 'half' ? '380px' : '760px';
     image.alt = `solved.ac activity for ${settings.handle}`;
     image.hidden = false;
     previewStatus.textContent = '';
