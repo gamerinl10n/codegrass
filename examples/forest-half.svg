@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="169" viewBox="0 0 380 169" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">demo_solver · problem-solving activity</title>
-  <desc id="card-description">460 solved · 104 active days from 2025-11-29 through 2026-11-28. 34 active weeks. 104 of 365 days filled.</desc>
+  <desc id="card-description">460 solved · 104 active days from 2025-11-29 through 2026-11-28. 104 of 365 days filled.</desc>
   <defs>
     <radialGradient id="forest-sky" cx=".49" cy=".43" r=".72">
       <stop stop-color="#DCF4ED"/><stop offset="1" stop-color="#F4FBF8"/>
@@ -10,592 +10,830 @@
   <g aria-hidden="true">
     <path d="M24 43h17m-10 6h17M325 105h23m-17 6h17" fill="none" stroke="#42685F" opacity=".18" stroke-linecap="round"/>
     <path d="M45 92v6m-3-3h6m276 -50v6m-3-3h6" fill="none" stroke="#42685F" opacity=".26" stroke-linecap="round"/>
-    <g transform="translate(181.15986394557822 26.336734693877553) scale(0.7687074829931972)">
-      <ellipse cx="11.5" cy="122" rx="125.58" ry="11" fill="#42685F" opacity=".11"/>
-      <g transform="translate(0 0)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><g transform="translate(-4 13)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g>
-    <path d="m5 9 4-2 5 2-3 2-5 0z" fill="#E0D6B4" stroke="#80AC5F" stroke-width=".55"/></g>
-<g transform="translate(-23 10)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(0.9270217309120468)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(23 10)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><path d="M-8 12q-7-3-3-5h8q6 0 8-3l6 2q-2 4-9 4h-8q-3 0 1 2Z" fill="#E0D6B4" opacity=".82"/></g>
-<g transform="translate(-46 20)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.0050000000000001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(0 20)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><g transform="translate(-4 13)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g>
-    <path d="m5 9 4-2 5 2-3 2-5 0z" fill="#E0D6B4" stroke="#80AC5F" stroke-width=".55"/></g>
-<g transform="translate(46 20)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.0578346361432893)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(-69 18)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.1092924184949797)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(-23 22)"><path d="M-23 10 0 20V37L-23 27Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V27L0 37Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0722706875829329)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(23 26)"><path d="M-23 10 0 20V33L-23 23Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V23L0 33Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0855505675862256)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(69 30)"><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(0.9828458160366245)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+    <g transform="translate(186.66794871794872 12.499999999999993) scale(0.28974358974358977)">
+      <ellipse cx="11.5" cy="383" rx="376.74" ry="11" fill="#42685F" opacity=".11"/>
+      <g transform="translate(0 0)"><title>2025-11-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 10)"><title>2025-12-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 10)"><title>2025-11-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 20)"><title>2025-12-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 20)"><title>2025-12-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 20)"><title>2025-12-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 30)"><title>2025-12-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 30)"><title>2025-12-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 30)"><title>2025-12-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 30)"><title>2025-12-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 40)"><title>2025-12-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 40)"><title>2025-12-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 40)"><title>2025-12-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 40)"><title>2025-12-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 40)"><title>2025-12-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 50)"><title>2026-01-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 50)"><title>2025-12-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 50)"><title>2025-12-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 50)"><title>2025-12-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 50)"><title>2025-12-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 50)"><title>2025-12-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 60)"><title>2026-01-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 60)"><title>2026-01-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 60)"><title>2025-12-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 60)"><title>2025-12-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 60)"><title>2025-12-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 60)"><title>2025-12-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 60)"><title>2026-01-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 70)"><title>2026-01-31: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 70)"><title>2026-01-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 70)"><title>2026-01-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 70)"><title>2025-12-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 70)"><title>2025-12-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 70)"><title>2025-12-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 70)"><title>2026-01-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 70)"><title>2026-01-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 80)"><title>2026-02-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 80)"><title>2026-01-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 80)"><title>2026-01-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 80)"><title>2025-12-31: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 80)"><title>2025-12-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 80)"><title>2025-12-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 80)"><title>2026-01-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 80)"><title>2026-01-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 80)"><title>2026-02-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 90)"><title>2026-03-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 90)"><title>2026-02-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 90)"><title>2026-01-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 90)"><title>2026-01-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 90)"><title>2025-12-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 90)"><title>2025-12-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 90)"><title>2026-01-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 90)"><title>2026-01-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 90)"><title>2026-02-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 90)"><title>2026-02-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 100)"><title>2026-03-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 100)"><title>2026-03-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 100)"><title>2026-02-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 100)"><title>2026-01-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 100)"><title>2026-01-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 100)"><title>2025-12-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 100)"><title>2026-01-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 100)"><title>2026-01-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 100)"><title>2026-02-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 100)"><title>2026-02-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 100)"><title>2026-03-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-253 110)"><title>2026-04-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 110)"><title>2026-03-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 110)"><title>2026-03-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 110)"><title>2026-02-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 110)"><title>2026-01-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 110)"><title>2026-01-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 110)"><title>2026-01-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 110)"><title>2026-01-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 110)"><title>2026-02-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 110)"><title>2026-02-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 110)"><title>2026-03-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(253 110)"><title>2026-03-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-276 120)"><title>2026-05-16: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(-92 28)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(0.775)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(-46 28)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.18)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-230 120)"><title>2026-04-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 120)"><title>2026-03-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 120)"><title>2026-03-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 120)"><title>2026-02-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 120)"><title>2026-01-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 120)"><title>2026-01-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 120)"><title>2026-01-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 120)"><title>2026-02-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 120)"><title>2026-02-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 120)"><title>2026-03-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 120)"><title>2026-03-31: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(276 120)"><title>2026-04-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-299 130)"><title>2026-06-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-253 130)"><title>2026-05-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 130)"><title>2026-04-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 130)"><title>2026-03-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 130)"><title>2026-03-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 130)"><title>2026-02-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 130)"><title>2026-01-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 130)"><title>2026-01-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 130)"><title>2026-02-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 130)"><title>2026-02-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 130)"><title>2026-03-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 130)"><title>2026-04-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(253 130)"><title>2026-04-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(299 130)"><title>2026-05-17: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(0 36)"><path d="M-23 10 0 20V33L-23 23Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V23L0 33Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(0.775)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(46 36)"><path d="M-23 10 0 20V33L-23 23Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V23L0 33Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.1485116640460125)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-322 140)"><title>2026-07-11: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(92 28)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.024541375165866)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-276 140)"><title>2026-06-11: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-230 140)"><title>2026-05-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 140)"><title>2026-04-18: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(-138 140)"><title>2026-03-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 140)"><title>2026-03-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 140)"><title>2026-02-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 140)"><title>2026-01-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 140)"><title>2026-02-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 140)"><title>2026-02-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 140)"><title>2026-03-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 140)"><title>2026-04-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 140)"><title>2026-04-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(276 140)"><title>2026-05-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(322 140)"><title>2026-06-13: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-345 150)"><title>2026-08-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-299 150)"><title>2026-07-10: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-253 150)"><title>2026-06-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 150)"><title>2026-05-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 150)"><title>2026-04-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 150)"><title>2026-03-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 150)"><title>2026-03-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 150)"><title>2026-02-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 150)"><title>2026-02-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 150)"><title>2026-02-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 150)"><title>2026-03-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 150)"><title>2026-04-03: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(207 150)"><title>2026-04-25: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(-115 38)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0855505675862256)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+<g transform="translate(253 150)"><title>2026-05-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(299 150)"><title>2026-06-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(345 150)"><title>2026-07-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-368 160)"><title>2026-09-13: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(-69 38)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0050000000000001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-322 160)"><title>2026-08-10: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-276 160)"><title>2026-07-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 160)"><title>2026-06-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 160)"><title>2026-05-12: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-138 160)"><title>2026-04-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 160)"><title>2026-03-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 160)"><title>2026-03-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 160)"><title>2026-02-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 160)"><title>2026-02-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 160)"><title>2026-03-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 160)"><title>2026-04-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 160)"><title>2026-04-26: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(230 160)"><title>2026-05-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(276 160)"><title>2026-06-15: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(322 160)"><title>2026-07-13: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(368 160)"><title>2026-08-12: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-391 170)"><title>2026-10-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-345 170)"><title>2026-09-12: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-299 170)"><title>2026-08-09: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-253 170)"><title>2026-07-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 170)"><title>2026-06-08: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-161 170)"><title>2026-05-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-115 170)"><title>2026-04-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 170)"><title>2026-03-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 170)"><title>2026-02-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 170)"><title>2026-02-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 170)"><title>2026-03-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 170)"><title>2026-04-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 170)"><title>2026-04-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 170)"><title>2026-05-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(253 170)"><title>2026-06-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(299 170)"><title>2026-07-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(345 170)"><title>2026-08-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(391 170)"><title>2026-09-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-414 180)"><title>2026-11-24: 1 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(-23 42)"><path d="M-23 10 0 20V37L-23 27Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V27L0 37Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.130058226743789)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-368 180)"><title>2026-10-17: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(23 46)"><path d="M-23 10 0 20V33L-23 23Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V23L0 33Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0578346361432893)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(69 38)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.172834636143289)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(115 38)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0855505675862256)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(-92 48)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.18)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(-46 48)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.12)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(0 52)"><path d="M-23 10 0 20V37L-23 27Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V27L0 37Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.1092924184949797)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(46 48)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.0722706875829329)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(92 48)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.1570217309120467)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-322 180)"><title>2026-09-11: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-276 180)"><title>2026-08-08: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(138 48)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.0050000000000001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+<g transform="translate(-230 180)"><title>2026-07-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 180)"><title>2026-06-07: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-138 180)"><title>2026-05-10: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(-69 58)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.0722706875829329)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(-23 58)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.18)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(23 58)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(0.9828458160366245)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-92 180)"><title>2026-04-14: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-46 180)"><title>2026-03-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 180)"><title>2026-02-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 180)"><title>2026-03-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 180)"><title>2026-04-06: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(138 180)"><title>2026-04-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 180)"><title>2026-05-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 180)"><title>2026-06-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(276 180)"><title>2026-07-15: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(322 180)"><title>2026-08-14: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(69 58)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.18)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+<g transform="translate(368 180)"><title>2026-09-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(414 180)"><title>2026-10-19: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-391 190)"><title>2026-11-23: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-345 190)"><title>2026-10-16: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
-  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
-<g transform="translate(-46 68)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.1395413751658658)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(0 68)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.18)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
-  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
-  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
-  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+<g transform="translate(-299 190)"><title>2026-09-10: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(46 68)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.18)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(-253 190)"><title>2026-08-07: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-207 190)"><title>2026-07-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 190)"><title>2026-06-06: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-115 190)"><title>2026-05-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 190)"><title>2026-04-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 190)"><title>2026-03-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 190)"><title>2026-03-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 190)"><title>2026-04-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 190)"><title>2026-04-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 190)"><title>2026-05-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 190)"><title>2026-06-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(253 190)"><title>2026-07-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(299 190)"><title>2026-08-15: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(345 190)"><title>2026-09-16: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(391 190)"><title>2026-10-20: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(437 190)"><title>2026-11-25: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-368 200)"><title>2026-11-22: 1 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-322 200)"><title>2026-10-15: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-276 200)"><title>2026-09-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 200)"><title>2026-08-06: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-184 200)"><title>2026-07-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 200)"><title>2026-06-05: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-92 200)"><title>2026-05-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 200)"><title>2026-04-12: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(0 200)"><title>2026-03-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 200)"><title>2026-04-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 200)"><title>2026-04-30: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
-<g transform="translate(-23 78)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(0.9828458160366245)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(138 200)"><title>2026-05-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 200)"><title>2026-06-19: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(230 200)"><title>2026-07-17: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(276 200)"><title>2026-08-16: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(322 200)"><title>2026-09-17: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(368 200)"><title>2026-10-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(414 200)"><title>2026-11-26: 4 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-345 210)"><title>2026-11-21: 9 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-299 210)"><title>2026-10-14: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-253 210)"><title>2026-09-08: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 210)"><title>2026-08-05: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-161 210)"><title>2026-07-04: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-115 210)"><title>2026-06-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 210)"><title>2026-05-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 210)"><title>2026-04-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 210)"><title>2026-04-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 210)"><title>2026-05-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 210)"><title>2026-05-25: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(161 210)"><title>2026-06-20: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(207 210)"><title>2026-07-18: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
-<g transform="translate(23 78)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="#80AC5F" opacity=".5"/><ellipse cx="4" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(3 11) scale(1.1395413751658658)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+<g transform="translate(253 210)"><title>2026-08-17: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(299 210)"><title>2026-09-18: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
   <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
   <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
   <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
-  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(345 210)"><title>2026-10-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(391 210)"><title>2026-11-27: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-322 220)"><title>2026-11-20: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-276 220)"><title>2026-10-13: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 220)"><title>2026-09-07: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 220)"><title>2026-08-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 220)"><title>2026-07-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 220)"><title>2026-06-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 220)"><title>2026-05-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 220)"><title>2026-04-10: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
-<g transform="translate(0 88)"><path d="M-23 10 0 20V41L-23 31Z" fill="#8E6449"/>
-  <path d="M0 20 23 10V31L0 41Z" fill="#AC8059"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="#6F9950"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="#76543B" stroke-linecap="round" opacity=".5"/>
-  <path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#80AC5F" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  <path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="#80AC5F" opacity=".52"/><ellipse cx="-2" cy="12" rx="8" ry="3" fill="#6F9950" opacity=".24"/>
-    <g transform="translate(-3 11) scale(1.12)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+<g transform="translate(46 220)"><title>2026-05-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 220)"><title>2026-05-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 220)"><title>2026-06-21: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
   <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
   <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
   <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(12 11) scale(.46)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
-  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
-  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
-  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
-  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(-12 12)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(184 220)"><title>2026-07-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 220)"><title>2026-08-18: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(276 220)"><title>2026-09-19: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(322 220)"><title>2026-10-23: 4 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(368 220)"><title>2026-11-28: 1 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-299 230)"><title>2026-11-19: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-253 230)"><title>2026-10-12: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-207 230)"><title>2026-09-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 230)"><title>2026-08-03: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-115 230)"><title>2026-07-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 230)"><title>2026-06-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 230)"><title>2026-05-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 230)"><title>2026-05-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(69 230)"><title>2026-05-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 230)"><title>2026-06-22: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
   <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(161 230)"><title>2026-07-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 230)"><title>2026-08-19: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(253 230)"><title>2026-09-20: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(299 230)"><title>2026-10-24: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-276 240)"><title>2026-11-18: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 240)"><title>2026-10-11: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 240)"><title>2026-09-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 240)"><title>2026-08-02: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-92 240)"><title>2026-07-01: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-46 240)"><title>2026-06-01: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(0 240)"><title>2026-05-04: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 240)"><title>2026-05-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 240)"><title>2026-06-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 240)"><title>2026-07-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(184 240)"><title>2026-08-20: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(230 240)"><title>2026-09-21: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(276 240)"><title>2026-10-25: 6 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-253 250)"><title>2026-11-17: 1 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-207 250)"><title>2026-10-10: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-161 250)"><title>2026-09-04: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-115 250)"><title>2026-08-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 250)"><title>2026-06-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 250)"><title>2026-05-31: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 250)"><title>2026-05-29: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(69 250)"><title>2026-06-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 250)"><title>2026-07-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 250)"><title>2026-08-21: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 250)"><title>2026-09-22: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(253 250)"><title>2026-10-26: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-230 260)"><title>2026-11-16: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-184 260)"><title>2026-10-09: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 260)"><title>2026-09-03: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-92 260)"><title>2026-07-31: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-46 260)"><title>2026-06-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 260)"><title>2026-05-30: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(46 260)"><title>2026-06-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 260)"><title>2026-07-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 260)"><title>2026-08-22: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(184 260)"><title>2026-09-23: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(230 260)"><title>2026-10-27: 1 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-207 270)"><title>2026-11-15: 2 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-161 270)"><title>2026-10-08: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-115 270)"><title>2026-09-02: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 270)"><title>2026-07-30: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-23 270)"><title>2026-06-28: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(23 270)"><title>2026-06-26: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(69 270)"><title>2026-07-24: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(115 270)"><title>2026-08-23: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(161 270)"><title>2026-09-24: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(207 270)"><title>2026-10-28: 9 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-184 280)"><title>2026-11-14: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 280)"><title>2026-10-07: 6 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-92 280)"><title>2026-09-01: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 280)"><title>2026-07-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 280)"><title>2026-06-27: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(46 280)"><title>2026-07-25: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(92 280)"><title>2026-08-24: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(138 280)"><title>2026-09-25: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(184 280)"><title>2026-10-29: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-161 290)"><title>2026-11-13: 6 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(-115 290)"><title>2026-10-06: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 290)"><title>2026-08-31: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 290)"><title>2026-07-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 290)"><title>2026-07-26: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(69 290)"><title>2026-08-25: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 290)"><title>2026-09-26: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF6DB"/><circle cx="5" cy="-3" r="1.1" fill="#FFF6DB"/></g></g>
+<g transform="translate(161 290)"><title>2026-10-30: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-138 300)"><title>2026-11-12: 9 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(-92 300)"><title>2026-10-05: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 300)"><title>2026-08-30: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 300)"><title>2026-07-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(46 300)"><title>2026-08-26: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(92 300)"><title>2026-09-27: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(138 300)"><title>2026-10-31: 1 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-115 310)"><title>2026-11-11: 4 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-69 310)"><title>2026-10-04: 1 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-23 310)"><title>2026-08-29: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 310)"><title>2026-08-27: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(69 310)"><title>2026-09-28: 0 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(115 310)"><title>2026-11-01: 1 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.492)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(-92 320)"><title>2026-11-10: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 320)"><title>2026-10-03: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(0 320)"><title>2026-08-28: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(46 320)"><title>2026-09-29: 4 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#B5DB82" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(92 320)"><title>2026-11-02: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-69 330)"><title>2026-11-09: 4 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
+<g transform="translate(-23 330)"><title>2026-10-02: 2 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#9FCC76" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5224180500375001)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g></g>
+<g transform="translate(23 330)"><title>2026-09-30: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(69 330)"><title>2026-11-03: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-46 340)"><title>2026-11-08: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(0 340)"><title>2026-10-01: 9 solved</title><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.6127402609341428)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#FFF1A4"/><circle cx="5" cy="-3" r="1.1" fill="#FFF1A4"/></g></g>
+<g transform="translate(46 340)"><title>2026-11-04: 0 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#D6D6B4" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(-23 350)"><title>2026-11-07: 0 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#DDDDBE" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/></g>
+<g transform="translate(23 350)"><title>2026-11-05: 6 solved</title><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#A5D47D" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5859824559469954)"><path d="M-1.8 0v-13h3v4l5-4 1 2-5 5v6z" fill="#76543B"/>
+  <path d="M-12-10Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q18-10 9-7Q2-3-3-7Q-10-5-12-10Z" fill="#3D7352"/>
+  <path d="M-12-12Q-16-16-10-20Q-11-27-3-27Q3-33 8-25Q15-25 14-17Q14-11 6-12Q1-8-5-12Q-10-9-12-12Z" fill="#6BA465"/>
+  <path d="M-9-20Q-9-26-3-25Q2-31 7-25Q11-24 11-20Q7-17 3-20Q-2-16-8-18Z" fill="#A9CD77"/>
+  <path d="M-7-22q1-4 5-3" fill="none" stroke="#fff" opacity=".35" stroke-linecap="round"/></g><g transform="translate(9 14) scale(.72)"><path d="M0 0q1-3 1-5M1 0q3-2 4-3M0-1q-2-2-3-2" fill="none" stroke="#6F9950" stroke-width=".9" stroke-linecap="round"/>
+  <circle cx="1" cy="-5" r="1.5" fill="#F6B3A9"/><circle cx="5" cy="-3" r="1.1" fill="#F6B3A9"/></g></g>
+<g transform="translate(0 360)"><title>2026-11-06: 4 solved</title><path d="M-23 10 0 20V29L-23 19Z" fill="#8E6449"/><path d="M0 20 23 10V19L0 29Z" fill="#AC8059"/><path d="M0 0 23 10 0 20 -23 10Z" fill="#BEDF91" stroke="#6F9950" stroke-opacity=".48" stroke-width="1.2"/><g transform="translate(0 13) scale(0.5607402609341429)"><path d="M-1.5 0v-8h3v8z" fill="#76543B"/>
+  <path d="M0-29 6-19 4-19 9-12 7-12 12-5Q0 1-12-5L-7-12H-9L-4-19H-6Z" fill="#315D47"/>
+  <path d="M0-29v26Q-7-3-12-5L-7-12H-9L-4-19H-6Z" fill="#4F8861"/>
+  <path d="M0-29 6-19Q0-16-6-19Z" fill="#83B97A"/>
+  <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="#83B97A" opacity=".56"/></g></g>
     </g>
   </g>
   <path d="M22 137H358" stroke="#98DDCA" opacity=".85"/>
@@ -603,6 +841,4 @@
     <text x="22" y="154" font-size="12" font-weight="650">460 solved</text>
     <text x="358" y="154" font-size="12" font-weight="650" text-anchor="end">104 / 365 days</text>
   </g>
-  <rect x="169" y="147" width="110" height="8" rx="4" fill="#E8F2EE" stroke="#98DDCA" stroke-width=".6"/>
-  <rect x="169" y="147" width="31.342" height="8" rx="4" fill="#0F665D"/>
 </svg>

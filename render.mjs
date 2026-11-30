@@ -127,7 +127,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
   const forest = style === "forest";
-  const weekly = forest ? Array(weeks).fill(0) : null;
+  const forestDays = forest ? [] : null;
   const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
   const calendarStart = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
@@ -153,9 +153,8 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     const y = gridY + day.getUTCDay() * 13;
     total += BigInt(count);
     if (count > 0) activeDays++;
-    if (weekly) {
-      const week = Math.floor((timestamp - calendarStart) / (7 * dayMs));
-      weekly[week] = Math.min(100, weekly[week] + count);
+    if (forestDays) {
+      forestDays.push({ date, count });
       continue;
     }
 
@@ -175,16 +174,10 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
-  if (weekly) {
-    const growth = [];
-    let streak = 0;
-    for (const [index, solved] of weekly.entries()) {
-      streak = solved ? streak + 1 : 0;
-      if (solved) growth.push({ solved, streak, date: dateKey(new Date(Math.max(start, calendarStart + index * 7 * dayMs))) });
-    }
+  if (forestDays) {
     return forestScene({
-      width, theme, palette, weeks: growth, total, activeDays, dayCount: (+lastDay - start) / dayMs + 1, title,
-      description: `${summary} from ${dateKey(new Date(start))} through ${end}. ${growth.length} active ${growth.length === 1 ? "week" : "weeks"}.`,
+      width, theme, palette, days: forestDays, total, activeDays, title,
+      description: `${summary} from ${dateKey(new Date(start))} through ${end}.`,
     });
   }
   const legendX = width - 143;

@@ -58,76 +58,46 @@ function flowers(colors, seed) {
   <circle cx="1" cy="-5" r="1.5" fill="${bloom}"/><circle cx="5" cy="-3" r="1.1" fill="${bloom}"/>`;
 }
 
-function tile(plot, colors) {
-  const { x, y, depth, index, activity } = plot;
-  const grass = colors.grass[index % colors.grass.length];
-  const dirtLeft = `M-23 10 0 20V${20 + depth}L-23 ${10 + depth}Z`;
-  const dirtRight = `M0 20 23 10V${10 + depth}L0 ${20 + depth}Z`;
-  const texture = index % 2
-    ? `<path d="m-10 12 3-1 3 1-3 1zm17-7 3 1-3 1-3-1zM6 15l3-1 2 1-3 1z" fill="${colors.moss}" opacity=".5"/>`
-    : `<path d="m-13 10 4-1 4 1-4 1zm20 3 4-1 3 1-4 1z" fill="${colors.moss}" opacity=".52"/>`;
-  const ground = `<path d="${dirtLeft}" fill="${colors.soilShade}"/>
-  <path d="${dirtRight}" fill="${colors.soil}"/>
-  <path d="M-23 11 0 21 23 11v2L0 23-23 13Z" fill="${colors.turf}"/>
-  <path d="M-16 16l5 2m4 2 3 1m10-1 5-2m4-2 3-1" fill="none" stroke="${colors.trunk}" stroke-linecap="round" opacity=".5"/>
-  <path d="${tileEdge}" fill="${grass}" stroke="${colors.moss}" stroke-width=".45" stroke-linejoin="round"/>
-  <path d="M-21 10 0 1l21 9" fill="none" stroke="#fff" stroke-width=".65" opacity=".27"/>
-  ${texture}`;
-
-  let decoration = "";
-  const offset = index % 2 ? 3 : -3;
-  if (activity) {
-    const treeSize = Math.min(1.18, .66 + Math.log2(activity.solved + 1) * .115);
-    const tree = index % 3 === 0 ? pine(colors) : oak(colors);
-    const companion = activity.solved >= 5
-      ? `<g transform="translate(12 11) scale(.46)">${pine(colors)}</g>`
-      : `<g transform="translate(12 12)">${flowers(colors, index)}</g>`;
-    const extra = activity.solved >= 10
-      ? `<g transform="translate(-12 12)">${flowers(colors, index + 1)}</g>` : "";
-    decoration = `<ellipse cx="${offset + 1}" cy="12" rx="8" ry="3" fill="${colors.turf}" opacity=".24"/>
-    <g transform="translate(${offset} 11) scale(${treeSize})">${tree}</g>${companion}${extra}`;
-  } else if (index % 2 === 0) {
-    decoration = `<g transform="translate(-4 13)">${flowers(colors, index)}</g>
-    <path d="m5 9 4-2 5 2-3 2-5 0z" fill="${colors.stone}" stroke="${colors.moss}" stroke-width=".55"/>`;
-  } else {
-    decoration = `<path d="M-8 12q-7-3-3-5h8q6 0 8-3l6 2q-2 4-9 4h-8q-3 0 1 2Z" fill="${colors.stone}" opacity=".82"/>`;
-  }
-
-  return `<g transform="translate(${x} ${y})">${ground}${decoration}</g>`;
+function tile({ x, y, index, day, leftEdge, rightEdge }, colors, empty) {
+  const { date, count } = day;
+  const grass = count > 0 ? colors.grass[index % colors.grass.length] : empty[index % empty.length];
+  const tree = index % 3 === 0 ? pine : oak;
+  const treeScale = Math.min(.71, .44 + Math.log2(count + 1) * .052);
+  const left = leftEdge ? `<path d="M-23 10 0 20V29L-23 19Z" fill="${colors.soilShade}"/>` : "";
+  const right = rightEdge ? `<path d="M0 20 23 10V19L0 29Z" fill="${colors.soil}"/>` : "";
+  const plant = count > 0 ? `<g transform="translate(0 13) scale(${treeScale})">${tree(colors)}</g>` : "";
+  const bloom = count >= 5 ? `<g transform="translate(9 14) scale(.72)">${flowers(colors, index)}</g>` : "";
+  return `<g transform="translate(${x} ${y})"><title>${date}: ${count} solved</title>${left}${right}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".48" stroke-width="1.2"/>${plant}${bloom}</g>`;
 }
 
-export function forestScene({ width, theme, palette, weeks, total, activeDays, dayCount, title, description }) {
+export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
   const colors = terrain[theme];
-  const points = plotCoordinates(weeks.length + 3);
+  const points = plotCoordinates(days.length);
+  const occupied = new Set(points.map(([col, row]) => `${col},${row}`));
   const plots = points.map(([col, row], index) => {
-    const activity = weeks[index - 3];
-    const elevation = activity ? Math.min(3, Math.floor((activity.streak - 1) / 2)) * 4 : 0;
     return {
       index,
       order: col + row,
       x: (col - row) * halfTileWidth,
-      y: (col + row) * halfTileHeight - elevation,
-      depth: 9 + elevation,
-      activity,
+      y: (col + row) * halfTileHeight,
+      day: days[index],
+      leftEdge: !occupied.has(`${col},${row + 1}`),
+      rightEdge: !occupied.has(`${col + 1},${row}`),
     };
   }).sort((a, b) => a.order - b.order || a.x - b.x);
 
   const left = Math.min(...plots.map(plot => plot.x)) - halfTileWidth;
   const right = Math.max(...plots.map(plot => plot.x)) + halfTileWidth;
-  const top = Math.min(...plots.map(plot => plot.y - (plot.activity ? 28 : 0)));
-  const bottom = Math.max(...plots.map(plot => plot.y + 20 + plot.depth));
+  const top = Math.min(...plots.map(plot => plot.y - (plot.day.count ? 19 : 0)));
+  const bottom = Math.max(...plots.map(plot => plot.y + 30));
   const scale = Math.min(1.62, (width - 62) / (right - left), 113 / (bottom - top));
   const translateX = width / 2 - (left + right) * scale / 2;
   const translateY = 69 - (top + bottom) * scale / 2;
   const shadowX = (left + right) / 2;
   const shadowRadius = (right - left) * .42;
 
-  const trackX = width - 211;
-  const trackWidth = 110;
-  const filled = trackWidth * activeDays / dayCount;
-  const progress = filled > 0
-    ? `<rect x="${trackX}" y="147" width="${filled.toFixed(3)}" height="8" rx="4" fill="${palette.levels[4]}"/>`
-    : "";
+  const dayCount = days.length;
+  const empty = theme === "dark" ? ["#485047", "#424B42"] : ["#D6D6B4", "#DDDDBE"];
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="card-title card-description">
   <title id="card-title">${title}</title>
   <desc id="card-description">${description} ${activeDays} of ${dayCount} days filled.</desc>
@@ -142,7 +112,7 @@ export function forestScene({ width, theme, palette, weeks, total, activeDays, d
     <path d="M45 92v6m-3-3h6m${width - 104} -50v6m-3-3h6" fill="none" stroke="${palette.muted}" opacity=".26" stroke-linecap="round"/>
     <g transform="translate(${translateX} ${translateY}) scale(${scale})">
       <ellipse cx="${shadowX}" cy="${bottom - 7}" rx="${shadowRadius}" ry="11" fill="${palette.muted}" opacity=".11"/>
-      ${plots.map(plot => tile(plot, colors)).join("\n")}
+      ${plots.map(plot => tile(plot, colors, empty)).join("\n")}
     </g>
   </g>
   <path d="M22 137H${width - 22}" stroke="${palette.border}" opacity=".85"/>
@@ -150,8 +120,6 @@ export function forestScene({ width, theme, palette, weeks, total, activeDays, d
     <text x="22" y="154" font-size="12" font-weight="650">${total.toLocaleString("en-US")} solved</text>
     <text x="${width - 22}" y="154" font-size="12" font-weight="650" text-anchor="end">${activeDays} / ${dayCount} days</text>
   </g>
-  <rect x="${trackX}" y="147" width="${trackWidth}" height="8" rx="4" fill="${palette.levels[0]}" stroke="${palette.border}" stroke-width=".6"/>
-  ${progress}
 </svg>
 `;
 }
