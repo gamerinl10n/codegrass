@@ -45,11 +45,11 @@ Select **Block Garden** in the card builder or add `&style=block-garden` to your
 
 ### Forest
 
-Forest turns your activity into an isometric island. Each active week adds a tile, weekly solves grow trees and flowers, and consecutive active weeks raise the terrain.
+Forest lays out the calendar as an isometric island. Each date is a tile. Days with a solve grow a tree, and busier days grow larger trees and flowers. The one-year view contains exactly 365 daily tiles.
 
 <p align="center">
-  <img width="47%" alt="Forest with one active week" src="examples/forest-first-tree.svg">
-  <img width="47%" alt="Forest with many active weeks" src="examples/forest-half.svg">
+  <img width="47%" alt="Forest with one planted day" src="examples/forest-first-tree.svg">
+  <img width="47%" alt="Forest with many planted days" src="examples/forest-half.svg">
 </p>
 
 Choose **Forest** in the card builder or add `&style=forest` to your card URL.

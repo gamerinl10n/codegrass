@@ -127,10 +127,11 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
   const forest = style === "forest";
-  const weekly = forest ? Array(weeks).fill(0) : null;
+  const forestDays = forest ? [] : null;
   const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
-  const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
+  const calendarStart = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
+  const start = forest && weeks === 53 ? +lastDay - 364 * dayMs : calendarStart;
   const width = size === "half" ? 380 : size === "full" ? 760 : Math.max(392, 71 + weeks * 13);
   const step = Math.min(13, Math.floor((width - 71) / weeks));
   const cellWidth = step - 3;
@@ -152,9 +153,8 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     const y = gridY + day.getUTCDay() * 13;
     total += BigInt(count);
     if (count > 0) activeDays++;
-    if (weekly) {
-      const week = Math.floor(offset / 7);
-      weekly[week] = Math.min(100, weekly[week] + count);
+    if (forestDays) {
+      forestDays.push({ date, count });
       continue;
     }
 
@@ -174,16 +174,10 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
-  if (weekly) {
-    const growth = [];
-    let streak = 0;
-    for (const [index, solved] of weekly.entries()) {
-      streak = solved ? streak + 1 : 0;
-      if (solved) growth.push({ solved, streak, date: dateKey(new Date(start + index * 7 * dayMs)) });
-    }
+  if (forestDays) {
     return forestScene({
-      width, theme, palette, weeks: growth, summary: activeDays === 1 ? summary.slice(0, -1) : summary, title,
-      description: `${summary} from ${dateKey(new Date(start))} through ${end}. ${growth.length} active weeks.`,
+      width, theme, palette, days: forestDays, total, activeDays, title,
+      description: `${summary} from ${dateKey(new Date(start))} through ${end}.`,
     });
   }
   const legendX = width - 143;
