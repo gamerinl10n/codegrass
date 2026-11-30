@@ -1,3 +1,5 @@
+import { forestScene } from "./forest.mjs";
+
 const mint = {
   light: {
     background: "#F4FBF8", tint: "#DCF4ED", panel: "#FFFFFF", border: "#98DDCA",
@@ -81,7 +83,7 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export const styles = Object.freeze(["classic", "garden", "block-garden"]);
+export const styles = Object.freeze(["classic", "garden", "block-garden", "forest"]);
 
 const plants = [
   '<rect x="1" y="1" width="8" height="8" rx="2.5"/>',
@@ -124,6 +126,8 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   }
 
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
+  const forest = style === "forest";
+  const weekly = forest ? Array(weeks).fill(0) : null;
   const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
   const start = +lastDay - dayMs * (lastDay.getUTCDay() + (weeks - 1) * 7);
@@ -148,6 +152,11 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     const y = gridY + day.getUTCDay() * 13;
     total += BigInt(count);
     if (count > 0) activeDays++;
+    if (weekly) {
+      const week = Math.floor(offset / 7);
+      weekly[week] = Math.min(100, weekly[week] + count);
+      continue;
+    }
 
     const month = day.getUTCMonth();
     if (month !== lastMonth) {
@@ -165,6 +174,18 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
 
   const summary = `${total.toLocaleString("en-US")} solved · ${activeDays} active days`;
   const title = `${escapeXml(handle)} · problem-solving activity`;
+  if (weekly) {
+    const growth = [];
+    let streak = 0;
+    for (const [index, solved] of weekly.entries()) {
+      streak = solved ? streak + 1 : 0;
+      if (solved) growth.push({ solved, streak, date: dateKey(new Date(start + index * 7 * dayMs)) });
+    }
+    return forestScene({
+      width, theme, palette, weeks: growth, summary: activeDays === 1 ? summary.slice(0, -1) : summary, title,
+      description: `${summary} from ${dateKey(new Date(start))} through ${end}. ${growth.length} active weeks.`,
+    });
+  }
   const legendX = width - 143;
   const legend = palette.levels.map((color, i) =>
     drawTile ? drawTile(legendX + 29 + i * 13, 145, 10, palette, i) : `<rect x="${legendX + 27 + i * 13}" y="145" width="10" height="10" rx="3" fill="${color}"/>`,

@@ -43,6 +43,17 @@ Each day is a pixel tile. Empty soil turns into a grass block after the first so
 
 Select **Block Garden** in the card builder or add `&style=block-garden` to your card URL.
 
+### Forest
+
+Forest turns your activity into an isometric island. Each active week adds a tile, weekly solves grow trees and flowers, and consecutive active weeks raise the terrain.
+
+<p align="center">
+  <img width="47%" alt="Forest with one active week" src="examples/forest-first-tree.svg">
+  <img width="47%" alt="Forest with many active weeks" src="examples/forest-half.svg">
+</p>
+
+Choose **Forest** in the card builder or add `&style=forest` to your card URL.
+
 ### Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
@@ -101,7 +112,7 @@ Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](ht
 
 ### Refresh the README card daily
 
-Copy `codegrass.mjs`, `render.mjs`, and `solved.mjs` into the root of the repository that contains your README. Copy [the example workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in that repository.
+Copy `codegrass.mjs`, `render.mjs`, `forest.mjs`, and `solved.mjs` into the root of the repository that contains your README. Copy [the example workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in that repository.
 
 1. Add `SOLVED_HANDLE` as an Actions repository variable and `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as Actions repository secrets.
 2. From the default branch, run **Refresh Codegrass** once in the Actions tab. The workflow commits `codegrass.svg` only when the generated file changes. The target branch must allow pushes by the workflow token.
