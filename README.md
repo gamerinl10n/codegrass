@@ -6,19 +6,15 @@
 
 <p align="center"><img width="90%" src="examples/forest-half.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
 
+<p align="center"><a href="https://codegrass.vercel.app/"><strong>Customize and copy your card →</strong></a></p>
+
 ## How to use
 
-1. Copy the [refresh workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in your profile repository.
-2. Under **Settings → Secrets and variables → Actions**, add `SOLVED_HANDLE` as a repository variable and `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as repository secrets. Get your app credentials from [solved.ac Backstage](https://backstage.solved.ac/developer/apps).
-3. Go to **Actions → Refresh Codegrass → Run workflow**. Once it generates `codegrass.svg`, add this to your README:
+Replace `your_handle` with your solved.ac handle and paste this into your GitHub README.
 
 ```md
-![My solved.ac forest](./codegrass.svg)
+![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
 ```
-
-The workflow refreshes the SVG daily. Visitors load the saved SVG from your repository. Customize the workflow command with `--style`, `--size`, `--theme`, `--color`, or `--weeks`.
-
-[Customize a card in the web preview →](https://codegrass.vercel.app/)
 
 ## Pick a layout
 
@@ -83,7 +79,24 @@ Forest lays out the calendar as an isometric island. Each date is a tile. Open l
 
 Choose **Forest** in the card builder or add `&style=forest` to your card URL.
 
-### Host Codegrass on Vercel
+## Refresh in your own repository
+
+Use this option to generate a static SVG once a day in your own repository.
+
+1. Copy the [refresh workflow](examples/refresh-codegrass.yml) to `.github/workflows/refresh-codegrass.yml` in your profile repository.
+2. Under **Settings → Secrets and variables → Actions**, add `SOLVED_HANDLE` as a repository variable and `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as repository secrets. Get your app credentials from [solved.ac Backstage](https://backstage.solved.ac/developer/apps).
+3. Go to **Actions → Refresh Codegrass → Run workflow**. Once it generates `codegrass.svg`, add this to your README:
+
+```md
+![My solved.ac forest](./codegrass.svg)
+```
+
+The workflow refreshes the SVG daily. Visitors load the saved SVG from your repository. Customize the workflow command with `--style`, `--size`, `--theme`, `--color`, or `--weeks`.
+
+<details>
+<summary>Self-hosting and CLI</summary>
+
+## Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
 2. Register a [solved.ac app](https://backstage.solved.ac/developer/apps) and set `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as server-side project environment variables.
@@ -138,3 +151,5 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ```
 
 Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](https://backstage.solved.ac/developer/docs). Public activity requires app credentials. Keep the secret out of source files and README links. Only publish activity you have permission to share. Local JSON is available without credentials.
+
+</details>
