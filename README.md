@@ -22,6 +22,8 @@ Add `&theme=dark` to use a dark background with any palette.
 ![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet&theme=dark)
 ```
 
+Use `&size=half` for a 380px card next to a GitHub Stats card. Full width is 760px. Half width defaults to six months (26 calendar columns), and full width defaults to one year (53 columns). Set `&period=3m`, `&period=6m`, or `&period=1y` to choose a period for either width.
+
 ### Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
