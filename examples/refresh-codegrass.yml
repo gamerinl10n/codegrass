@@ -17,6 +17,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
+      - name: Check out Codegrass
+        uses: actions/checkout@v5
+        with:
+          repository: gamerinl10n/codegrass
+          ref: master
+          path: .codegrass
+          persist-credentials: false
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
@@ -25,7 +32,7 @@ jobs:
           SOLVED_HANDLE: ${{ vars.SOLVED_HANDLE }}
           SOLVED_CLIENT_ID: ${{ secrets.SOLVED_CLIENT_ID }}
           SOLVED_CLIENT_SECRET: ${{ secrets.SOLVED_CLIENT_SECRET }}
-        run: node codegrass.mjs --handle "$SOLVED_HANDLE" --output codegrass.svg
+        run: node .codegrass/codegrass.mjs --handle "$SOLVED_HANDLE" --style forest --size full --output codegrass.svg
       - name: Commit updated card
         run: |
           git add -- codegrass.svg

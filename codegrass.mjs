@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
-import { render } from './render.mjs';
+import { colors, render, styles } from './render.mjs';
 import { fetchDailyActivity } from './solved.mjs';
 
-const usage = 'Usage: node codegrass.mjs (--input activity.json | --handle username) [--output codegrass.svg] [--theme light|dark] [--weeks 1..53] [--end YYYY-MM-DD]';
+const usage = 'Usage: node codegrass.mjs (--input activity.json | --handle username) [--output codegrass.svg] [--theme light|dark] [--size full|half] [--style STYLE] [--color COLOR] [--weeks 1..53] [--end YYYY-MM-DD]';
 
 function validDate(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
@@ -32,7 +32,10 @@ try {
       handle: { type: 'string' },
       output: { type: 'string', default: 'codegrass.svg' },
       theme: { type: 'string', default: 'light' },
-      weeks: { type: 'string', default: '53' },
+      weeks: { type: 'string' },
+      size: { type: 'string' },
+      style: { type: 'string', default: 'classic' },
+      color: { type: 'string', default: 'mint' },
       end: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
     },
@@ -41,8 +44,12 @@ try {
     console.log(usage);
   } else {
     if (Boolean(values.input) === Boolean(values.handle)) throw new Error(usage);
-    const weeks = Number(values.weeks);
-    if (!/^\d+$/.test(values.weeks) || weeks < 1 || weeks > 53) {
+    if (values.size && !['full', 'half'].includes(values.size)) throw new Error('--size must be full or half.');
+    if (!styles.includes(values.style)) throw new Error('Unknown --style.');
+    if (!colors.includes(values.color)) throw new Error('Unknown --color.');
+    const weekValue = values.weeks ?? (values.size === 'half' ? '26' : '53');
+    const weeks = Number(weekValue);
+    if (!/^\d+$/.test(weekValue) || weeks < 1 || weeks > 53) {
       throw new Error('--weeks must be a whole number from 1 to 53.');
     }
     if (!['light', 'dark'].includes(values.theme)) throw new Error('--theme must be light or dark.');
@@ -56,7 +63,7 @@ try {
     const end = values.end ?? activity.end ?? today;
     if (!validDate(end) || end < '0002-01-01') throw new Error('Invalid end date. Use YYYY-MM-DD.');
     const days = values.handle ? await fetchDailyActivity(handle, end, weeks) : parseDays(activity.days);
-    await writeFile(values.output, render({ handle, days, end, weeks, theme: values.theme }));
+    await writeFile(values.output, render({ handle, days, end, weeks, theme: values.theme, style: values.style, color: values.color, size: values.size }));
     console.log(`Wrote ${values.output}`);
   }
 } catch (error) {
