@@ -1,10 +1,18 @@
 const dayMs = 86_400_000;
 const dateKey = time => new Date(time).toISOString().slice(0, 10);
 
+export class SolvedActivityError extends Error {
+  constructor(message, status) {
+    super(message);
+    this.status = status;
+  }
+}
+
 export async function fetchDailyActivity(handle, end, weeks, {
   clientId = process.env.SOLVED_CLIENT_ID,
   clientSecret = process.env.SOLVED_CLIENT_SECRET,
   request = fetch,
+  signal,
 } = {}) {
   if (!clientId || !clientSecret) {
     throw new Error('Set SOLVED_CLIENT_ID and SOLVED_CLIENT_SECRET for --handle mode.');
@@ -18,11 +26,12 @@ export async function fetchDailyActivity(handle, end, weeks, {
     const url = new URL('/api/v4/users/' + encodeURIComponent(handle) + '/activity/days', 'https://solved.ac');
     url.search = new URLSearchParams({ from, to }).toString();
     let response;
+    const requestTimeout = AbortSignal.timeout(15_000);
     try {
       response = await request(url, {
         headers: { accept: 'application/json', 'x-client-id': clientId, 'x-client-secret': clientSecret },
         redirect: 'error',
-        signal: AbortSignal.timeout(15_000),
+        signal: signal ? AbortSignal.any([requestTimeout, signal]) : requestTimeout,
       });
     } catch {
       throw new Error('Could not reach the solved.ac API.');
@@ -30,8 +39,8 @@ export async function fetchDailyActivity(handle, end, weeks, {
     if (response.status === 401 || response.status === 403) {
       throw new Error('solved.ac rejected the app credentials or access to this activity.');
     }
-    if (response.status === 404) throw new Error('solved.ac user was not found.');
-    if (response.status === 429) throw new Error('solved.ac API rate limit reached. Try again later.');
+    if (response.status === 404) throw new SolvedActivityError('solved.ac user was not found.', 404);
+    if (response.status === 429) throw new SolvedActivityError('solved.ac API rate limit reached. Try again later.', 429);
     if (!response.ok) throw new Error('solved.ac API returned HTTP ' + response.status + '.');
 
     const payload = await response.json().catch(() => null);
