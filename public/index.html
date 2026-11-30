@@ -16,7 +16,7 @@
     </header>
     <main>
       <section class="hero">
-        <h1><span data-text>Your solved.ac activity,</span><br> <span data-text>ready for GitHub.</span></h1>
+        <h1><span data-text>Your solved.ac activity,</span> <span data-text>ready for GitHub.</span></h1>
         <p data-text>Choose a palette, preview your activity card, and copy it into your README.</p>
       </section>
       <div class="studio">
@@ -48,26 +48,28 @@
           </div>
           <div>
             <label class="field" for="style" data-text>Card style</label>
-            <select id="style" name="style"><option value="classic" data-text>Classic</option><option value="garden" data-text>Garden</option><option value="block-garden" data-text>Block Garden</option><option value="forest" data-text>Forest</option></select>
+            <select id="style" name="style"><option value="classic" data-text>Classic</option><option value="garden" data-text>Garden</option><option value="block-garden" data-text>Block Garden</option><option value="forest" selected data-text>Forest</option></select>
           </div>
           <button class="primary" type="submit" data-text>Update preview</button>
         </form>
-        <section class="preview" aria-labelledby="preview-title">
-          <h2 id="preview-title" data-text>Card preview</h2>
-          <div class="card-frame">
-            <div id="terrain-view" tabindex="0" role="region" aria-label="Forest explorer" data-label hidden>
-              <img id="card" alt="" height="169" draggable="false" hidden>
+        <div class="workspace">
+          <section class="preview" aria-labelledby="preview-title">
+            <h2 id="preview-title" data-text>Card preview</h2>
+            <div class="card-frame">
+              <div id="terrain-view" tabindex="0" role="region" aria-label="Forest explorer" data-label hidden>
+                <img id="card" alt="" height="169" draggable="false" hidden>
+              </div>
+              <p class="status" id="preview-status" role="status" data-text>Loading example card…</p>
             </div>
-            <p class="status" id="preview-status" role="status" data-text>Loading example card…</p>
-          </div>
-          <div id="terrain-tools" class="terrain-tools" hidden>
-            <button id="zoom-out" type="button" aria-label="Zoom out" data-label>−</button>
-            <button id="zoom-in" type="button" aria-label="Zoom in" data-label>+</button>
-            <button id="zoom-reset" type="button" data-text>Reset view</button>
-            <span data-text>Scroll to zoom · Drag to pan</span>
-          </div>
-          <div class="output">
-            <label class="field" for="embed" data-text>README code</label>
+            <div id="terrain-tools" class="terrain-tools" hidden>
+              <button id="zoom-out" type="button" aria-label="Zoom out" data-label>−</button>
+              <button id="zoom-in" type="button" aria-label="Zoom in" data-label>+</button>
+              <button id="zoom-reset" type="button" data-text>Reset view</button>
+              <span data-text>Scroll to zoom · Drag to pan</span>
+            </div>
+          </section>
+          <section class="output" aria-labelledby="output-title">
+            <h2 id="output-title"><label for="embed" data-text>README code</label></h2>
             <textarea id="embed" readonly rows="4" spellcheck="false"></textarea>
             <div class="output-actions">
               <button id="copy" class="primary" type="button" disabled data-text>Copy README code</button>
@@ -76,8 +78,8 @@
             <input id="share-link" type="url" readonly hidden aria-label="Share link" data-label>
             <span id="copy-status" role="status"></span>
             <span id="share-status" role="status"></span>
-          </div>
-        </section>
+          </section>
+        </div>
       </div>
     </main>
     <footer><a href="/fonts/COOKIE-RUN-LICENSE.txt" data-text>CookieRun Typeface by Devsisters</a></footer>
