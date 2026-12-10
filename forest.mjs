@@ -27,6 +27,18 @@ function pine(colors) {
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="${light}" opacity=".56"/>`;
 }
 
+function treeHeight(count) {
+  if (count === 1) return .28;
+  if (count <= 3) return .48 + (count - 2) * .08;
+  if (count <= 6) return .71 + (count - 4) * .055;
+  return 1.16 - .18 / (1 + (count - 7) / 5);
+}
+
+function sprout(colors) {
+  return `<path d="M0 0v-6" stroke="${colors.trunk}" stroke-width="1.2"/>
+  <path d="M0-4Q-6-4-5-8Q-1-8 0-4Q1-9 5-9Q6-5 0-4Z" fill="${colors.pine[0]}"/>`;
+}
+
 function meadow(colors, seed, blooming) {
   const grass = seed % 2
     ? "M0 0q-1-3-3-3m3 3q0-4 2-5m-2 5q2-2 4-2"
@@ -47,7 +59,6 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors) {
   const seed = Math.imul(index + 1, 2654435761) >>> 0;
   const shades = clearing ? colors.meadow : colors.grass;
   const grass = shades[(seed >>> 16) % shades.length];
-  const treeScale = Math.min(1.16, .84 + Math.log2(count + 1) * .062);
   const left = leftEdge ? `<path d="M-7 7 17 9V23L-7 21Z" fill="${colors.soilShade}"/>` : "";
   const right = rightEdge ? `<path d="M17 9 24 2V16L17 23Z" fill="${colors.soil}"/>` : "";
   const edgeGrass = [
@@ -55,12 +66,13 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors) {
     rightEdge ? "M17 9 24 2v4l-2 2-1 2-2 .8-2 2.2Z" : "",
   ].join("");
   const fringe = edgeGrass ? `<path d="${edgeGrass}" fill="${colors.moss}"/>` : "";
-  const plant = count > 0 ? `<g transform="translate(8.5 6) scale(${treeScale})">${pine(colors)}</g>` : "";
+  const plant = count === 1 ? `<g transform="translate(8.5 6)">${sprout(colors)}</g>`
+    : count > 1 ? `<g transform="translate(8.5 6) scale(.86 ${treeHeight(count)})">${pine(colors)}</g>` : "";
   const groundcover = seed % 7 < (clearing ? 2 : 6)
     ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${meadow(colors, seed, !clearing && seed % 11 === 0)}</g>`
     : "";
   const extra = !clearing && seed % 3 === 0 ? `<g transform="translate(1 5) scale(.68)">${meadow(colors, seed + 1, false)}</g>` : "";
-  return `<g transform="translate(${x} ${y})"><title>${date}: ${count} solved</title>${left}${right}${fringe}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".22" stroke-width=".65"/>${groundcover}${extra}${plant}</g>`;
+  return `<g transform="translate(${x} ${y})"><title data-day="${date}" data-count="${count}">${date}: ${count} solved</title>${left}${right}${fringe}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".22" stroke-width=".65"/>${groundcover}${extra}${plant}</g>`;
 }
 
 export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
@@ -81,7 +93,7 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
 
   const left = Math.min(...plots.map(plot => plot.x)) - 10;
   const right = Math.max(...plots.map(plot => plot.x)) + 27;
-  const top = Math.min(...plots.map(plot => plot.y - (plot.day.count ? 33 : 0)));
+  const top = Math.min(...plots.map(plot => plot.y)) - 28;
   const bottom = Math.max(...plots.map(plot => plot.y + 23));
   const scale = Math.min(1.62, (width - 38) / (right - left), 131 / (bottom - top));
   const translateX = width / 2 - (left + right) * scale / 2;
