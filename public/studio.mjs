@@ -37,11 +37,11 @@ function embedCode(settings) {
   ].join('\n');
 }
 
-function showPreview(settings) {
+async function showPreview(settings) {
   const current = ++requestId;
   const theme = settings.theme === 'auto' ? (darkMode.matches ? 'dark' : 'light') : settings.theme;
   const url = cardUrl(settings, theme);
-  const pending = new Image();
+  viewport.querySelector('svg')?.remove();
   image.hidden = true;
   viewport.hidden = true;
   terrainTools.hidden = true;
@@ -50,23 +50,49 @@ function showPreview(settings) {
   embed.value = '';
   statusText(copyStatus, '');
 
-  pending.onload = () => {
+  try {
+    let card = image;
+    if (settings.style === 'forest') {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`Card request failed (${response.status})`);
+      const source = await response.text();
+      card = new DOMParser().parseFromString(source, 'image/svg+xml').documentElement;
+      if (card.namespaceURI !== 'http://www.w3.org/2000/svg' || card.localName !== 'svg') throw new Error('Invalid card SVG');
+    } else {
+      const pending = new Image();
+      pending.src = url;
+      await pending.decode();
+    }
     if (current !== requestId) return;
-    image.src = url;
-    image.alt = `${translate('solved.ac activity for')} ${settings.handle}`;
-    image.hidden = false;
+    if (card === image) {
+      image.src = url;
+      image.alt = `${translate('solved.ac activity for')} ${settings.handle}`;
+      image.hidden = false;
+    } else {
+      viewport.append(card);
+      labelForestDays();
+    }
     viewport.hidden = false;
-    terrainTools.hidden = settings.style !== 'forest';
-    resetExplorer(settings.size);
+    terrainTools.hidden = card === image;
+    resetExplorer(settings.size, card);
     statusText(previewStatus, '');
     embed.value = embedCode(settings);
     copy.disabled = false;
-  };
-  pending.onerror = () => {
+  } catch {
     if (current !== requestId) return;
     statusText(previewStatus, 'Could not load the card. Check the handle or try again.');
-  };
-  pending.src = url;
+  }
+}
+
+function labelForestDays() {
+  const lang = document.documentElement.lang;
+  const dateFormat = new Intl.DateTimeFormat(lang, { month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const numberFormat = new Intl.NumberFormat(lang);
+  for (const title of viewport.querySelectorAll('title[data-day]')) {
+    const date = dateFormat.format(new Date(title.dataset.day));
+    const count = numberFormat.format(Number(title.dataset.count));
+    title.textContent = lang === 'ko' ? `${date} · ${count}문제 해결` : `${date} · ${count} solved`;
+  }
 }
 
 function update() {
@@ -118,6 +144,7 @@ document.querySelector('#share').addEventListener('click', async () => {
 });
 
 document.querySelector('#language').addEventListener('languagechange', () => {
+  labelForestDays();
   if (!image.hidden) image.alt = `${translate('solved.ac activity for')} ${selection.handle}`;
 });
 

@@ -230,12 +230,12 @@ button:disabled { cursor: not-allowed; opacity: .55; }
   border: 1px solid #bdd8b432;
   border-radius: 12px;
 }
-.card-frame img { display: block; width: 100%; max-width: 760px; height: auto; }
+.card-frame img, .card-frame svg { display: block; width: 100%; max-width: 760px; height: auto; }
 .status { margin: 0; color: var(--grove-text); font-size: .9rem; line-height: 1.5; text-align: center; }
 #terrain-view { width: 100%; min-width: 0; overflow: auto; max-height: min(55vh, 420px); }
 #terrain-view.exploring { cursor: grab; }
 #terrain-view.dragging { cursor: grabbing; user-select: none; }
-#terrain-view #card { margin-inline: auto; }
+#terrain-view #card, #terrain-view svg { margin-inline: auto; }
 .terrain-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin-top: .75rem; }
 .terrain-tools button {
   min-height: 40px;

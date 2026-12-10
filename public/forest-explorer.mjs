@@ -2,7 +2,7 @@ export const viewport = document.querySelector('#terrain-view');
 export const terrainTools = document.querySelector('#terrain-tools');
 const zoomOut = document.querySelector('#zoom-out');
 const zoomIn = document.querySelector('#zoom-in');
-const image = document.querySelector('#card');
+let card = document.querySelector('#card');
 let baseWidth = 760;
 let zoom = 1;
 let drag;
@@ -10,12 +10,12 @@ let drag;
 function setZoom(next, anchorX = viewport.clientWidth / 2, anchorY = viewport.clientHeight / 2) {
   const old = zoom;
   zoom = Math.min(8, Math.max(1, next < 1.001 ? 1 : next));
-  const oldInset = Math.max(0, (viewport.clientWidth - image.offsetWidth) / 2);
+  const oldInset = Math.max(0, (viewport.clientWidth - card.getBoundingClientRect().width) / 2);
   const x = (viewport.scrollLeft + anchorX - oldInset) / old;
   const y = (viewport.scrollTop + anchorY) / old;
-  image.style.width = zoom === 1 ? '' : `${Math.min(viewport.offsetWidth, image.naturalWidth) * zoom}px`;
-  image.style.maxWidth = zoom === 1 ? baseWidth + 'px' : 'none';
-  const newInset = Math.max(0, (viewport.clientWidth - image.offsetWidth) / 2);
+  card.style.width = zoom === 1 ? '' : `${Math.min(viewport.offsetWidth, baseWidth) * zoom}px`;
+  card.style.maxWidth = zoom === 1 ? baseWidth + 'px' : 'none';
+  const newInset = Math.max(0, (viewport.clientWidth - card.getBoundingClientRect().width) / 2);
   viewport.scrollLeft = zoom === 1 ? 0 : x * zoom + newInset - anchorX;
   viewport.scrollTop = zoom === 1 ? 0 : y * zoom - anchorY;
   viewport.classList.toggle('exploring', zoom > 1);
@@ -51,7 +51,8 @@ zoomIn.addEventListener('click', () => setZoom(zoom * 1.4));
 zoomOut.addEventListener('click', () => setZoom(zoom / 1.4));
 document.querySelector('#zoom-reset').addEventListener('click', () => setZoom(1));
 
-export function resetExplorer(size) {
+export function resetExplorer(size, element) {
+  card = element;
   baseWidth = size === 'half' ? 380 : 760;
   setZoom(1);
 }
