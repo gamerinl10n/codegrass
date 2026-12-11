@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           repository: gamerinl10n/codegrass
-          ref: master
+          ref: 7b32026bc6a694a08e3bdf27d14396d41a688c58 # Codegrass PR #30
           path: .codegrass
           persist-credentials: false
       - uses: actions/setup-node@v5

@@ -2,93 +2,66 @@
 
 <p align="center"><a href="README.md">English</a> · <strong>한국어</strong></p>
 
-<p align="center">GitHub 프로필에 맞춰 solved.ac 풀이 기록을 카드로 보여줘요.</p>
+<p align="center">solved.ac에서 문제를 푼 날마다 GitHub 프로필에 나무가 한 그루씩 자라요.</p>
 
-<p align="center"><img width="90%" src="examples/winter-light.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
+<p align="center">
+  <a href="https://codegrass.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/winter-dark.svg">
+      <img width="94%" src="examples/winter-light.svg" alt="하루를 한 칸으로 표현한 겨울 숲">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><a href="https://codegrass.vercel.app/"><strong>카드 꾸미고 코드 복사 →</strong></a></p>
+<p align="center"><strong><a href="https://codegrass.vercel.app/">내 카드 만들기 →</a></strong> · <a href="examples/winter-trees.svg">나무 7종 비교</a></p>
 
-## 사용법
+## 프로필에 넣기
 
-`your_handle`을 solved.ac 아이디로 바꿔 GitHub README에 붙여 넣으세요.
+아래 `your_handle`을 **solved.ac 아이디**로 바꾼 뒤 GitHub 프로필 README에 붙여 넣으세요. 기본 카드는 API 키 발급이나 워크플로 설정 없이 쓸 수 있어요.
 
 ```md
-![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
+![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle)
 ```
 
-## 카드 배치 고르기
+GitHub 테마에 맞춰 낮과 밤이 바뀌게 하려면 [자동 테마로 열기](https://codegrass.vercel.app/?theme=auto)에서 아이디를 입력하고 **미리보기 갱신 → README 코드 복사**를 누르세요. 공유 링크는 편집 화면을 열 때 사용해요.
 
-### 반폭 카드 · GitHub Stats 옆에
+## 숲 읽는 법
 
-<p align="center">
-  <img width="47%" alt="gamerinl10n의 GitHub 통계" src="https://github-readme-stats.vercel.app/api?username=gamerinl10n&amp;show_icons=true&amp;hide_rank=true&amp;card_width=380&amp;title_color=0F766E&amp;text_color=234842&amp;icon_color=0F766E&amp;bg_color=F0FAF7&amp;border_color=98DDCA&amp;border_radius=12">
-  <a href="https://codegrass.vercel.app/"><img width="47%" alt="민트색 반폭 6개월 카드" src="https://codegrass.vercel.app/api/grass?handle=gamerinl10n&amp;size=half"></a>
-</p>
+한 칸은 하루, 눈밭은 풀이가 없는 날이에요. 기본 카드는 최근 365일을 보여줘요. 편집 화면에서 칸에 마우스를 올리면 날짜와 풀이 수가 표시돼요.
 
-```md
-![solved.ac 풀이 기록](https://codegrass.vercel.app/api/grass?handle=your_handle&size=half)
-```
+![낮과 밤의 겨울 나무](examples/winter-trees.svg)
 
-### 전체 폭 카드 · 한 줄에
+| 하루 풀이 수 | 1 | 2–3 | 4–6 | 7–9 | 10–19 | 20–29 | 30+ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 겨울 숲 | 새싹 | 앙상한 나무 | 자작나무 | 소나무 | 설송 | 별빛 나무 | 플라네타리아 |
+| 숲 | 새싹 | 묘목 | 참나무 | 소나무 | 벚나무 | 단풍나무 | 황금 거목 |
 
-<p align="center">
-  <a href="https://codegrass.vercel.app/"><img width="94.5%" alt="보라색 전체 폭 1년 카드" src="https://codegrass.vercel.app/api/grass?handle=shiftpsh&amp;color=violet"></a>
-</p>
+## 다른 스타일
 
-```md
-![solved.ac 풀이 기록](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet)
-```
+<a href="https://codegrass.vercel.app/?style=forest"><img width="48%" src="examples/forest-half.svg" alt="숲"></a>
+<a href="https://codegrass.vercel.app/?style=classic"><img width="48%" src="examples/classic-half.svg" alt="클래식"></a>
 
-`your_handle`을 본인의 solved.ac 아이디로 바꿔 README에 붙여 넣으세요. [카드 생성 페이지](https://codegrass.vercel.app/)에서는 미리보기를 확인하고 라이트·다크 자동 전환용 `<picture>` 코드도 복사할 수 있어요.
+<a href="https://codegrass.vercel.app/?style=garden"><img width="48%" src="examples/garden-half.svg" alt="정원"></a>
+<a href="https://codegrass.vercel.app/?style=block-garden"><img width="48%" src="examples/block-garden-half.svg" alt="블록 정원"></a>
 
-| 설정 | 옵션 |
-| --- | --- |
-| 폭 | `size=full` (760px), `size=half` (380px) |
-| 기간 | `period=3m`, `period=6m`, `period=1y`. 기본값은 전체 폭 1년, 반폭 6개월이에요. |
-| 색상 | `mint` (기본값), `blue`, `violet`, `rose`, `amber`, `slate` |
-| 스타일 | `classic`, `garden`, `block-garden`, `forest`, `winter-forest` (기본값) |
-| 테마 | `theme=light` (기본값), `theme=dark` |
+이미지를 누르면 해당 스타일로 편집할 수 있어요. 이미지 주소 끝에 `&style=garden&size=half&color=violet`처럼 옵션을 붙여도 돼요.
 
-### 정원
+| 옵션 | 기본값 | 선택값 |
+| --- | --- | --- |
+| `style` | `winter-forest` | `winter-forest`, `forest`, `classic`, `garden`, `block-garden` |
+| `size` | `full` | `full` (760px), `half` (380px) |
+| `period` | 전체 폭 `1y` · 반폭 `6m` | `3m`, `6m`, `1y` |
+| `theme` | `light` | `light`, `dark` |
+| `color` | `mint` | `mint`, `blue`, `violet`, `rose`, `amber`, `slate` |
 
-한 문제를 풀면 잎 하나가 자라요. 2~4문제는 쌍잎, 5~9문제는 세 잎 새싹, 10문제 이상은 꽃으로 표시해요.
+숲에서는 색상 옵션을 바꿔도 나무의 계절색은 유지되고 테두리와 글자색이 바뀌어요. 최근 기록은 서버에서 한 시간 동안 재사용하므로 새 풀이가 바로 보이지 않을 수 있어요.
 
-<p align="center">
-  <img width="47%" alt="클래식 카드" src="examples/classic-half.svg">
-  <img width="47%" alt="잎과 새싹, 꽃으로 표시한 정원 카드" src="examples/garden-half.svg">
-</p>
+## 직접 운영하기
 
-두 예시는 같은 가상 기록을 보여줘요. 카드 생성 페이지에서 **정원**을 고르거나 URL에 `&style=garden`을 추가하세요.
+<details>
+<summary>GitHub Actions로 매일 SVG 갱신하기</summary>
 
-### 블록 정원
-
-하루가 픽셀 타일 하나예요. 첫 문제를 풀면 흙 위로 잔디가 돋고, 더 풀면 새싹과 풀, 꽃이 자라요.
-
-![블록 정원 반폭 예시](examples/block-garden-half.svg)
-
-카드 생성 페이지에서 **블록 정원**을 고르거나 URL에 `&style=block-garden`을 추가하세요.
-
-### 숲
-
-날짜별 타일이 이어져 잔디와 야생화가 있는 작은 섬을 이루어요. 0문제는 빈 땅, 1문제는 새싹, 2~3문제는 묘목, 4~6문제는 참나무, 7~9문제는 소나무, 10~19문제는 벚나무, 20~29문제는 단풍나무, 30문제 이상은 황금 거목으로 표시해요. 카드 생성 페이지에서 타일에 마우스를 올리면 날짜와 정확한 풀이 수를 볼 수 있어요. 1년 보기는 최근 365일을 타일 365개로 표시해요.
-
-<p align="center">
-  <img width="47%" alt="활동일 하루를 표시한 숲" src="examples/forest-first-tree.svg">
-  <img width="47%" alt="여러 활동일을 표시한 숲" src="examples/forest-half.svg">
-</p>
-
-카드 생성 페이지에서 **숲**을 고르거나 URL에 `&style=forest`를 추가하세요.
-
-### 겨울 숲
-
-카드 생성 페이지에서 **겨울 숲**을 선택하거나 URL에 `&style=winter-forest`를 붙이세요. 풀이가 없는 날은 눈밭으로 남아요. 새싹, 앙상한 나무, 자작나무, 소나무, 설송, 별빛 나무, 플라네타리아 순으로 자라요.
-
-![하루 풀이 수별 나무](examples/winter-trees.svg)
-
-![겨울 숲 낮](examples/winter-light.svg)
-![겨울 숲 밤](examples/winter-dark.svg)
-
-## GitHub Actions로 직접 갱신하기
+예제는 특정 커밋을 사용해요. 버전을 올릴 때 워크플로의 `ref`를 변경하세요.
 
 내 저장소에서 하루 한 번 SVG를 만들어 표시하려면 아래 워크플로를 사용하세요.
 
@@ -102,8 +75,10 @@
 
 워크플로가 매일 SVG를 갱신해요. 방문자에게는 저장소에 있는 SVG가 표시돼요. 워크플로의 실행 명령에서 `--style`, `--size`, `--theme`, `--color`, `--weeks`를 바꿀 수 있어요.
 
+</details>
+
 <details>
-<summary>직접 배포 및 CLI</summary>
+<summary>직접 배포, 로컬 SVG 생성 및 CLI 옵션</summary>
 
 ## Vercel에 직접 배포하기
 
@@ -115,7 +90,7 @@
 
 ## 로컬에서 SVG 만들기
 
-Node.js 22 이상이 필요해요. 저장소 루트에서 실행하세요.
+Node.js 22.x이 필요해요. 저장소 루트에서 실행하세요.
 
 ```sh
 node codegrass.mjs --input examples/activity.json --output codegrass.svg
@@ -143,10 +118,14 @@ node codegrass.mjs --input examples/activity.json --output codegrass.svg
 
 | 옵션 | 값 |
 | --- | --- |
+| `--handle` | JSON 파일 대신 조회할 solved.ac 아이디 |
+| `--style` | `winter-forest`, `forest`, `classic`, `garden`, `block-garden` |
+| `--size` | `full`, `half` |
+| `--color` | `mint`, `blue`, `violet`, `rose`, `amber`, `slate` |
 | `--input` | JSON 파일 경로 |
 | `--output` | SVG 저장 경로. 기본값은 `codegrass.svg` |
 | `--theme` | `light`(기본값), `dark` |
-| `--weeks` | 달력 열 1~53개. 기본값은 53 |
+| `--weeks` | 달력 열 1~53개. 반폭은 기본 26주, 그 외에는 53주 |
 | `--end` | 카드의 마지막 날짜. 생략하면 JSON의 `end` 또는 한국 시간 기준 오늘 |
 
 예시는 가상 기록이에요. 기록을 수정하면 SVG를 다시 생성하세요.
@@ -160,6 +139,8 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ```
 
 [solved.ac v4 활동 API](https://backstage.solved.ac/developer/docs)는 공개 기록을 조회할 때도 앱 자격 증명이 필요해요. 시크릿은 소스나 README에 넣지 마세요. 공개할 권한이 있는 기록만 사용하세요. 로컬 JSON에는 자격 증명이 필요 없어요.
+
+Node.js 22.x에서 `npm test`로 렌더러를 검사할 수 있어요.
 
 </details>
 

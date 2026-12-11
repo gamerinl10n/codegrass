@@ -44,7 +44,7 @@ try {
     console.log(usage);
   } else {
     if (Boolean(values.input) === Boolean(values.handle)) throw new Error(usage);
-    if (values.size && !['full', 'half'].includes(values.size)) throw new Error('--size must be full or half.');
+    if (values.size !== undefined && !['full', 'half'].includes(values.size)) throw new Error('--size must be full or half.');
     if (!styles.includes(values.style)) throw new Error('Unknown --style.');
     if (!colors.includes(values.color)) throw new Error('Unknown --color.');
     const weekValue = values.weeks ?? (values.size === 'half' ? '26' : '53');
