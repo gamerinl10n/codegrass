@@ -7,6 +7,9 @@ const image = document.querySelector('#card');
 const previewStatus = document.querySelector('#preview-status');
 const embed = document.querySelector('#embed');
 const copy = document.querySelector('#copy');
+const share = document.querySelector('#share');
+const shareLink = document.querySelector('#share-link');
+const shareStatus = document.querySelector('#share-status');
 const copyStatus = document.querySelector('#copy-status');
 const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
 let selection;
@@ -37,25 +40,50 @@ function embedCode(settings) {
   ].join('\n');
 }
 
+function clearPreview(message) {
+  viewport.querySelector('svg')?.remove();
+  image.hidden = true;
+  viewport.hidden = true;
+  terrainTools.hidden = true;
+  statusText(previewStatus, message);
+  copy.disabled = true;
+  embed.value = '';
+  statusText(copyStatus, '');
+  share.disabled = true;
+  shareLink.hidden = true;
+  statusText(shareStatus, '');
+}
+
+form.elements.handle.addEventListener('input', () => {
+  previewRequest?.abort();
+  selection = null;
+  shareLink.value = '';
+  clearPreview('Update the preview to use this handle.');
+});
+
 async function showPreview(settings) {
   previewRequest?.abort();
   const request = new AbortController();
   previewRequest = request;
   const theme = settings.theme === 'auto' ? (darkMode.matches ? 'dark' : 'light') : settings.theme;
   const url = cardUrl(settings, theme);
-  viewport.querySelector('svg')?.remove();
-  image.hidden = true;
-  viewport.hidden = true;
-  terrainTools.hidden = true;
-  statusText(previewStatus, 'Loading card…');
-  copy.disabled = true;
-  embed.value = '';
-  statusText(copyStatus, '');
+  clearPreview('Loading card…');
 
   try {
     let card = image;
     if (settings.style === 'forest' || settings.style === 'winter-forest') {
       const response = await fetch(url, { signal: request.signal });
+      if (request.signal.aborted) return;
+      if (response.status === 503) {
+        statusText(previewStatus, response.headers.has('Retry-After')
+          ? 'Too many requests. Try again in a minute.'
+          : 'This deployment needs solved.ac credentials. Contact the site owner.');
+        return;
+      }
+      if (response.status === 404) {
+        statusText(previewStatus, 'Handle not found. Check your solved.ac handle.');
+        return;
+      }
       if (!response.ok) throw new Error(`Card request failed (${response.status})`);
       const source = await response.text();
       card = new DOMParser().parseFromString(source, 'image/svg+xml').documentElement;
@@ -80,6 +108,7 @@ async function showPreview(settings) {
     statusText(previewStatus, '');
     embed.value = embedCode(settings);
     copy.disabled = false;
+    share.disabled = false;
   } catch {
     if (request.signal.aborted) return;
     statusText(previewStatus, 'Could not load the card. Check the handle or try again.');
@@ -88,7 +117,7 @@ async function showPreview(settings) {
 
 function labelForestDays() {
   const lang = document.documentElement.lang;
-  const dateFormat = new Intl.DateTimeFormat(lang, { month: 'long', day: 'numeric', timeZone: 'UTC' });
+  const dateFormat = new Intl.DateTimeFormat(lang, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   const numberFormat = new Intl.NumberFormat(lang);
   for (const title of viewport.querySelectorAll('title[data-day]')) {
     const date = dateFormat.format(new Date(title.dataset.day));
@@ -130,9 +159,7 @@ copy.addEventListener('click', async () => {
     statusText(copyStatus, 'Code selected. Press Ctrl+C or ⌘C to copy.');
   }
 });
-const shareLink = document.querySelector('#share-link');
-const shareStatus = document.querySelector('#share-status');
-document.querySelector('#share').addEventListener('click', async () => {
+share.addEventListener('click', async () => {
   statusText(shareStatus, '');
   try {
     await navigator.clipboard.writeText(shareLink.value);
@@ -159,7 +186,7 @@ const dropdowns = [...form.querySelectorAll('select')].map(createDropdown);
 function refreshLocalizedPreview() {
   for (const sync of dropdowns) sync();
   labelForestDays();
-  if (!image.hidden) image.alt = `${translate('solved.ac activity for')} ${selection.handle}`;
+  if (selection && !image.hidden) image.alt = `${translate('solved.ac activity for')} ${selection.handle}`;
 }
 updateLanguage();
 refreshLocalizedPreview();

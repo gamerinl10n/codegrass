@@ -126,6 +126,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
     throw new RangeError("End must be a calendar date in YYYY-MM-DD form.");
   }
 
+  if (size !== undefined && size !== "half" && size !== "full") throw new RangeError("Unknown card size.");
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
   const winter = style === "winter-forest";
   const forest = winter || style === "forest";

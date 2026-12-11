@@ -2,93 +2,66 @@
 
 <p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center">Your solved.ac activity, sized for your GitHub profile.</p>
+<p align="center">Turn your daily solved.ac activity into a forest that grows on your GitHub profile.</p>
 
-<p align="center"><img width="90%" src="examples/winter-light.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
+<p align="center">
+  <a href="https://codegrass.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="examples/winter-dark.svg">
+      <img width="94%" src="examples/winter-light.svg" alt="Winter Forest with one tile per day">
+    </picture>
+  </a>
+</p>
 
-<p align="center"><a href="https://codegrass.vercel.app/"><strong>Customize and copy your card →</strong></a></p>
+<p align="center"><strong><a href="https://codegrass.vercel.app/">Build your card →</a></strong> · <a href="examples/winter-trees.svg">Compare all seven trees</a></p>
 
-## How to use
+## Add it to your profile
 
-Replace `your_handle` with your solved.ac handle and paste this into your GitHub README.
+Replace `your_handle` with your **solved.ac handle** and paste this line into your GitHub profile README. The hosted card needs no API key or workflow on your side.
 
 ```md
-![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
+![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle)
 ```
 
-## Pick a layout
+For automatic light and dark themes, open the [builder](https://codegrass.vercel.app/?theme=auto), enter your handle, choose **Update preview**, then **Copy README code**. The share link opens the editor.
 
-### Half width · beside GitHub Stats
+## Read your forest
 
-<p align="center">
-  <img width="47%" alt="GitHub Stats for gamerinl10n" src="https://github-readme-stats.vercel.app/api?username=gamerinl10n&amp;show_icons=true&amp;hide_rank=true&amp;card_width=380&amp;title_color=0F766E&amp;text_color=234842&amp;icon_color=0F766E&amp;bg_color=F0FAF7&amp;border_color=98DDCA&amp;border_radius=12">
-  <a href="https://codegrass.vercel.app/"><img width="47%" alt="Codegrass half-width card showing six months in mint" src="https://codegrass.vercel.app/api/grass?handle=gamerinl10n&amp;size=half"></a>
-</p>
+Each tile represents one day. Snow marks a day with no solves. The default card covers 365 days. Hover over a tile in the builder to see the date and count.
 
-```md
-![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&size=half)
-```
+![Winter trees in daylight and moonlight](examples/winter-trees.svg)
 
-### Full width · on its own row
+| Daily solves | 1 | 2–3 | 4–6 | 7–9 | 10–19 | 20–29 | 30+ |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Winter Forest | Sprout | Bare tree | Birch | Pine | Snow pine | Star tree | Planetaria |
+| Forest | Sprout | Sapling | Oak | Pine | Cherry | Maple | Golden tree |
 
-<p align="center">
-  <a href="https://codegrass.vercel.app/"><img width="94.5%" alt="Codegrass full-width card showing one year in violet" src="https://codegrass.vercel.app/api/grass?handle=shiftpsh&amp;color=violet"></a>
-</p>
+## More styles
 
-```md
-![solved.ac activity](https://codegrass.vercel.app/api/grass?handle=your_handle&color=violet)
-```
+<a href="https://codegrass.vercel.app/?style=forest"><img width="48%" src="examples/forest-half.svg" alt="Forest"></a>
+<a href="https://codegrass.vercel.app/?style=classic"><img width="48%" src="examples/classic-half.svg" alt="Classic"></a>
 
-Replace `your_handle` with your solved.ac handle. The [card builder](https://codegrass.vercel.app/) previews your choices and can copy a GitHub `<picture>` embed for automatic light and dark switching.
+<a href="https://codegrass.vercel.app/?style=garden"><img width="48%" src="examples/garden-half.svg" alt="Garden"></a>
+<a href="https://codegrass.vercel.app/?style=block-garden"><img width="48%" src="examples/block-garden-half.svg" alt="Block Garden"></a>
 
-| Setting | Options |
-| --- | --- |
-| Width | `size=full` (760px) or `size=half` (380px) |
-| Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
-| Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
-| Style | `classic`, `garden`, `block-garden`, `forest`, or `winter-forest` (default) |
-| Theme | `theme=light` (default) or `theme=dark` |
+Select an image to try its style, or append options to the image URL, e.g. `&style=garden&size=half&color=violet`.
 
-### Garden style
+| Option | Default | Values |
+| --- | --- | --- |
+| `style` | `winter-forest` | `winter-forest`, `forest`, `classic`, `garden`, `block-garden` |
+| `size` | `full` | `full` (760px), `half` (380px) |
+| `period` | Full `1y` · Half `6m` | `3m`, `6m`, `1y` |
+| `theme` | `light` | `light`, `dark` |
+| `color` | `mint` | `mint`, `blue`, `violet`, `rose`, `amber`, `slate` |
 
-Garden starts with one leaf on the first solved problem. Two to four solves grow a pair of leaves, five to nine grow a three-leaf sprout, and ten or more grow a flower.
+Forest palettes change the frame and text. Trees keep their seasonal colors. The hosted card caches recent data for an hour, so new solves may take time to appear.
 
-<p align="center">
-  <img width="47%" alt="Classic grid" src="examples/classic-half.svg">
-  <img width="47%" alt="Garden grid with leaves, sprouts and flowers" src="examples/garden-half.svg">
-</p>
+## Run it yourself
 
-Both examples show the same fictional activity. Select **Garden** in the card builder or add `&style=garden` to your card URL.
+<details>
+<summary>Generate a daily SVG with GitHub Actions</summary>
 
-### Block Garden
-
-Each day is a pixel tile. Empty soil turns into a grass block after the first solve, then grows a sprout, taller grass, and a flower.
-
-![Block Garden half-width example](examples/block-garden-half.svg)
-
-Select **Block Garden** in the card builder or add `&style=block-garden` to your card URL.
-
-### Forest
-
-Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. A day with no solves stays open. One solve grows a sprout, 2–3 a sapling, 4–6 an oak, 7–9 a pine, 10–19 a cherry blossom tree, 20–29 a maple, and 30 or more a golden tree. Hover over a tile in the card builder to see its date and exact solved count. The one-year view contains exactly 365 daily tiles.
-
-<p align="center">
-  <img width="47%" alt="Forest with one planted day" src="examples/forest-first-tree.svg">
-  <img width="47%" alt="Forest with many planted days" src="examples/forest-half.svg">
-</p>
-
-Choose **Forest** in the card builder or add `&style=forest` to your card URL.
-
-### Winter Forest
-
-Choose **Winter Forest** or append `&style=winter-forest` to the URL. Empty days stay snowy. Daily solves grow a sprout, bare tree, birch, pine, snow-covered pine, star tree or Planetaria.
-
-![Trees by daily solve count](examples/winter-trees.svg)
-
-![Winter daylight](examples/winter-light.svg)
-![Winter moonlight](examples/winter-dark.svg)
-
-## Refresh in your own repository
+The example pins Codegrass to a reviewed commit. Update `ref` when upgrading.
 
 Use this option to generate a static SVG once a day in your own repository.
 
@@ -102,20 +75,23 @@ Use this option to generate a static SVG once a day in your own repository.
 
 The workflow refreshes the SVG daily. Visitors load the saved SVG from your repository. Customize the workflow command with `--style`, `--size`, `--theme`, `--color`, or `--weeks`.
 
+</details>
+
 <details>
-<summary>Self-hosting and CLI</summary>
+<summary>Self-hosting, local SVGs and CLI options</summary>
 
 ## Host Codegrass on Vercel
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
 2. Register a [solved.ac app](https://backstage.solved.ac/developer/apps) and set `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as server-side project environment variables.
+   Each environment that fetches activity needs credentials. If only Preview returns 503 with `Codegrass is awaiting server configuration.`, check Preview variables and redeploy. Keep secrets out of untrusted pull requests.
 3. Deploy and open `/api/grass?handle=your_handle` on the deployment URL. Copy that URL into the Markdown snippet above.
 
 The hosted API fetches only the card’s selected period. It reuses solved.ac date ranges across requests in the same Vercel region through Runtime Cache. Ranges near today are cached for one hour, and older ranges for seven days. Cards roll forward in Asia/Seoul time as caches refresh and requests arrive. A hosted instance uses the operator's solved.ac app quota. README authors only need their handle and the instance URL.
 
 ## Generate a local SVG
 
-Requires Node.js 22 or newer. Run from the repository root.
+Requires Node.js 22.x. Run from the repository root.
 
 ```sh
 node codegrass.mjs --input examples/activity.json --output codegrass.svg
@@ -143,10 +119,14 @@ Create a JSON file with your handle and the number of problems solved on each da
 
 | Flag | Values |
 | --- | --- |
+| `--handle` | Fetch a handle instead of using a JSON file |
+| `--style` | `winter-forest`, `forest`, `classic`, `garden`, `block-garden` |
+| `--size` | `full`, `half` |
+| `--color` | `mint`, `blue`, `violet`, `rose`, `amber`, `slate` |
 | `--input` | Path to your JSON file |
 | `--output` | Output SVG path. Defaults to `codegrass.svg` |
 | `--theme` | `light` (default) or `dark` |
-| `--weeks` | 1–53 calendar columns. Defaults to 53 |
+| `--weeks` | 1–53 calendar columns. Defaults to 26 for half width and 53 otherwise |
 | `--end` | Last date on the card. Defaults to the JSON file's optional `end`, then today's date in Asia/Seoul |
 
 Regenerate the SVG when your data changes. The sample uses fictional activity.
@@ -160,6 +140,8 @@ node codegrass.mjs --handle your_handle --output codegrass.svg
 ```
 
 Codegrass reads daily solved counts from the [solved.ac v4 activity endpoint](https://backstage.solved.ac/developer/docs). Public activity requires app credentials. Keep the secret out of source files and README links. Only publish activity you have permission to share. Local JSON is available without credentials.
+
+Run `npm test` on Node.js 22.x to check the renderer.
 
 </details>
 
