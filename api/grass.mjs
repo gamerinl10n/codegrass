@@ -34,7 +34,6 @@ function error(message, status, headers = {}) {
 }
 
 async function activityFor(handle, end, weeks) {
-  // A longer calendar window ending on the same day covers a shorter one.
   for (const span of Object.values(periods)) {
     if (span < weeks) continue;
     const key = JSON.stringify([handle, end, span]);

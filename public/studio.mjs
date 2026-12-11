@@ -10,7 +10,7 @@ const copy = document.querySelector('#copy');
 const copyStatus = document.querySelector('#copy-status');
 const darkMode = window.matchMedia('(prefers-color-scheme: dark)');
 let selection;
-let requestId = 0;
+let previewRequest;
 
 function cardUrl({ handle, color, size, period, style }, theme) {
   const url = new URL('/api/grass', window.location.origin);
@@ -38,7 +38,9 @@ function embedCode(settings) {
 }
 
 async function showPreview(settings) {
-  const current = ++requestId;
+  previewRequest?.abort();
+  const request = new AbortController();
+  previewRequest = request;
   const theme = settings.theme === 'auto' ? (darkMode.matches ? 'dark' : 'light') : settings.theme;
   const url = cardUrl(settings, theme);
   viewport.querySelector('svg')?.remove();
@@ -53,7 +55,7 @@ async function showPreview(settings) {
   try {
     let card = image;
     if (settings.style === 'forest') {
-      const response = await fetch(url);
+      const response = await fetch(url, { signal: request.signal });
       if (!response.ok) throw new Error(`Card request failed (${response.status})`);
       const source = await response.text();
       card = new DOMParser().parseFromString(source, 'image/svg+xml').documentElement;
@@ -63,7 +65,7 @@ async function showPreview(settings) {
       pending.src = url;
       await pending.decode();
     }
-    if (current !== requestId) return;
+    if (request.signal.aborted) return;
     if (card === image) {
       image.src = url;
       image.alt = `${translate('solved.ac activity for')} ${settings.handle}`;
@@ -79,7 +81,7 @@ async function showPreview(settings) {
     embed.value = embedCode(settings);
     copy.disabled = false;
   } catch {
-    if (current !== requestId) return;
+    if (request.signal.aborted) return;
     statusText(previewStatus, 'Could not load the card. Check the handle or try again.');
   }
 }
@@ -143,11 +145,6 @@ document.querySelector('#share').addEventListener('click', async () => {
   }
 });
 
-document.querySelector('#language').addEventListener('languagechange', () => {
-  labelForestDays();
-  if (!image.hidden) image.alt = `${translate('solved.ac activity for')} ${selection.handle}`;
-});
-
 const query = new URL(window.location.href).searchParams;
 for (const field of form.elements) {
   const value = query.get(field.name);
@@ -159,9 +156,12 @@ for (const field of form.elements) {
   }
 }
 const dropdowns = [...form.querySelectorAll('select')].map(createDropdown);
-updateLanguage();
-for (const sync of dropdowns) sync();
-document.querySelector('#language').addEventListener('languagechange', () => {
+function refreshLocalizedPreview() {
   for (const sync of dropdowns) sync();
-});
+  labelForestDays();
+  if (!image.hidden) image.alt = `${translate('solved.ac activity for')} ${selection.handle}`;
+}
+updateLanguage();
+refreshLocalizedPreview();
+document.querySelector('#language').addEventListener('languagechange', refreshLocalizedPreview);
 update();

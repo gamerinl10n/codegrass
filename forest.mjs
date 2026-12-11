@@ -54,7 +54,7 @@ function meadow(colors, seed, blooming) {
     : ""}`;
 }
 
-function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors) {
+function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors, trees) {
   const { date, count } = day;
   const seed = Math.imul(index + 1, 2654435761) >>> 0;
   const shades = clearing ? colors.meadow : colors.grass;
@@ -66,8 +66,8 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors) {
     rightEdge ? "M17 9 24 2v4l-2 2-1 2-2 .8-2 2.2Z" : "",
   ].join("");
   const fringe = edgeGrass ? `<path d="${edgeGrass}" fill="${colors.moss}"/>` : "";
-  const plant = count === 1 ? `<g transform="translate(8.5 6)">${sprout(colors)}</g>`
-    : count > 1 ? `<g transform="translate(8.5 6) scale(.86 ${treeHeight(count)})">${pine(colors)}</g>` : "";
+  const plant = count === 1 ? `<g transform="translate(8.5 6)">${trees.sprout}</g>`
+    : count > 1 ? `<g transform="translate(8.5 6) scale(.86 ${treeHeight(count)})">${trees.pine}</g>` : "";
   const groundcover = seed % 7 < (clearing ? 2 : 6)
     ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${meadow(colors, seed, !clearing && seed % 11 === 0)}</g>`
     : "";
@@ -77,24 +77,30 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors) {
 
 export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
   const colors = terrain[theme];
+  const trees = { pine: pine(colors), sprout: sprout(colors) };
+  let left = Infinity;
+  let right = -Infinity;
+  let top = Infinity;
+  let bottom = -Infinity;
   const columns = Math.ceil(Math.sqrt(days.length * (width >= 500 ? 3.2 : 1.6)));
   const plots = days.map((day, index) => {
     const col = index % columns;
     const row = Math.floor(index / columns);
+    const x = col * 24 - row * 7;
+    const y = col * 2 + row * 7;
+    left = Math.min(left, x - 10);
+    right = Math.max(right, x + 27);
+    top = Math.min(top, y - 28);
+    bottom = Math.max(bottom, y + 23);
     return {
       index, day,
       clearing: Math.sin(col * .55 + row * .3) + Math.cos(row * .84 - col * .22) > .15,
-      x: col * 24 - row * 7,
-      y: col * 2 + row * 7,
+      x, y,
       leftEdge: index + columns >= days.length,
       rightEdge: col === columns - 1 || index === days.length - 1,
     };
   }).sort((a, b) => a.y - b.y || a.x - b.x);
 
-  const left = Math.min(...plots.map(plot => plot.x)) - 10;
-  const right = Math.max(...plots.map(plot => plot.x)) + 27;
-  const top = Math.min(...plots.map(plot => plot.y)) - 28;
-  const bottom = Math.max(...plots.map(plot => plot.y + 23));
   const scale = Math.min(1.62, (width - 38) / (right - left), 131 / (bottom - top));
   const translateX = width / 2 - (left + right) * scale / 2;
   const translateY = 78 - (top + bottom) * scale / 2;
@@ -116,7 +122,7 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
     <path d="M45 92v6m-3-3h6m${width - 104} -50v6m-3-3h6" fill="none" stroke="${palette.muted}" opacity=".26" stroke-linecap="round"/>
     <g transform="translate(${translateX} ${translateY}) scale(${scale})">
       <ellipse cx="${shadowX}" cy="${bottom - 7}" rx="${shadowRadius}" ry="11" fill="${palette.muted}" opacity=".11"/>
-      ${plots.map(plot => tile(plot, colors)).join("\n")}
+      ${plots.map(plot => tile(plot, colors, trees)).join("\n")}
     </g>
   </g>
   <path d="M22 156H${width - 22}" stroke="${palette.border}" opacity=".85"/>
