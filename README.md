@@ -4,7 +4,7 @@
 
 <p align="center">Your solved.ac activity, sized for your GitHub profile.</p>
 
-<p align="center"><img width="90%" src="examples/forest-half.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
+<p align="center"><img width="90%" src="examples/winter-light.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
 
 <p align="center"><a href="https://codegrass.vercel.app/"><strong>Customize and copy your card →</strong></a></p>
 
@@ -13,7 +13,7 @@
 Replace `your_handle` with your solved.ac handle and paste this into your GitHub README.
 
 ```md
-![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
+![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
 ```
 
 ## Pick a layout
@@ -46,7 +46,7 @@ Replace `your_handle` with your solved.ac handle. The [card builder](https://cod
 | Width | `size=full` (760px) or `size=half` (380px) |
 | Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
 | Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
-| Style | `classic`, `garden`, `block-garden`, or `forest` |
+| Style | `classic`, `garden`, `block-garden`, `forest`, or `winter-forest` (default) |
 | Theme | `theme=light` (default) or `theme=dark` |
 
 ### Garden style
@@ -70,7 +70,7 @@ Select **Block Garden** in the card builder or add `&style=block-garden` to your
 
 ### Forest
 
-Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. A day with no solves stays open. One solve grows a sprout, 2–3 grow a sapling, 4–6 grow a small pine, and 7 or more grow a tall pine. Height increases more slowly on high-count days. Hover over a tile in the card builder to see its date and exact solved count. The one-year view contains exactly 365 daily tiles.
+Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. A day with no solves stays open. One solve grows a sprout, 2–3 a sapling, 4–6 an oak, 7–9 a pine, 10–19 a cherry blossom tree, 20–29 a maple, and 30 or more a golden tree. Hover over a tile in the card builder to see its date and exact solved count. The one-year view contains exactly 365 daily tiles.
 
 <p align="center">
   <img width="47%" alt="Forest with one planted day" src="examples/forest-first-tree.svg">
@@ -78,6 +78,15 @@ Forest lays out the calendar as an isometric island. Each date is a tile. Open l
 </p>
 
 Choose **Forest** in the card builder or add `&style=forest` to your card URL.
+
+### Winter Forest
+
+Choose **Winter Forest** or append `&style=winter-forest` to the URL. Empty days stay snowy. Daily solves grow a sprout, bare tree, birch, pine, snow-covered pine, star tree or Planetaria.
+
+![Trees by daily solve count](examples/winter-trees.svg)
+
+![Winter daylight](examples/winter-light.svg)
+![Winter moonlight](examples/winter-dark.svg)
 
 ## Refresh in your own repository
 

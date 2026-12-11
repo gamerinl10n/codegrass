@@ -4,7 +4,7 @@
 
 <p align="center">GitHub 프로필에 맞춰 solved.ac 풀이 기록을 카드로 보여줘요.</p>
 
-<p align="center"><img width="90%" src="examples/forest-half.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
+<p align="center"><img width="90%" src="examples/winter-light.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
 
 <p align="center"><a href="https://codegrass.vercel.app/"><strong>카드 꾸미고 코드 복사 →</strong></a></p>
 
@@ -13,7 +13,7 @@
 `your_handle`을 solved.ac 아이디로 바꿔 GitHub README에 붙여 넣으세요.
 
 ```md
-![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
+![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
 ```
 
 ## 카드 배치 고르기
@@ -46,7 +46,7 @@
 | 폭 | `size=full` (760px), `size=half` (380px) |
 | 기간 | `period=3m`, `period=6m`, `period=1y`. 기본값은 전체 폭 1년, 반폭 6개월이에요. |
 | 색상 | `mint` (기본값), `blue`, `violet`, `rose`, `amber`, `slate` |
-| 스타일 | `classic`, `garden`, `block-garden`, `forest` |
+| 스타일 | `classic`, `garden`, `block-garden`, `forest`, `winter-forest` (기본값) |
 | 테마 | `theme=light` (기본값), `theme=dark` |
 
 ### 정원
@@ -70,7 +70,7 @@
 
 ### 숲
 
-날짜별 타일이 이어져 잔디와 야생화가 있는 작은 섬을 이루어요. 0문제는 빈 땅, 1문제는 새싹, 2~3문제는 묘목, 4~6문제는 작은 소나무, 7문제 이상은 큰 소나무로 표시해요. 풀이 수가 많아질수록 높이 증가 폭은 줄어들어요. 카드 생성 페이지에서 타일에 마우스를 올리면 날짜와 정확한 풀이 수를 볼 수 있어요. 1년 보기는 최근 365일을 타일 365개로 표시해요.
+날짜별 타일이 이어져 잔디와 야생화가 있는 작은 섬을 이루어요. 0문제는 빈 땅, 1문제는 새싹, 2~3문제는 묘목, 4~6문제는 참나무, 7~9문제는 소나무, 10~19문제는 벚나무, 20~29문제는 단풍나무, 30문제 이상은 황금 거목으로 표시해요. 카드 생성 페이지에서 타일에 마우스를 올리면 날짜와 정확한 풀이 수를 볼 수 있어요. 1년 보기는 최근 365일을 타일 365개로 표시해요.
 
 <p align="center">
   <img width="47%" alt="활동일 하루를 표시한 숲" src="examples/forest-first-tree.svg">
@@ -78,6 +78,15 @@
 </p>
 
 카드 생성 페이지에서 **숲**을 고르거나 URL에 `&style=forest`를 추가하세요.
+
+### 겨울 숲
+
+카드 생성 페이지에서 **겨울 숲**을 선택하거나 URL에 `&style=winter-forest`를 붙이세요. 풀이가 없는 날은 눈밭으로 남아요. 새싹, 앙상한 나무, 자작나무, 소나무, 설송, 별빛 나무, 플라네타리아 순으로 자라요.
+
+![하루 풀이 수별 나무](examples/winter-trees.svg)
+
+![겨울 숲 낮](examples/winter-light.svg)
+![겨울 숲 밤](examples/winter-dark.svg)
 
 ## GitHub Actions로 직접 갱신하기
 

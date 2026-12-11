@@ -32,6 +32,7 @@ const korean = {
   "Garden": "정원",
   "Block Garden": "블록 정원",
   "Forest": "숲",
+  "Winter Forest": "겨울 숲",
   "Update preview": "미리보기 갱신",
   "Card preview": "카드 미리보기",
   "Loading example card…": "예시 카드를 불러오는 중…",

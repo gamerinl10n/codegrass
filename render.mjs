@@ -83,7 +83,8 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
-export const styles = Object.freeze(["classic", "garden", "block-garden", "forest"]);
+export const defaultStyle = "winter-forest";
+export const styles = Object.freeze(["classic", "garden", "block-garden", "forest", "winter-forest"]);
 
 const plants = [
   '<rect x="1" y="1" width="8" height="8" rx="2.5"/>',
@@ -113,7 +114,7 @@ function block(x, y, width, palette, intensity, label = "") {
   return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${palette.levels[4]}" shape-rendering="crispEdges">${label}${tile}</g>`;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = "classic"}) {
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = defaultStyle}) {
   if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
   const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");
@@ -126,7 +127,8 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   }
 
   if (!styles.includes(style)) throw new RangeError("Unknown card style.");
-  const forest = style === "forest";
+  const winter = style === "winter-forest";
+  const forest = winter || style === "forest";
   const forestDays = forest ? [] : null;
   const drawTile = style === "garden" ? plant : style === "block-garden" ? block : null;
   const palette = themes[theme];
@@ -176,7 +178,7 @@ export function render({handle, days, end, weeks = 53, theme = "light", color = 
   const title = `${escapeXml(handle)} · problem-solving activity`;
   if (forestDays) {
     return forestScene({
-      width, theme, palette, days: forestDays, total, activeDays, title,
+      winter, width, theme, palette, days: forestDays, total, activeDays, title,
       description: `${summary} from ${dateKey(new Date(start))} through ${end}.`,
     });
   }

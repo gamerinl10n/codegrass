@@ -1,5 +1,5 @@
 import { getCache } from '@vercel/functions';
-import { colors, render, styles } from '../render.mjs';
+import { colors, defaultStyle, render, styles } from '../render.mjs';
 import { fetchDailyActivity, SolvedActivityError } from '../solved.mjs';
 
 const hourMs = 60 * 60 * 1000;
@@ -74,7 +74,7 @@ export default {
       theme: query.get('theme') ?? 'light',
       color: query.get('color') ?? 'mint',
       size: query.get('size') ?? 'full',
-      style: query.get('style') ?? 'classic',
+      style: query.get('style') ?? defaultStyle,
     };
     const period = query.get('period') ?? (options.size === 'half' ? '6m' : '1y');
     const allowed = { theme: ['light', 'dark'], color: colors, size: ['full', 'half'], period: Object.keys(periods), style: styles };

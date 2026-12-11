@@ -1,3 +1,5 @@
+import { snow, snowdrift, winterTrees } from "./winter.mjs";
+
 const height = 188;
 const tileEdge = "M0 0 24 2 17 9 -7 7Z";
 
@@ -7,6 +9,10 @@ const terrain = {
     meadow: ["#B0D788", "#B5DA8F", "#ACD586"],
     moss: "#80AC5F", soil: "#AC8059", soilShade: "#8E6449", turf: "#6F9950",
     trunk: "#76543B", pine: ["#315D47", "#4F8861", "#83B97A"],
+    oak: ["#35712D", "#76B632", "#B6E348"],
+    cherry: ["#AF697F", "#E5A4B3", "#FFE1DC"],
+    maple: ["#923F36", "#C86348", "#EDA172"],
+    gold: ["#99672F", "#D6A94F", "#F9E5A3"],
     flower: ["#FFF1A4", "#FFF6DB", "#F6B3A9"],
   },
   dark: {
@@ -14,6 +20,10 @@ const terrain = {
     meadow: ["#496B49", "#4D704B", "#456847"],
     moss: "#456D4A", soil: "#79593F", soilShade: "#5E4439", turf: "#395E45",
     trunk: "#D19865", pine: ["#244A3B", "#387053", "#6BA674"],
+    oak: ["#234F31", "#589632", "#A4D851"],
+    cherry: ["#935A73", "#D390A6", "#F6CDD2"],
+    maple: ["#823D39", "#BC5946", "#E99268"],
+    gold: ["#926332", "#CFA052", "#F6DE9C"],
     flower: ["#FFDB7A", "#F5E5C9", "#F09DA7"],
   },
 };
@@ -27,11 +37,37 @@ function pine(colors) {
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="${light}" opacity=".56"/>`;
 }
 
-function treeHeight(count) {
-  if (count === 1) return .28;
-  if (count <= 3) return .48 + (count - 2) * .08;
-  if (count <= 6) return .71 + (count - 4) * .055;
-  return 1.16 - .18 / (1 + (count - 7) / 5);
+const limits = [1, 3, 6, 9, 19, 29, Infinity];
+const summerSpecies = ["sprout", "sapling", "oak", "pine", "cherry", "maple", "gold"];
+const winterSpecies = ["sprout", "bare", "birch", "pine", "snowpine", "star", "planetaria"];
+
+function treeArt(colors) {
+  const { trunk, oak, cherry, maple, gold } = colors;
+  const branches = `<path d="M0 0V-15M0-5Q-6-8-7-14M0-7Q6-9 7-15" fill="none" stroke="${trunk}" stroke-width="2.6"/>`;
+  return {
+    sprout: sprout(colors),
+    sapling: `<path d="M0 0V-13M0-5L-5-10M0-6L5-10" fill="none" stroke="${trunk}" stroke-width="1.8"/>
+      <path fill="${oak[0]}" d="M-4-9Q-10-8-10-14Q-4-14-4-9M4-9Q4-14 10-14Q10-8 4-9"/>
+      <path fill="${oak[1]}" d="M0-12Q-5-17 2-19Q5-14 0-12"/>`,
+    oak: `${branches}
+      <path fill="${oak[0]}" d="M-8-8A6 6 0 0 1-8-20A8 8 0 0 1 8-20A6 6 0 1 1 6-8Q0-5-8-8"/>
+      <circle fill="${oak[1]}" cy="-19" r="8"/><circle fill="${oak[1]}" cx="-7" cy="-14" r="5"/>
+      <path fill="${oak[2]}" d="M-7-19Q-6-28 4-25Q1-19-7-19"/>`,
+    pine: pine(colors),
+    cherry: `<path fill="${trunk}" d="M-3 0Q0-5-4-8L-11-14-8-16-3-11-4-20-1-20 0-10Q6-11 9-18L11-16Q9-10 2-7Q0-4 3 0Z"/>
+      <path fill="${cherry[0]}" d="M-14-12Q-18-16-13-20Q-12-24-8-23Q-6-30 1-28Q7-30 9-23Q15-24 15-19Q19-14 13-12Q9-9 6-14Q1-12-2-16Q-4-12-8-13Q-11-9-14-12Z"/>
+      <path fill="${cherry[1]}" d="M-16-16Q-16-21-12-20Q-11-25-6-22Q-2-22-3-18Q-5-14-9-16Q-13-12-16-16ZM-8-24Q-7-28-4-27Q0-33 4-28Q9-29 9-24Q9-20 4-21Q0-17-4-21Q-8-20-8-24ZM3-18Q4-23 8-21Q12-25 14-20Q18-19 15-15Q12-12 10-16Q5-13 3-18Z"/>
+      <path fill="${cherry[2]}" d="M-8-24Q-7-28-4-27Q0-33 4-28Q1-28 0-25Q-3-26-4-23ZM-16-17Q-16-21-12-20Q-11-25-6-22Q-9-22-10-18Q-14-19-16-17ZM5-19Q8-23 11-20Q9-17 5-19ZM-11-3Q-7-4-7-1Q-10 0-11-3ZM6 0Q7-3 10-2Q9 1 6 0ZM12-9Q15-7 12-5Z"/>`,
+    maple: `<path fill="${trunk}" d="M-3 0L-1-6-10-13-8-15-2-11 1-22 3-21 2-10 10-16 11-14 2-7 2-2 4 0Z"/>
+      <path fill="${maple[0]}" d="M-15-11L-12-15-17-18-12-19-15-25-7-22-6-28-3-25 1-31 5-23 12-27 11-21 16-22 14-17 17-15 11-13 13-9 6-11 4-8 0-14-6-10-6-13Z"/>
+      <path fill="${maple[1]}" d="M-16-17L-12-19-15-25-8-22-9-26-3-21-5-16-12-13-10-17ZM-6-23L-6-28-3-25 1-31 5-23 12-27 9-20 4-21 0-16ZM3-16L8-20 10-18 16-22 14-17 10-14 12-12 6-13Z"/>
+      <path fill="${maple[2]}" d="M-6-23L-6-28-3-25 1-31 2-24 6-24 0-19ZM-15-25L-8-22-9-26-4-20-10-19ZM6-16L11-20 10-16Z"/>`,
+    gold: `<path fill="${trunk}" d="M-7 0Q-3-2-4-6Q-4-10 1-12Q-9-12-12-21L-9-22Q-6-14 0-16L-3-25 2-24 4-15Q9-16 10-22L13-20Q12-13 5-10Q0-6 7 0L1-1-1 1-3-1Z"/>
+      <path fill="#492E26" opacity=".45" d="M-5 0Q-2-3-3-6Q-3-10 4-12Q-1-8 0-5Q0-2-5 0Z"/>
+      <path fill="${gold[0]}" d="M-17-18Q-18-25-9-25Q-10-33 0-33Q10-34 10-25Q18-25 17-18Q12-13 5-18L6-21Q0-18-5-21L-4-18Q-11-13-17-18Z"/>
+      <path fill="${gold[1]}" d="M-17-19Q-17-25-12-25Q-5-26-4-20Q-8-18-11-20Q-14-17-17-19ZM-10-24Q-9-31-5-31Q1-36 6-32Q10-31 10-25Q6-22 2-24Q-4-20-10-24ZM5-20Q7-27 13-24Q17-23 17-19Q14-17 11-20Q8-18 5-20Z"/>
+      <path fill="${gold[2]}" d="M-9-27Q-4-36 5-32Q2-28-2-29Q-4-26-9-27ZM-17-21Q-15-26-9-24Q-12-21-17-21ZM7-22Q10-26 14-23Z M-11-15L-10-12-7-11-10-10-11-7-12-10-15-11-12-12ZM13-34L14-31 17-30 14-29 13-26 12-29 9-30 12-31Z"/>`,
+  };
 }
 
 function sprout(colors) {
@@ -54,7 +90,7 @@ function meadow(colors, seed, blooming) {
     : ""}`;
 }
 
-function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors, trees) {
+function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, { colors, trees, speciesByStage, cover }) {
   const { date, count } = day;
   const seed = Math.imul(index + 1, 2654435761) >>> 0;
   const shades = clearing ? colors.meadow : colors.grass;
@@ -66,18 +102,24 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors, trees
     rightEdge ? "M17 9 24 2v4l-2 2-1 2-2 .8-2 2.2Z" : "",
   ].join("");
   const fringe = edgeGrass ? `<path d="${edgeGrass}" fill="${colors.moss}"/>` : "";
-  const plant = count === 1 ? `<g transform="translate(8.5 6)">${trees.sprout}</g>`
-    : count > 1 ? `<g transform="translate(8.5 6) scale(.86 ${treeHeight(count)})">${trees.pine}</g>` : "";
+  const species = count > 0 ? speciesByStage[limits.findIndex(max => count <= max)] : null;
+  const plant = species
+    ? `<g data-tree="${species}" transform="translate(8.5 6) scale(.82 1)">${trees[species]}</g>` : "";
   const groundcover = seed % 7 < (clearing ? 2 : 6)
-    ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${meadow(colors, seed, !clearing && seed % 11 === 0)}</g>`
+    ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${cover(colors, seed, !clearing && seed % 11 === 0)}</g>`
     : "";
-  const extra = !clearing && seed % 3 === 0 ? `<g transform="translate(1 5) scale(.68)">${meadow(colors, seed + 1, false)}</g>` : "";
+  const extra = !clearing && seed % 3 === 0 ? `<g transform="translate(1 5) scale(.68)">${cover(colors, seed + 1, false)}</g>` : "";
   return `<g transform="translate(${x} ${y})"><title data-day="${date}" data-count="${count}">${date}: ${count} solved</title>${left}${right}${fringe}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".22" stroke-width=".65"/>${groundcover}${extra}${plant}</g>`;
 }
 
-export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
-  const colors = terrain[theme];
-  const trees = { pine: pine(colors), sprout: sprout(colors) };
+export function forestScene({ winter = false, width, theme, palette, days, total, activeDays, title, description }) {
+  const colors = winter ? snow[theme] : terrain[theme];
+  const scene = {
+    colors,
+    trees: winter ? winterTrees(colors, sprout(colors), pine(colors)) : treeArt(colors),
+    speciesByStage: winter ? winterSpecies : summerSpecies,
+    cover: winter ? snowdrift : meadow,
+  };
   let left = Infinity;
   let right = -Infinity;
   let top = Infinity;
@@ -113,16 +155,16 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
   <desc id="card-description">${description} ${activeDays} of ${dayCount} days filled.</desc>
   <defs>
     <radialGradient id="forest-sky" cx=".49" cy=".43" r=".72">
-      <stop stop-color="${palette.tint}"/><stop offset="1" stop-color="${palette.background}"/>
+      <stop stop-color="${colors.sky ?? palette.tint}"/><stop offset="1" stop-color="${palette.background}"/>
     </radialGradient>
   </defs>
   <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="12" fill="url(#forest-sky)" stroke="${palette.border}"/>
-  <g aria-hidden="true">
+  <g aria-hidden="true">${winter ? snowflakes(colors, width) : ""}
     <path d="M24 43h17m-10 6h17M${width - 55} 105h23m-17 6h17" fill="none" stroke="${palette.muted}" opacity=".18" stroke-linecap="round"/>
     <path d="M45 92v6m-3-3h6m${width - 104} -50v6m-3-3h6" fill="none" stroke="${palette.muted}" opacity=".26" stroke-linecap="round"/>
     <g transform="translate(${translateX} ${translateY}) scale(${scale})">
       <ellipse cx="${shadowX}" cy="${bottom - 7}" rx="${shadowRadius}" ry="11" fill="${palette.muted}" opacity=".11"/>
-      ${plots.map(plot => tile(plot, colors, trees)).join("\n")}
+      ${plots.map(plot => tile(plot, scene)).join("\n")}
     </g>
   </g>
   <path d="M22 156H${width - 22}" stroke="${palette.border}" opacity=".85"/>
@@ -132,4 +174,10 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
   </g>
 </svg>
 `;
+}
+
+function snowflakes(colors, width) {
+  return Array.from({ length: Math.floor(width / 12) }, (_, i) =>
+    `<circle cx="${12 + (i * 137) % (width - 24)}" cy="${10 + (i * 43) % 136}" r="${i % 3 === 0 ? 1.6 : .9}" fill="${colors.frost}" opacity=".7"/>`
+  ).join("");
 }

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseArgs } from 'node:util';
-import { colors, render, styles } from './render.mjs';
+import { colors, defaultStyle, render, styles } from './render.mjs';
 import { fetchDailyActivity } from './solved.mjs';
 
 const usage = 'Usage: node codegrass.mjs (--input activity.json | --handle username) [--output codegrass.svg] [--theme light|dark] [--size full|half] [--style STYLE] [--color COLOR] [--weeks 1..53] [--end YYYY-MM-DD]';
@@ -34,7 +34,7 @@ try {
       theme: { type: 'string', default: 'light' },
       weeks: { type: 'string' },
       size: { type: 'string' },
-      style: { type: 'string', default: 'classic' },
+      style: { type: 'string', default: defaultStyle },
       color: { type: 'string', default: 'mint' },
       end: { type: 'string' },
       help: { type: 'boolean', short: 'h' },

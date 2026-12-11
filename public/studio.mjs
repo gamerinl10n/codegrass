@@ -17,7 +17,7 @@ function cardUrl({ handle, color, size, period, style }, theme) {
   url.searchParams.set('handle', handle);
   if (color !== 'mint') url.searchParams.set('color', color);
   if (size === 'half') url.searchParams.set('size', size);
-  if (style && style !== 'classic') url.searchParams.set('style', style);
+  if (style) url.searchParams.set('style', style);
   if (period) url.searchParams.set('period', period);
   if (theme === 'dark') url.searchParams.set('theme', 'dark');
   return url.href;
@@ -54,7 +54,7 @@ async function showPreview(settings) {
 
   try {
     let card = image;
-    if (settings.style === 'forest') {
+    if (settings.style === 'forest' || settings.style === 'winter-forest') {
       const response = await fetch(url, { signal: request.signal });
       if (!response.ok) throw new Error(`Card request failed (${response.status})`);
       const source = await response.text();
