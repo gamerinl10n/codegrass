@@ -84,6 +84,7 @@ The workflow refreshes the SVG daily. Visitors load the saved SVG from your repo
 
 1. Import this repository into Vercel and use the **Other** framework preset with the repository root.
 2. Register a [solved.ac app](https://backstage.solved.ac/developer/apps) and set `SOLVED_CLIENT_ID` and `SOLVED_CLIENT_SECRET` as server-side project environment variables.
+   Each environment that fetches activity needs credentials. If only Preview returns 503 with `Codegrass is awaiting server configuration.`, check Preview variables and redeploy. Keep secrets out of untrusted pull requests.
 3. Deploy and open `/api/grass?handle=your_handle` on the deployment URL. Copy that URL into the Markdown snippet above.
 
 The hosted API fetches only the card’s selected period. It reuses solved.ac date ranges across requests in the same Vercel region through Runtime Cache. Ranges near today are cached for one hour, and older ranges for seven days. Cards roll forward in Asia/Seoul time as caches refresh and requests arrive. A hosted instance uses the operator's solved.ac app quota. README authors only need their handle and the instance URL.

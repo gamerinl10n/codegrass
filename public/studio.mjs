@@ -73,6 +73,17 @@ async function showPreview(settings) {
     let card = image;
     if (settings.style === 'forest' || settings.style === 'winter-forest') {
       const response = await fetch(url, { signal: request.signal });
+      if (request.signal.aborted) return;
+      if (response.status === 503) {
+        statusText(previewStatus, response.headers.has('Retry-After')
+          ? 'Too many requests. Try again in a minute.'
+          : 'This deployment needs solved.ac credentials. Contact the site owner.');
+        return;
+      }
+      if (response.status === 404) {
+        statusText(previewStatus, 'Handle not found. Check your solved.ac handle.');
+        return;
+      }
       if (!response.ok) throw new Error(`Card request failed (${response.status})`);
       const source = await response.text();
       card = new DOMParser().parseFromString(source, 'image/svg+xml').documentElement;

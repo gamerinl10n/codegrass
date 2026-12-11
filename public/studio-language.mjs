@@ -1,4 +1,7 @@
 const korean = {
+  "This deployment needs solved.ac credentials. Contact the site owner.": "이 배포 환경에 solved.ac 앱 키가 설정되지 않았어요. 사이트 관리자에게 문의하세요.",
+  "Too many requests. Try again in a minute.": "요청이 많아요. 1분 뒤 다시 시도하세요.",
+  "Handle not found. Check your solved.ac handle.": "사용자를 찾지 못했어요. solved.ac 아이디를 확인하세요.",
   "Copy share link": "공유 링크 복사",
   "Share link copied.": "공유 링크를 복사했어요.",
   "Share link selected. Press Ctrl+C or ⌘C to copy.": "공유 링크를 선택했어요. Ctrl+C 또는 ⌘C로 복사하세요.",

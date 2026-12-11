@@ -84,6 +84,7 @@ GitHub 테마에 맞춰 낮과 밤이 바뀌게 하려면 [자동 테마로 열�
 
 1. 이 저장소를 Vercel로 가져오세요. 프로젝트 루트를 저장소 루트로 두고 프레임워크는 **Other**를 선택하세요.
 2. [solved.ac 앱](https://backstage.solved.ac/developer/apps)을 등록하고 `SOLVED_CLIENT_ID`와 `SOLVED_CLIENT_SECRET`을 서버 환경 변수로 설정하세요.
+   실제 풀이를 조회하는 각 배포 환경에 키가 필요해요. 미리보기에서만 503과 `Codegrass is awaiting server configuration.`이 보이면 Preview 환경 변수 설정을 확인한 뒤 다시 배포하세요. 신뢰하지 않는 PR에는 키를 노출하지 마세요.
 3. 배포 후 `/api/grass?handle=your_handle`을 열고, 배포 주소를 위 마크다운 예시에 적용하세요.
 
 호스팅 API는 선택한 기간의 기록을 조회해요. 같은 Vercel 리전에서는 Runtime Cache로 조회 결과를 공유해요. 오늘과 가까운 구간은 1시간, 이전 구간은 7일 동안 재사용해요. 날짜는 한국 시간 기준으로 넘어가고, 캐시 갱신 후 요청이 들어오면 카드에 반영돼요. solved.ac API 호출은 해당 서버 운영자의 앱 쿼터를 사용해요.
