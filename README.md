@@ -1,6 +1,6 @@
 <h1 align="center">Codegrass</h1>
 
-<p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
+<p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a></p>
 
 <p align="center">Grow a tree on your GitHub profile for every day you solve a problem on Baekjoon.<br>Show your solved.ac activity in five styles, from Winter Forest to a classic heatmap.</p>
 
