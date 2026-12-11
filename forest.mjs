@@ -1,3 +1,5 @@
+import { snow, snowdrift, winterTrees } from "./winter.mjs";
+
 const height = 188;
 const tileEdge = "M0 0 24 2 17 9 -7 7Z";
 
@@ -35,10 +37,9 @@ function pine(colors) {
   <path d="M-7-12Q-3-10 0-11L0-8Q-5-8-9-10Z" fill="${light}" opacity=".56"/>`;
 }
 
-const stages = [
-  [1, "sprout"], [3, "sapling"], [6, "oak"], [9, "pine"],
-  [19, "cherry"], [29, "maple"], [Infinity, "gold"],
-];
+const limits = [1, 3, 6, 9, 19, 29, Infinity];
+const summerSpecies = ["sprout", "sapling", "oak", "pine", "cherry", "maple", "gold"];
+const winterSpecies = ["sprout", "bare", "birch", "pine", "snowpine", "star", "planetaria"];
 
 function treeArt(colors) {
   const { trunk, oak, cherry, maple, gold } = colors;
@@ -89,7 +90,7 @@ function meadow(colors, seed, blooming) {
     : ""}`;
 }
 
-function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors, trees) {
+function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, { colors, trees, speciesByStage, cover }) {
   const { date, count } = day;
   const seed = Math.imul(index + 1, 2654435761) >>> 0;
   const shades = clearing ? colors.meadow : colors.grass;
@@ -101,19 +102,24 @@ function tile({ x, y, index, day, clearing, leftEdge, rightEdge }, colors, trees
     rightEdge ? "M17 9 24 2v4l-2 2-1 2-2 .8-2 2.2Z" : "",
   ].join("");
   const fringe = edgeGrass ? `<path d="${edgeGrass}" fill="${colors.moss}"/>` : "";
-  const species = count > 0 ? stages.find(([max]) => count <= max)[1] : null;
+  const species = count > 0 ? speciesByStage[limits.findIndex(max => count <= max)] : null;
   const plant = species
     ? `<g data-tree="${species}" transform="translate(8.5 6) scale(.82 1)">${trees[species]}</g>` : "";
   const groundcover = seed % 7 < (clearing ? 2 : 6)
-    ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${meadow(colors, seed, !clearing && seed % 11 === 0)}</g>`
+    ? `<g transform="translate(${5 + seed % 11} 6) scale(${clearing ? .64 : .94})" opacity="${clearing ? .55 : .85}">${cover(colors, seed, !clearing && seed % 11 === 0)}</g>`
     : "";
-  const extra = !clearing && seed % 3 === 0 ? `<g transform="translate(1 5) scale(.68)">${meadow(colors, seed + 1, false)}</g>` : "";
+  const extra = !clearing && seed % 3 === 0 ? `<g transform="translate(1 5) scale(.68)">${cover(colors, seed + 1, false)}</g>` : "";
   return `<g transform="translate(${x} ${y})"><title data-day="${date}" data-count="${count}">${date}: ${count} solved</title>${left}${right}${fringe}<path d="${tileEdge}" fill="${grass}" stroke="${colors.turf}" stroke-opacity=".22" stroke-width=".65"/>${groundcover}${extra}${plant}</g>`;
 }
 
-export function forestScene({ width, theme, palette, days, total, activeDays, title, description }) {
-  const colors = terrain[theme];
-  const trees = treeArt(colors);
+export function forestScene({ winter = false, width, theme, palette, days, total, activeDays, title, description }) {
+  const colors = winter ? snow[theme] : terrain[theme];
+  const scene = {
+    colors,
+    trees: winter ? winterTrees(colors, sprout(colors), pine(colors)) : treeArt(colors),
+    speciesByStage: winter ? winterSpecies : summerSpecies,
+    cover: winter ? snowdrift : meadow,
+  };
   let left = Infinity;
   let right = -Infinity;
   let top = Infinity;
@@ -149,16 +155,16 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
   <desc id="card-description">${description} ${activeDays} of ${dayCount} days filled.</desc>
   <defs>
     <radialGradient id="forest-sky" cx=".49" cy=".43" r=".72">
-      <stop stop-color="${palette.tint}"/><stop offset="1" stop-color="${palette.background}"/>
+      <stop stop-color="${colors.sky ?? palette.tint}"/><stop offset="1" stop-color="${palette.background}"/>
     </radialGradient>
   </defs>
   <rect x=".5" y=".5" width="${width - 1}" height="${height - 1}" rx="12" fill="url(#forest-sky)" stroke="${palette.border}"/>
-  <g aria-hidden="true">
+  <g aria-hidden="true">${winter ? snowflakes(colors, width) : ""}
     <path d="M24 43h17m-10 6h17M${width - 55} 105h23m-17 6h17" fill="none" stroke="${palette.muted}" opacity=".18" stroke-linecap="round"/>
     <path d="M45 92v6m-3-3h6m${width - 104} -50v6m-3-3h6" fill="none" stroke="${palette.muted}" opacity=".26" stroke-linecap="round"/>
     <g transform="translate(${translateX} ${translateY}) scale(${scale})">
       <ellipse cx="${shadowX}" cy="${bottom - 7}" rx="${shadowRadius}" ry="11" fill="${palette.muted}" opacity=".11"/>
-      ${plots.map(plot => tile(plot, colors, trees)).join("\n")}
+      ${plots.map(plot => tile(plot, scene)).join("\n")}
     </g>
   </g>
   <path d="M22 156H${width - 22}" stroke="${palette.border}" opacity=".85"/>
@@ -168,4 +174,10 @@ export function forestScene({ width, theme, palette, days, total, activeDays, ti
   </g>
 </svg>
 `;
+}
+
+function snowflakes(colors, width) {
+  return Array.from({ length: Math.floor(width / 12) }, (_, i) =>
+    `<circle cx="${12 + (i * 137) % (width - 24)}" cy="${10 + (i * 43) % 136}" r="${i % 3 === 0 ? 1.6 : .9}" fill="${colors.frost}" opacity=".7"/>`
+  ).join("");
 }

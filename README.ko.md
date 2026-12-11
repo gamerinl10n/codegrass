@@ -46,7 +46,7 @@
 | 폭 | `size=full` (760px), `size=half` (380px) |
 | 기간 | `period=3m`, `period=6m`, `period=1y`. 기본값은 전체 폭 1년, 반폭 6개월이에요. |
 | 색상 | `mint` (기본값), `blue`, `violet`, `rose`, `amber`, `slate` |
-| 스타일 | `classic`, `garden`, `block-garden`, `forest` |
+| 스타일 | `classic`, `garden`, `block-garden`, `forest`, `winter-forest` |
 | 테마 | `theme=light` (기본값), `theme=dark` |
 
 ### 정원
@@ -78,6 +78,15 @@
 </p>
 
 카드 생성 페이지에서 **숲**을 고르거나 URL에 `&style=forest`를 추가하세요.
+
+### 겨울 숲
+
+카드 생성 페이지에서 **겨울 숲**을 선택하거나 URL에 `&style=winter-forest`를 붙이세요. 풀이가 없는 날은 눈밭으로 남아요. 새싹, 앙상한 나무, 자작나무, 소나무, 설송, 별빛 나무, 플라네타리아 순으로 자라요.
+
+![하루 풀이 수별 나무](examples/winter-trees.svg)
+
+![겨울 숲 낮](examples/winter-light.svg)
+![겨울 숲 밤](examples/winter-dark.svg)
 
 ## GitHub Actions로 직접 갱신하기
 

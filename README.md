@@ -46,7 +46,7 @@ Replace `your_handle` with your solved.ac handle. The [card builder](https://cod
 | Width | `size=full` (760px) or `size=half` (380px) |
 | Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
 | Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
-| Style | `classic`, `garden`, `block-garden`, or `forest` |
+| Style | `classic`, `garden`, `block-garden`, `forest`, or `winter-forest` |
 | Theme | `theme=light` (default) or `theme=dark` |
 
 ### Garden style
@@ -78,6 +78,15 @@ Forest lays out the calendar as an isometric island. Each date is a tile. Open l
 </p>
 
 Choose **Forest** in the card builder or add `&style=forest` to your card URL.
+
+### Winter Forest
+
+Choose **Winter Forest** or append `&style=winter-forest` to the URL. Empty days stay snowy. Daily solves grow a sprout, bare tree, birch, pine, snow-covered pine, star tree or Planetaria.
+
+![Trees by daily solve count](examples/winter-trees.svg)
+
+![Winter daylight](examples/winter-light.svg)
+![Winter moonlight](examples/winter-dark.svg)
 
 ## Refresh in your own repository
 

@@ -54,7 +54,7 @@ async function showPreview(settings) {
 
   try {
     let card = image;
-    if (settings.style === 'forest') {
+    if (settings.style === 'forest' || settings.style === 'winter-forest') {
       const response = await fetch(url, { signal: request.signal });
       if (!response.ok) throw new Error(`Card request failed (${response.status})`);
       const source = await response.text();
