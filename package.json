@@ -1,5 +1,25 @@
 {
   "name": "codegrass",
+  "description": "Turn your solved.ac activity into a growing forest or heatmap for your GitHub README. Choose from five SVG styles.",
+  "homepage": "https://codegrass.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gamerinl10n/codegrass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gamerinl10n/codegrass/issues"
+  },
+  "keywords": [
+    "competitive-programming",
+    "github-profile",
+    "github-readme",
+    "heatmap",
+    "solved-ac",
+    "svg",
+    "baekjoon",
+    "data-visualization",
+    "readme-stats"
+  ],
   "private": true,
   "scripts": {
     "test": "node --test"

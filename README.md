@@ -2,7 +2,7 @@
 
 <p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center">Turn your daily solved.ac activity into a forest that grows on your GitHub profile.</p>
+<p align="center">Grow a tree on your GitHub profile for every day you solve a problem on Baekjoon.<br>Show your solved.ac activity in five styles, from Winter Forest to a classic heatmap.</p>
 
 <p align="center">
   <a href="https://codegrass.vercel.app/">

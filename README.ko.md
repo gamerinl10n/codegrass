@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md">English</a> · <strong>한국어</strong></p>
 
-<p align="center">solved.ac에서 문제를 푼 날마다 GitHub 프로필에 나무가 한 그루씩 자라요.</p>
+<p align="center">백준에서 문제를 푼 날마다 GitHub 프로필에 나무가 한 그루씩 자라요.<br>solved.ac 풀이 기록을 겨울 숲, 정원, 히트맵 등 다섯 가지 스타일로 보여주세요.</p>
 
 <p align="center">
   <a href="https://codegrass.vercel.app/">

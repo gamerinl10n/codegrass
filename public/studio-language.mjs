@@ -56,7 +56,7 @@ const korean = {
   "Code selected. Press Ctrl+C or ⌘C to copy.": "코드를 선택했어요. Ctrl+C 또는 ⌘C로 복사하세요.",
   "solved.ac activity for": "solved.ac 풀이 기록",
   "Codegrass · solved.ac cards for GitHub": "Codegrass · GitHub용 solved.ac 카드",
-  "Create a solved.ac activity card and copy the embed for your GitHub README.": "solved.ac 풀이 카드를 만들고 GitHub README에 넣을 코드를 복사하세요."
+  "Turn your solved.ac activity into a growing forest or heatmap for your GitHub README. Choose from five SVG styles.": "solved.ac 풀이 기록을 GitHub 프로필에 담아 보세요. 겨울 숲부터 히트맵까지 다섯 가지 SVG 카드 중에서 고를 수 있어요."
 };
 const languageButton = document.querySelector('#language');
 const translated = [...document.querySelectorAll('[data-text], [data-label], meta[name="description"]')]
