@@ -70,7 +70,7 @@ Select **Block Garden** in the card builder or add `&style=block-garden` to your
 
 ### Forest
 
-Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. A day with no solves stays open. One solve grows a sprout, 2–3 grow a sapling, 4–6 grow a small pine, and 7 or more grow a tall pine. Height increases more slowly on high-count days. Hover over a tile in the card builder to see its date and exact solved count. The one-year view contains exactly 365 daily tiles.
+Forest lays out the calendar as an isometric island. Each date is a tile. Open lawns, tufts of grass, and occasional wildflowers form the meadow. A day with no solves stays open. One solve grows a sprout, 2–3 a sapling, 4–6 an oak, 7–9 a pine, 10–19 a cherry blossom tree, 20–29 a maple, and 30 or more a golden tree. Hover over a tile in the card builder to see its date and exact solved count. The one-year view contains exactly 365 daily tiles.
 
 <p align="center">
   <img width="47%" alt="Forest with one planted day" src="examples/forest-first-tree.svg">
