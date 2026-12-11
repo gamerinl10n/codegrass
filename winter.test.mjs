@@ -26,3 +26,12 @@ test("winter forest keeps 365 tiles and selects trees by daily solves", () => {
     }
   }
 });
+
+test("omitting style selects Winter Forest and explicit Classic still works", () => {
+  const end = "2026-11-28";
+  const options = { handle: "demo", end, days: new Map([[end, 30]]) };
+  const card = render(options);
+  assert.equal(card, render({ ...options, style: "winter-forest" }));
+  assert.ok(card.includes('data-tree="planetaria"'));
+  assert.ok(!render({ ...options, style: "classic" }).includes("data-tree="));
+});

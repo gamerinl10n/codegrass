@@ -4,7 +4,7 @@
 
 <p align="center">GitHub 프로필에 맞춰 solved.ac 풀이 기록을 카드로 보여줘요.</p>
 
-<p align="center"><img width="90%" src="examples/forest-half.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
+<p align="center"><img width="90%" src="examples/winter-light.svg" alt="풀이 기록으로 자란 Codegrass 숲"></p>
 
 <p align="center"><a href="https://codegrass.vercel.app/"><strong>카드 꾸미고 코드 복사 →</strong></a></p>
 
@@ -13,7 +13,7 @@
 `your_handle`을 solved.ac 아이디로 바꿔 GitHub README에 붙여 넣으세요.
 
 ```md
-![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
+![내 풀이 숲](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
 ```
 
 ## 카드 배치 고르기
@@ -46,7 +46,7 @@
 | 폭 | `size=full` (760px), `size=half` (380px) |
 | 기간 | `period=3m`, `period=6m`, `period=1y`. 기본값은 전체 폭 1년, 반폭 6개월이에요. |
 | 색상 | `mint` (기본값), `blue`, `violet`, `rose`, `amber`, `slate` |
-| 스타일 | `classic`, `garden`, `block-garden`, `forest`, `winter-forest` |
+| 스타일 | `classic`, `garden`, `block-garden`, `forest`, `winter-forest` (기본값) |
 | 테마 | `theme=light` (기본값), `theme=dark` |
 
 ### 정원

@@ -83,6 +83,7 @@ function level(count) {
   return count > 0 ? 1 : 0;
 }
 
+export const defaultStyle = "winter-forest";
 export const styles = Object.freeze(["classic", "garden", "block-garden", "forest", "winter-forest"]);
 
 const plants = [
@@ -113,7 +114,7 @@ function block(x, y, width, palette, intensity, label = "") {
   return `<g transform="translate(${x} ${y}) scale(${width / 10} 1)" fill="${palette.levels[4]}" shape-rendering="crispEdges">${label}${tile}</g>`;
 }
 
-export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = "classic"}) {
+export function render({handle, days, end, weeks = 53, theme = "light", color = "mint", size, style = defaultStyle}) {
   if (!Object.hasOwn(palettes, color)) throw new RangeError("Unknown card color.");
   const themes = palettes[color];
   if (!Object.hasOwn(themes, theme)) throw new RangeError("Theme must be light or dark.");

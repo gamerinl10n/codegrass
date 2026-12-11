@@ -4,7 +4,7 @@
 
 <p align="center">Your solved.ac activity, sized for your GitHub profile.</p>
 
-<p align="center"><img width="90%" src="examples/forest-half.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
+<p align="center"><img width="90%" src="examples/winter-light.svg" alt="Codegrass Forest grown from problem-solving activity"></p>
 
 <p align="center"><a href="https://codegrass.vercel.app/"><strong>Customize and copy your card →</strong></a></p>
 
@@ -13,7 +13,7 @@
 Replace `your_handle` with your solved.ac handle and paste this into your GitHub README.
 
 ```md
-![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=forest)
+![My solved.ac forest](https://codegrass.vercel.app/api/grass?handle=your_handle&style=winter-forest)
 ```
 
 ## Pick a layout
@@ -46,7 +46,7 @@ Replace `your_handle` with your solved.ac handle. The [card builder](https://cod
 | Width | `size=full` (760px) or `size=half` (380px) |
 | Period | `period=3m`, `period=6m`, or `period=1y`. Full defaults to one year, half to six months. |
 | Color | `mint` (default), `blue`, `violet`, `rose`, `amber`, `slate` |
-| Style | `classic`, `garden`, `block-garden`, `forest`, or `winter-forest` |
+| Style | `classic`, `garden`, `block-garden`, `forest`, or `winter-forest` (default) |
 | Theme | `theme=light` (default) or `theme=dark` |
 
 ### Garden style

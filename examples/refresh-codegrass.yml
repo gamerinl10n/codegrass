@@ -32,7 +32,7 @@ jobs:
           SOLVED_HANDLE: ${{ vars.SOLVED_HANDLE }}
           SOLVED_CLIENT_ID: ${{ secrets.SOLVED_CLIENT_ID }}
           SOLVED_CLIENT_SECRET: ${{ secrets.SOLVED_CLIENT_SECRET }}
-        run: node .codegrass/codegrass.mjs --handle "$SOLVED_HANDLE" --style forest --size full --output codegrass.svg
+        run: node .codegrass/codegrass.mjs --handle "$SOLVED_HANDLE" --style winter-forest --size full --output codegrass.svg
       - name: Commit updated card
         run: |
           git add -- codegrass.svg
